@@ -7,7 +7,6 @@ import { ArenaHeader } from "@/components/arena/ArenaHeader";
 import { AgentFeed } from "@/components/arena/AgentFeed";
 import { PortfolioPanel } from "@/components/arena/PortfolioPanel";
 import { TradeLog } from "@/components/arena/TradeLog";
-import { CatalystTimeline } from "@/components/arena/CatalystTimeline";
 import { CatalystCalendar } from "@/components/arena/CatalystCalendar";
 import { BookOpen, ChevronDown } from "lucide-react";
 
@@ -432,24 +431,17 @@ export default function TradingArenaPage() {
       />
 
       {/* Main content: Agent Feed + Sidebar */}
-      <div className="mt-4 grid grid-cols-1 lg:grid-cols-5 gap-4">
-        {/* Agent feed - 3/5 */}
-        <div className="lg:col-span-3 bg-white rounded-2xl border border-gray-100 p-4 max-h-[500px] overflow-auto">
+      <div className="mt-4 grid grid-cols-1 lg:grid-cols-3 gap-4">
+        {/* Agent feed - 2/3 */}
+        <div className="lg:col-span-2 bg-white rounded-2xl border border-gray-100 p-4 max-h-[600px] overflow-auto">
           <h3 className="text-sm font-semibold text-gray-900 mb-3 sticky top-0 bg-white pb-2 border-b border-gray-50 z-10">
             Agent Reasoning
           </h3>
           <AgentFeed events={events} isRunning={isRunning} scenarios={scenarios} />
         </div>
 
-        {/* Sidebar - 2/5 */}
-        <div className="lg:col-span-2 max-h-[500px] overflow-auto space-y-4">
-          <CatalystTimeline
-            scenarios={scenarios}
-            trades={trades}
-            analyzedTickers={analyzedTickers}
-            isRunning={isRunning}
-            isDone={isDone}
-          />
+        {/* Sidebar - 1/3 */}
+        <div className="lg:col-span-1 max-h-[600px] overflow-auto space-y-4">
           <PortfolioPanel portfolio={portfolio} />
           <TradeLog trades={trades} />
         </div>

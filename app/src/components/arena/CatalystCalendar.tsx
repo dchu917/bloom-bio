@@ -214,9 +214,9 @@ export function CatalystCalendar({
               key={d.day}
               className={`min-h-[72px] p-1.5 relative transition-colors ${
                 isCurrentDay && isRunning
-                  ? "bg-emerald-50 ring-2 ring-inset ring-emerald-300"
+                  ? "bg-blue-50 ring-2 ring-inset ring-blue-400"
                   : isCurrentDay && isDone
-                  ? "bg-emerald-50/50"
+                  ? "bg-blue-50/50 ring-2 ring-inset ring-blue-300"
                   : isPast && hasRevealed
                   ? "bg-gray-50/50"
                   : "bg-white"
@@ -227,7 +227,7 @@ export function CatalystCalendar({
                 <span
                   className={`text-xs font-medium ${
                     isCurrentDay
-                      ? "text-emerald-700 font-bold"
+                      ? "text-blue-700 font-bold"
                       : hasCatalyst
                       ? "text-gray-900"
                       : "text-gray-300"
@@ -243,7 +243,7 @@ export function CatalystCalendar({
                         key={c.scenario.ticker}
                         className={`w-1.5 h-1.5 rounded-full ${
                           isCurrentDay && isRunning
-                            ? "bg-emerald-300 animate-pulse"
+                            ? "bg-blue-300 animate-pulse"
                             : "bg-gray-300"
                         }`}
                       />
@@ -253,8 +253,8 @@ export function CatalystCalendar({
                 {/* Pulsing indicator on current day */}
                 {isCurrentDay && isRunning && (
                   <span className="relative flex h-1.5 w-1.5 ml-auto">
-                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-                    <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-emerald-500" />
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75" />
+                    <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-blue-500" />
                   </span>
                 )}
               </div>

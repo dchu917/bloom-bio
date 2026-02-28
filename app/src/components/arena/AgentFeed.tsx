@@ -11,6 +11,7 @@ import {
   ChevronDown,
   ChevronRight,
   FlaskConical,
+  Database,
 } from "lucide-react";
 
 // ── Feed item types ──────────────────────────────────────────────────
@@ -34,13 +35,13 @@ type FeedItem =
     };
 
 type CatalystGroup = {
-  ticker: string | null; // null = overview / ungrouped
+  ticker: string | null;
   company: string;
   phase: string;
   disease: string;
   line: string;
   items: FeedItem[];
-  trade: FeedItem | null; // the trade decision for this catalyst, if any
+  trade: FeedItem | null;
 };
 
 // ── Build feed items from raw events ─────────────────────────────────
@@ -103,9 +104,7 @@ function detectTicker(
 
   if (item.kind === "tool") {
     const input = item.input as Record<string, unknown>;
-    // Direct ticker reference
     if (typeof input.ticker === "string") return input.ticker;
-    // compare_to_soc: match disease+line to scenario
     if (item.tool === "compare_to_soc" && input.disease && input.line) {
       const d = (input.disease as string).toLowerCase();
       const l = input.line as string;
@@ -114,7 +113,6 @@ function detectTicker(
       );
       if (match) return match.ticker;
     }
-    // search_pubmed: check query for ticker or disease keywords
     if (item.tool === "search_pubmed" && typeof input.query === "string") {
       const q = input.query.toLowerCase();
       for (const s of scenarios) {
@@ -130,7 +128,6 @@ function detectTicker(
     }
   }
 
-  // Messages: check for ticker mentions
   if (item.kind === "message" || item.kind === "thinking") {
     const text = item.content;
     for (const s of scenarios) {
@@ -177,19 +174,16 @@ function groupByCatalyst(
   for (const item of items) {
     const ticker = detectTicker(item, scenarios);
 
-    // If we detect a new ticker, start a new group
     if (ticker && ticker !== currentTicker) {
       pushGroup();
       currentTicker = ticker;
       currentGroup = makeGroup(ticker);
     }
 
-    // If no group yet, create an overview group
     if (!currentGroup) {
       currentGroup = makeGroup(null);
     }
 
-    // Trade items are stored separately as the "decision"
     if (item.kind === "trade") {
       currentGroup.trade = item;
     }
@@ -242,27 +236,76 @@ function TradeDecision({ item }: { item: FeedItem & { kind: "trade" } }) {
   );
 }
 
+// ── Reasoning block with clickable data sources ──────────────────────
+
+function ReasoningBlock({
+  item,
+  dataSources,
+}: {
+  item: FeedItem & { kind: "thinking" | "message" };
+  dataSources: FeedItem[];
+}) {
+  const [showSources, setShowSources] = useState(false);
+  const hasData = dataSources.length > 0;
+  const isThinking = item.kind === "thinking";
+
+  return (
+    <div>
+      <button
+        onClick={() => hasData && setShowSources(!showSources)}
+        className={`flex gap-2 items-start w-full text-left ${
+          hasData ? "cursor-pointer group" : ""
+        }`}
+      >
+        {isThinking ? (
+          <Brain size={14} className="text-gray-400 mt-0.5 shrink-0" />
+        ) : (
+          <MessageSquare size={14} className="text-gray-400 mt-0.5 shrink-0" />
+        )}
+        <div
+          className={`flex-1 text-sm whitespace-pre-wrap leading-relaxed ${
+            isThinking
+              ? "text-gray-600 bg-gray-50 rounded-lg px-3 py-2"
+              : "text-gray-700"
+          } ${hasData ? "group-hover:bg-gray-100 rounded-lg transition-colors" : ""}`}
+        >
+          {item.content}
+        </div>
+        {hasData && (
+          <div className="flex items-center gap-1 shrink-0 mt-0.5">
+            <Database size={12} className="text-gray-300 group-hover:text-gray-500 transition-colors" />
+            {showSources ? (
+              <ChevronDown size={12} className="text-gray-300" />
+            ) : (
+              <ChevronRight size={12} className="text-gray-300" />
+            )}
+          </div>
+        )}
+      </button>
+
+      {/* Data sources panel */}
+      {showSources && (
+        <div className="ml-6 mt-2 space-y-2 pl-3 border-l-2 border-gray-100">
+          <div className="text-[10px] font-semibold uppercase tracking-widest text-gray-400">
+            Data Sources
+          </div>
+          {dataSources.map((src, i) => (
+            <FeedItemView key={i} item={src} />
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
 // ── Single feed item renderer ────────────────────────────────────────
 
 function FeedItemView({ item }: { item: FeedItem }) {
   switch (item.kind) {
     case "thinking":
-      return (
-        <div className="flex gap-2 items-start">
-          <Brain size={14} className="text-gray-400 mt-0.5 shrink-0" />
-          <div className="text-sm text-gray-600 bg-gray-50 rounded-lg px-3 py-2 whitespace-pre-wrap leading-relaxed">
-            {item.content}
-          </div>
-        </div>
-      );
     case "message":
       return (
-        <div className="flex gap-2 items-start">
-          <MessageSquare size={14} className="text-gray-400 mt-0.5 shrink-0" />
-          <div className="text-sm text-gray-700 whitespace-pre-wrap leading-relaxed">
-            {item.content}
-          </div>
-        </div>
+        <ReasoningBlock item={item} dataSources={[]} />
       );
     case "tool":
       return (
@@ -289,13 +332,24 @@ function CatalystGroupCard({
 }) {
   const [expanded, setExpanded] = useState(defaultExpanded);
 
+  // Separate reasoning (messages/thinking) from tool calls
+  const toolItems = group.items.filter((item) => item.kind === "tool");
+  const reasoningItems = group.items.filter(
+    (item) => item.kind === "message" || item.kind === "thinking"
+  );
+
   // For ungrouped/overview items, render flat
   if (!group.ticker) {
     return (
       <div className="space-y-3">
-        {group.items.map((item, i) => (
-          <FeedItemView key={i} item={item} />
-        ))}
+        {group.items.map((item, i) => {
+          if (item.kind === "message" || item.kind === "thinking") {
+            return <ReasoningBlock key={i} item={item} dataSources={toolItems} />;
+          }
+          // Don't render tool calls standalone in overview — they appear as data sources
+          if (item.kind === "tool") return null;
+          return <FeedItemView key={i} item={item} />;
+        })}
       </div>
     );
   }
@@ -303,9 +357,6 @@ function CatalystGroupCard({
   const isBullish =
     group.trade?.kind === "trade" &&
     (group.trade.direction === "long" || group.trade.direction === "call");
-  const isBearish =
-    group.trade?.kind === "trade" &&
-    (group.trade.direction === "short" || group.trade.direction === "put");
 
   return (
     <div className="rounded-xl border border-gray-200 overflow-hidden">
@@ -351,10 +402,26 @@ function CatalystGroupCard({
       {/* Expanded content */}
       {expanded && (
         <div className="px-4 py-3 space-y-3 border-t border-gray-100">
+          {/* Render reasoning blocks with tool data sources attached */}
           {group.items
-            .filter((item) => item.kind !== "trade")
-            .map((item, i) => (
-              <FeedItemView key={i} item={item} />
+            .filter((item) => item.kind !== "trade" && item.kind !== "tool")
+            .map((item, i) => {
+              if (item.kind === "message" || item.kind === "thinking") {
+                return (
+                  <ReasoningBlock
+                    key={i}
+                    item={item}
+                    dataSources={toolItems}
+                  />
+                );
+              }
+              return <FeedItemView key={i} item={item} />;
+            })}
+
+          {/* If there are only tool calls and no reasoning text, show them directly */}
+          {reasoningItems.length === 0 &&
+            toolItems.map((item, i) => (
+              <FeedItemView key={`tool-${i}`} item={item} />
             ))}
 
           {/* Final Decision section */}
@@ -408,7 +475,6 @@ export function AgentFeed({
         <CatalystGroupCard
           key={`${group.ticker ?? "overview"}-${i}`}
           group={group}
-          // Expand the last group (active one) and overview groups
           defaultExpanded={!group.ticker || i === groups.length - 1}
         />
       ))}

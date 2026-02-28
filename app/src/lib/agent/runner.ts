@@ -50,10 +50,7 @@ export async function* runAgent(
   let portfolio = createPortfolio();
   const trades: Trade[] = [];
 
-  // Emit initial state
-  for (const scenario of allScenarios) {
-    yield { type: "scenario_loaded", scenario };
-  }
+  // Emit initial portfolio state (scenarios revealed progressively via tool calls)
   yield { type: "portfolio_update", portfolio };
 
   const ctx: ToolContext = {

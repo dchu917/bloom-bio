@@ -406,7 +406,7 @@ export function AgentFeed({
     <div className="space-y-3 pb-4">
       {groups.map((group, i) => (
         <CatalystGroupCard
-          key={group.ticker ?? `overview-${i}`}
+          key={`${group.ticker ?? "overview"}-${i}`}
           group={group}
           // Expand the last group (active one) and overview groups
           defaultExpanded={!group.ticker || i === groups.length - 1}

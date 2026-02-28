@@ -461,6 +461,7 @@ export default function TradingArenaPage() {
           scenarios={scenarios}
           trades={trades}
           positions={portfolio?.positions ?? []}
+          analyzedTickers={analyzedTickers}
           isDone={isDone}
         />
       </div>

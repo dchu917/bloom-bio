@@ -157,7 +157,7 @@ def tool_get_portfolio() -> str:
 
 @env.tool()
 def tool_get_stock_info(ticker: str) -> str:
-    """Get stock price, market cap, and catalyst details for a ticker."""
+    """Get pre-catalyst stock price and company fundamentals for a ticker. Does NOT include catalyst results."""
     state = _get_state()
     scenario = state.find_scenario(ticker)
     if not scenario:
@@ -171,11 +171,7 @@ def tool_get_stock_info(ticker: str) -> str:
         "market_cap_mm": scenario.market_cap_mm,
         "disease": scenario.disease,
         "line": scenario.line,
-        "phase": scenario.phase,
-        "trial_name": scenario.trial_name,
-        "drug_name": scenario.drug_name,
         "mechanism": scenario.mechanism,
-        "catalyst_summary": scenario.press_release_summary,
     })
 
 

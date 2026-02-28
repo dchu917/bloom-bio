@@ -126,7 +126,7 @@ export const TOOL_DEFINITIONS: ToolDefinition[] = [
     function: {
       name: "get_stock_info",
       description:
-        "Get stock information for a given ticker, including current price, market cap, and the catalyst scenario details.",
+        "Get pre-catalyst stock price and company fundamentals for a given ticker, including market cap and therapeutic area. Does NOT include catalyst results — use the press releases in your briefing for that.",
       parameters: {
         type: "object",
         properties: {
@@ -539,10 +539,6 @@ function handleGetStockInfo(
     market_cap_mm: scenario.market_cap_mm,
     disease: scenario.disease,
     line: scenario.line,
-    phase: scenario.phase,
-    trial_name: scenario.trial_name,
-    drug_name: scenario.drug_name,
     mechanism: scenario.mechanism,
-    catalyst_summary: scenario.press_release_summary,
   };
 }

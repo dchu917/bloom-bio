@@ -56,7 +56,7 @@ const TOOL_COMMANDS = [
   { name: "search_pubmed", description: "Search PubMed for clinical trial publications", params: "query, max_results" },
   { name: "execute_trade", description: "Execute a stock or options trade", params: "ticker, direction, notional, reasoning, strike" },
   { name: "get_portfolio", description: "Get current portfolio state", params: "" },
-  { name: "get_stock_info", description: "Get stock price and catalyst details", params: "ticker" },
+  { name: "get_stock_info", description: "Get pre-catalyst stock price and company fundamentals", params: "ticker" },
 ];
 
 function StrategyForm({

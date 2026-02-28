@@ -1,7 +1,15 @@
 # Data files (too large for git)
-data/clinical_trials_2020_2025.csv
 data/raw_json/
+data/full_json/
+data/final_data/
+data/*.csv
+data/*.json
+data/*.txt
 data/resume_state.json
+data/full_resume_state.json
+
+# Keep scripts
+!data/*.py
 
 # OS
 .DS_Store

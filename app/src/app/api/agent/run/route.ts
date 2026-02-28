@@ -44,62 +44,60 @@ function waitForEvent(run: RunState, afterIndex: number): Promise<void> {
 }
 
 // ── SSE streaming (shared by POST and GET) ───────────────────────────
+//
+// Uses TransformStream + writer.write() instead of ReadableStream + enqueue().
+// The `await writer.write()` creates back-pressure that forces Node.js to
+// flush each chunk to the HTTP response immediately, rather than buffering.
 
-const SSE_HEADERS = {
+const SSE_HEADERS: Record<string, string> = {
   "Content-Type": "text/event-stream",
   "Cache-Control": "no-cache, no-transform",
   Connection: "keep-alive",
   "X-Accel-Buffering": "no",
+  "Content-Encoding": "none",
 };
 
 function streamRun(run: RunState, fromIndex: number): Response {
   const encoder = new TextEncoder();
-  const cancelCtrl = new AbortController();
+  const { readable, writable } = new TransformStream();
 
-  const stream = new ReadableStream({
-    async start(controller) {
+  // Drive the stream in a detached async closure — the Response is
+  // returned immediately with the readable side.
+  (async () => {
+    const writer = writable.getWriter();
+    try {
       // First event: run ID so the client can reconnect
-      controller.enqueue(
+      await writer.write(
         encoder.encode(`data: ${JSON.stringify({ type: "run_id", id: run.id })}\n\n`)
       );
 
       let index = fromIndex;
-      while (!cancelCtrl.signal.aborted) {
-        // Flush all buffered events
+      while (true) {
+        // Flush all buffered events one-by-one (each await forces a flush)
         while (index < run.events.length) {
-          try {
-            controller.enqueue(
-              encoder.encode(`data: ${JSON.stringify(run.events[index])}\n\n`)
-            );
-          } catch {
-            return; // Stream closed
-          }
+          await writer.write(
+            encoder.encode(`data: ${JSON.stringify(run.events[index])}\n\n`)
+          );
           index++;
         }
 
         if (run.done) break;
 
-        // Wait for the next event OR client disconnect
-        await Promise.race([
-          waitForEvent(run, index),
-          new Promise<void>((r) =>
-            cancelCtrl.signal.addEventListener("abort", () => r(), { once: true })
-          ),
-        ]);
+        // Wait for the next event
+        await waitForEvent(run, index);
       }
-
+    } catch {
+      // Writer closed (client disconnected) — that's fine
+    } finally {
       try {
-        controller.close();
+        await writer.close();
       } catch {
         /* already closed */
       }
-    },
-    cancel() {
-      cancelCtrl.abort();
-    },
-  });
+    }
+  })();
 
-  return new Response(stream, { headers: SSE_HEADERS });
+  return new Response(readable, { headers: SSE_HEADERS });
 }
 
 // ── Route handlers ───────────────────────────────────────────────────

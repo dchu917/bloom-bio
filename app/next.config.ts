@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Disable gzip compression — it buffers entire SSE responses,
+  // preventing real-time streaming to the client.
+  compress: false,
 };
 
 export default nextConfig;

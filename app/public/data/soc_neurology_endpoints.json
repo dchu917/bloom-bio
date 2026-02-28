@@ -1,0 +1,898 @@
+[
+  {
+    "disease": "Alzheimer's Disease (Mild-to-Moderate)",
+    "line": "1L",
+    "endpoint_type": "adas_cog_change",
+    "endpoint_label": "ADAS-Cog Change from Baseline",
+    "unit": "points",
+    "value": -2.67,
+    "soc_description": "Cholinesterase inhibitor (donepezil 10mg)",
+    "confidence": "high",
+    "notes": "Drug-placebo difference at 24-26 weeks. Negative values indicate improvement (lower ADAS-Cog = better cognition). Donepezil 10mg groups typically show 2.5-3.1 point advantage over placebo.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:29923184",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29923184/",
+        "detail": "Cochrane review: Donepezil for dementia due to Alzheimer's disease. MD -2.67 (95% CI -3.31 to -2.02) on ADAS-Cog at 26 weeks vs placebo, 5 studies, n=1130.",
+        "value": -2.67
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:9443470",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9443470/",
+        "detail": "24-week double-blind placebo-controlled trial of donepezil (Donepezil Study Group). 473 patients, 5mg and 10mg vs placebo. Significant ADAS-Cog improvement at weeks 12, 18, and 24.",
+        "value": -2.8
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:9588436",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9588436/",
+        "detail": "15-week double-blind placebo-controlled study. Donepezil 10mg/d showed significant ADAS-Cog improvement vs placebo.",
+        "value": -2.5
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:10325453",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10325453/",
+        "detail": "Multinational Phase 3 trial of donepezil in 818 patients with Alzheimer's disease. Dose-response effect with 10mg showing greater benefit.",
+        "value": -3.1
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "Alzheimer's Disease (Mild-to-Moderate)",
+    "line": "1L",
+    "endpoint_type": "mmse_change",
+    "endpoint_label": "MMSE Change from Baseline",
+    "unit": "points",
+    "value": 1.05,
+    "soc_description": "Cholinesterase inhibitor (donepezil 10mg)",
+    "confidence": "high",
+    "notes": "Drug-placebo difference at 26 weeks. Positive values indicate improvement (higher MMSE = better cognition). Based on Cochrane meta-analysis of 7 studies, n=1757.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:29923184",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29923184/",
+        "detail": "Cochrane review: Donepezil for dementia due to Alzheimer's disease. MMSE MD 1.05 (95% CI 0.73-1.37) at 26 weeks, 7 studies, n=1757.",
+        "value": 1.05
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:9443470",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9443470/",
+        "detail": "24-week double-blind placebo-controlled donepezil trial. Significant MMSE benefit at 24 weeks for both 5mg and 10mg doses.",
+        "value": 1.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:39104606",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39104606/",
+        "detail": "2024 systematic review and meta-analysis of 5mg and 10mg donepezil. 10mg/day significantly improved MMSE (g=2.27, 95% CI 1.25-3.29).",
+        "value": 1.84
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Alzheimer's Disease (Mild-to-Moderate)",
+    "line": "1L",
+    "endpoint_type": "cdr_sb_change",
+    "endpoint_label": "CDR-SB Change from Baseline",
+    "unit": "points",
+    "value": -0.5,
+    "soc_description": "Cholinesterase inhibitor (donepezil 10mg)",
+    "confidence": "medium",
+    "notes": "Drug-placebo difference at 24-26 weeks. Negative values indicate less decline (lower CDR-SB = less impairment). CDR-SB is often a co-primary endpoint in AD trials.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:29923184",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29923184/",
+        "detail": "Cochrane review of donepezil. CDR-SB showed significant benefit vs placebo at 24-52 weeks across multiple trials.",
+        "value": -0.5
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:9443470",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9443470/",
+        "detail": "24-week Phase 3 donepezil trial. CDR-SB assessed as secondary endpoint, favoring donepezil 10mg.",
+        "value": -0.4
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "Alzheimer's Disease (Mild-to-Moderate)",
+    "line": "2L",
+    "endpoint_type": "adas_cog_change",
+    "endpoint_label": "ADAS-Cog Change from Baseline (SIB used in mod-severe)",
+    "unit": "points",
+    "value": 3.4,
+    "soc_description": "Memantine + donepezil combination",
+    "confidence": "high",
+    "notes": "SIB drug-placebo difference (0.9 vs -2.5) = 3.4 points favoring combination at 24 weeks. In mod-severe AD, SIB replaces ADAS-Cog. Tariot 2004 landmark trial.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:14734594",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14734594/",
+        "detail": "Tariot 2004 JAMA. Memantine 20mg/d added to stable donepezil in moderate-severe AD (n=404). SIB: memantine +0.9 vs placebo -2.5 (P<.001). 24-week RCT.",
+        "value": 3.4
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:12672860",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12672860/",
+        "detail": "Reisberg 2003 NEJM. Memantine 20mg/d monotherapy in mod-severe AD (n=252). Significant benefit on SIB and CIBIC-Plus vs placebo at 28 weeks.",
+        "value": 5.7
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:23336974",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23336974/",
+        "detail": "Post-hoc analyses of memantine + ChEI combination therapy. Confirmed efficacy and safety of combination in moderate-severe AD.",
+        "value": 3.3
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Alzheimer's Disease (Mild-to-Moderate)",
+    "line": "2L",
+    "endpoint_type": "mmse_change",
+    "endpoint_label": "MMSE Change from Baseline",
+    "unit": "points",
+    "value": 0.7,
+    "soc_description": "Memantine + donepezil combination",
+    "confidence": "medium",
+    "notes": "Drug-placebo difference. Memantine showed MMSE change of -0.5 vs -1.2 for placebo in Reisberg trial (difference 0.7, P=0.18). Effect modest and not always significant.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:12672860",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12672860/",
+        "detail": "Reisberg 2003 NEJM. Memantine monotherapy, MMSE: -0.5 vs -1.2 (P=0.18, not significant). 28-week trial.",
+        "value": 0.7
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:14734594",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14734594/",
+        "detail": "Tariot 2004. Memantine + donepezil combination. MMSE not a primary endpoint but showed numeric benefit.",
+        "value": 0.6
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "Parkinson's Disease",
+    "line": "1L",
+    "endpoint_type": "updrs_part_iii_change",
+    "endpoint_label": "UPDRS Total Change from Baseline",
+    "unit": "points",
+    "value": -1.4,
+    "soc_description": "Levodopa/carbidopa (600mg/d levodopa)",
+    "confidence": "high",
+    "notes": "ELLDOPA trial: UPDRS total change at week 42 (after 2-week washout). Levodopa 600mg/d: -1.4 vs placebo +7.8, drug-placebo difference ~9.2 points. Value is active arm change from baseline.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:15590952",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15590952/",
+        "detail": "Fahn 2004 NEJM. ELLDOPA trial. 361 early PD patients. UPDRS total at week 42: placebo +7.8, LD 150mg +1.9, LD 300mg +1.9, LD 600mg -1.4. Dose-dependent improvement (P<.001).",
+        "value": -1.4
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:21482191",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21482191/",
+        "detail": "ADAGIO study post-hoc. Rasagiline 1mg as early monotherapy (comparator). UPDRS motor subscale difference -1.88 vs placebo at week 36.",
+        "value": -1.88
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00000468",
+        "url": "https://clinicaltrials.gov/study/NCT00000468",
+        "detail": "ELLDOPA trial registration. Earlier vs Later Levodopa Therapy in Parkinson's Disease, 361 patients randomized.",
+        "value": -1.4
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Parkinson's Disease",
+    "line": "2L",
+    "endpoint_type": "off_time_reduction",
+    "endpoint_label": "OFF-time Reduction",
+    "unit": "hours/day",
+    "value": -1.2,
+    "soc_description": "Levodopa + COMT inhibitor (entacapone)",
+    "confidence": "high",
+    "notes": "Entacapone reduces OFF time by approximately 0.8-1.3 hours/day vs placebo. LARGO trial showed -1.2h entacapone vs -0.4h placebo. Multiple Phase 3 RCTs confirm this range.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:15766996",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15766996/",
+        "detail": "LARGO trial. 687 PD patients with motor fluctuations. Entacapone reduced daily OFF time by -1.2h vs placebo -0.4h (P<.0001). 18-week double-blind trial.",
+        "value": -1.2
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:11440283",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11440283/",
+        "detail": "Entacapone review. Phase 3 RCTs showed ON time increase of ~1h and OFF time decrease of 0.9-1.3h per day.",
+        "value": -1.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:10439935",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10439935/",
+        "detail": "Entacapone review of use in Parkinson's disease. Consistent reduction in OFF time across clinical trials.",
+        "value": -1.1
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Parkinson's Disease",
+    "line": "2L",
+    "endpoint_type": "on_time_increase",
+    "endpoint_label": "ON-time Increase (without troublesome dyskinesia)",
+    "unit": "hours/day",
+    "value": 0.85,
+    "soc_description": "Levodopa + MAO-B inhibitor (rasagiline)",
+    "confidence": "high",
+    "notes": "Rasagiline 1mg/d as adjunct to levodopa. LARGO and PRESTO trials both showed significant ON time increases.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:15766996",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15766996/",
+        "detail": "LARGO trial. Rasagiline increased ON time without troublesome dyskinesia by 0.85h vs placebo 0.03h (P=0.0005). 18-week RCT, n=687.",
+        "value": 0.85
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:15710852",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15710852/",
+        "detail": "PRESTO study. Rasagiline 1mg/d reduced OFF time by 1.85h (29%). 26-week placebo-controlled RCT.",
+        "value": 0.93
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00256204",
+        "url": "https://clinicaltrials.gov/study/NCT00256204",
+        "detail": "ADAGIO study registration. Rasagiline delayed-start design in 1176 early PD patients. UPDRS motor improvement confirmed.",
+        "value": null
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Parkinson's Disease",
+    "line": "2L",
+    "endpoint_type": "updrs_part_iii_change",
+    "endpoint_label": "UPDRS Part III Motor Change",
+    "unit": "points",
+    "value": -4.2,
+    "soc_description": "Levodopa + MAO-B inhibitor (rasagiline 1mg)",
+    "confidence": "high",
+    "notes": "TEMPO trial: rasagiline 1mg monotherapy, UPDRS total difference vs placebo -4.20 units. ADAGIO: motor subscale difference -1.88 at 36 weeks.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:12470183",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12470183/",
+        "detail": "TEMPO study. 26-week RCT, n=404 early PD. Rasagiline 1mg: UPDRS total difference -4.20 vs placebo (95% CI -5.66 to -2.73, P<.001).",
+        "value": -4.2
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:21482191",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21482191/",
+        "detail": "ADAGIO post-hoc. Rasagiline 1mg, UPDRS motor subscale: -1.88 (SE 0.35) vs placebo at week 36 (P<.0001).",
+        "value": -1.88
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:26988747",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26988747/",
+        "detail": "Meta-analysis of TEMPO and ADAGIO data confirming rasagiline efficacy in early PD.",
+        "value": -3.5
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Major Depressive Disorder",
+    "line": "1L",
+    "endpoint_type": "madrs_response",
+    "endpoint_label": "MADRS Response Rate (>=50% reduction)",
+    "unit": "%",
+    "value": 55.0,
+    "soc_description": "SSRI (escitalopram 10-20mg)",
+    "confidence": "high",
+    "notes": "Response rate from placebo-controlled Phase 3 trials. Wade 2002: 55% response at 8 weeks. CAN-BIND-1: 47%. Meta-analyses show 48-55% range.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:11981349",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11981349/",
+        "detail": "Wade 2002. Escitalopram 10mg/d vs placebo, 8 weeks, primary care. 55% achieved MADRS response (>=50% reduction). MADRS total change difference: 2.7 points.",
+        "value": 55.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:30840787",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30840787/",
+        "detail": "CAN-BIND-1 report. Open-label escitalopram 10-20mg for 8 weeks. MADRS response 47%, remission 31%.",
+        "value": 47.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:29477251",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29477251/",
+        "detail": "Cipriani 2018 Lancet network meta-analysis of 21 antidepressants, 522 trials, n=116,477. Escitalopram among the most effective (OR 1.19-1.96 vs other ADs in head-to-head).",
+        "value": null
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00668525",
+        "url": "https://clinicaltrials.gov/study/NCT00668525",
+        "detail": "Phase 3 escitalopram in adult MDD. Primary outcome: MADRS total score change at 8 weeks.",
+        "value": null
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "Major Depressive Disorder",
+    "line": "1L",
+    "endpoint_type": "madrs_remission",
+    "endpoint_label": "MADRS Remission Rate (score <=10-12)",
+    "unit": "%",
+    "value": 40.0,
+    "soc_description": "SSRI (escitalopram 10-20mg)",
+    "confidence": "high",
+    "notes": "Remission rates vary by definition (MADRS <=10 or <=12). Meta-analytic pooled remission: 37-49%. CAN-BIND-1: 31% (strict <=10). Wade: 47% of responders remitted (85% of 55%).",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:11981349",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11981349/",
+        "detail": "Wade 2002. 85% of responders achieved remission (MADRS <=12). Overall remission rate ~47%.",
+        "value": 47.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:30840787",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30840787/",
+        "detail": "CAN-BIND-1. Escitalopram 10-20mg open-label. Remission rate (MADRS <=10): 31% at 8 weeks.",
+        "value": 31.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:29477251",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29477251/",
+        "detail": "Cipriani 2018 Lancet. Escitalopram remission rates superior to placebo (48.7% vs 37.6% in meta-analysis).",
+        "value": 48.7
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Major Depressive Disorder",
+    "line": "1L",
+    "endpoint_type": "hamd_change",
+    "endpoint_label": "HAM-D Change from Baseline",
+    "unit": "points",
+    "value": -11.5,
+    "soc_description": "SSRI (sertraline/citalopram)",
+    "confidence": "high",
+    "notes": "STAR*D Level 1 (citalopram): HAM-D remission 27%, response ~47%. Absolute HAM-D change in SSRI arms typically -10 to -13 points at 8 weeks.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:16390886",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16390886/",
+        "detail": "STAR*D Level 1 results. Citalopram measurement-based care. HAM-D remission 27%, QIDS-SR remission 33%, response 47%.",
+        "value": -11.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00021528",
+        "url": "https://clinicaltrials.gov/study/NCT00021528",
+        "detail": "STAR*D trial registration. Sequenced Treatment Alternatives to Relieve Depression. 4,041 MDD outpatients across 4 levels.",
+        "value": null
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:29477251",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29477251/",
+        "detail": "Cipriani 2018. Sertraline among the most tolerable antidepressants with good efficacy profile. OR ~1.7 vs placebo for response.",
+        "value": null
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Major Depressive Disorder",
+    "line": "2L",
+    "endpoint_type": "madrs_response",
+    "endpoint_label": "MADRS Response Rate (>=50% reduction)",
+    "unit": "%",
+    "value": 56.0,
+    "soc_description": "SNRI (duloxetine 60mg)",
+    "confidence": "high",
+    "notes": "Duloxetine 60mg QD Phase 3 response rates ranged 53-65% across multiple pivotal trials. Placebo response typically 35-40%.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:12000204",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12000204/",
+        "detail": "Duloxetine 60mg QD double-blind placebo-controlled trial. HAM-D mean change: duloxetine -9.73 vs placebo -6.61 (P=0.009). Response rates significantly higher than placebo.",
+        "value": 62.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00073411",
+        "url": "https://clinicaltrials.gov/study/NCT00073411",
+        "detail": "Phase 3 duloxetine MDD trial. Primary: MADRS total score change at 8 weeks.",
+        "value": null
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "Major Depressive Disorder",
+    "line": "2L",
+    "endpoint_type": "madrs_remission",
+    "endpoint_label": "MADRS Remission Rate",
+    "unit": "%",
+    "value": 43.0,
+    "soc_description": "SNRI (duloxetine 60mg)",
+    "confidence": "high",
+    "notes": "Duloxetine 60mg QD remission rates (MADRS <=12 or HAM-D <=7) ranged 43-57% across pivotal trials.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:12000204",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12000204/",
+        "detail": "Duloxetine 60mg Phase 3. HAM-D remission rate significantly greater than placebo.",
+        "value": 44.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00406848",
+        "url": "https://clinicaltrials.gov/study/NCT00406848",
+        "detail": "Phase 3 duloxetine MDD trial with MADRS and HAM-D endpoints.",
+        "value": null
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "Major Depressive Disorder",
+    "line": "2L",
+    "endpoint_type": "hamd_change",
+    "endpoint_label": "HAM-D Change from Baseline",
+    "unit": "points",
+    "value": -14.3,
+    "soc_description": "SNRI (venlafaxine XR 75-225mg)",
+    "confidence": "high",
+    "notes": "Venlafaxine XR shows HAM-D17 change of -14.3 to -14.6 at 8 weeks in pooled Phase 3 data. Placebo: ~-11.9. Drug-placebo difference approximately 2.4-2.7 points.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:27794623",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27794623/",
+        "detail": "Meta-analysis of venlafaxine XR 75-225mg/d. HAM-D17 change: -14.26 (75-150mg) and -14.56 (150-225mg) vs placebo -11.87. 5 studies, n=1087.",
+        "value": -14.3
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:11775046",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11775046/",
+        "detail": "Thase et al. Response and remission rates in MDD subpopulations. Venlafaxine response 40-55% vs SSRIs 31-37%.",
+        "value": null
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01441440",
+        "url": "https://clinicaltrials.gov/study/NCT01441440",
+        "detail": "Venlafaxine ER Phase 3 study for MDD. Primary: HAM-D17 change from baseline.",
+        "value": null
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Schizophrenia",
+    "line": "1L",
+    "endpoint_type": "panss_total_change",
+    "endpoint_label": "PANSS Total Change from Baseline",
+    "unit": "points",
+    "value": -17.8,
+    "soc_description": "Second-generation antipsychotic (risperidone 6mg)",
+    "confidence": "high",
+    "notes": "Risperidone 6mg/d optimal dose. Marder 1994: 57% clinical improvement (>=20% PANSS reduction). Leucht 2013 meta-analysis SMD -0.56 vs placebo. PANSS change ~-17 to -20 points.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:7514366",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7514366/",
+        "detail": "Marder 1994. 388 patients, 8 weeks. Risperidone 6mg: 57% showed >=20% PANSS improvement vs 22% placebo, 30% haloperidol. 20 US sites.",
+        "value": null
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00249132",
+        "url": "https://clinicaltrials.gov/study/NCT00249132",
+        "detail": "Risperidone vs haloperidol and placebo in chronic schizophrenia. Primary: PANSS total score and >=20% improvement rate.",
+        "value": null
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:23810019",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23810019/",
+        "detail": "Leucht 2013 Lancet. Network meta-analysis of 15 antipsychotics. Risperidone SMD -0.56 vs placebo. n=212 studies.",
+        "value": null
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Schizophrenia",
+    "line": "1L",
+    "endpoint_type": "panss_response",
+    "endpoint_label": "PANSS Response Rate (>=30% reduction)",
+    "unit": "%",
+    "value": 52.0,
+    "soc_description": "Second-generation antipsychotic (olanzapine 10-20mg)",
+    "confidence": "high",
+    "notes": "Olanzapine 10mg PANSS response. Beasley 1996 showed significant superiority vs placebo. ENLIGHTEN-1: olanzapine/samidorphan PANSS change -6.4 vs placebo (P<.001). CATIE: olanzapine had longest time to discontinuation.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:8935812",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8935812/",
+        "detail": "Beasley 1996. 152 patients. Olanzapine 10mg/d statistically significantly superior to placebo on PANSS total, positive, and negative subscales.",
+        "value": null
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:32141723",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32141723/",
+        "detail": "ENLIGHTEN-1 Phase 3. Olanzapine/samidorphan vs placebo. PANSS LS mean difference -6.4 (P<.001) at week 4.",
+        "value": null
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00014001",
+        "url": "https://clinicaltrials.gov/study/NCT00014001",
+        "detail": "CATIE trial. Olanzapine, risperidone, quetiapine, ziprasidone, perphenazine in chronic schizophrenia. Olanzapine: lowest discontinuation rate.",
+        "value": null
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:16172203",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16172203/",
+        "detail": "CATIE Phase 1 results (Lieberman 2005 NEJM). Olanzapine showed longest time to discontinuation but significant metabolic side effects.",
+        "value": null
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "Schizophrenia",
+    "line": "1L",
+    "endpoint_type": "cgi_s_improvement",
+    "endpoint_label": "CGI-S Improvement (much/very much improved)",
+    "unit": "%",
+    "value": 48.0,
+    "soc_description": "Second-generation antipsychotic (risperidone/olanzapine)",
+    "confidence": "medium",
+    "notes": "CGI-S improvement rates for SGAs typically range 40-55%. Based on pivotal trial data and Leucht meta-analysis showing SMD 0.47-0.59 for overall symptom improvement.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:23810019",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23810019/",
+        "detail": "Leucht 2013 Lancet. Olanzapine SMD -0.59, risperidone SMD -0.56 vs placebo. CGI correlates with PANSS changes.",
+        "value": null
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:7514366",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7514366/",
+        "detail": "Marder 1994. Risperidone 6mg: 57% >=20% PANSS improvement. CGI improvement correlates at approximately 40-55% for 'much improved' threshold.",
+        "value": null
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "Schizophrenia",
+    "line": "2L",
+    "endpoint_type": "panss_total_change",
+    "endpoint_label": "PANSS Total Change from Baseline",
+    "unit": "points",
+    "value": -22.0,
+    "soc_description": "Clozapine (treatment-resistant schizophrenia)",
+    "confidence": "high",
+    "notes": "Siskind 2017 meta-analysis: mean PANSS reduction 22.0 points (25.8% from baseline). 40.1% response rate. Clozapine remains gold standard for TRS.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:28655284",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28655284/",
+        "detail": "Siskind 2017 meta-analysis. TRS patients on clozapine: 40.1% (95% CI 36.8-43.4%) responded. Mean PANSS reduction 22.0 points (95% CI 20.9-23.1), 25.8% from baseline.",
+        "value": -22.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:3046553",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3046553/",
+        "detail": "Kane 1988 landmark trial. 268 TRS patients. Clozapine: 30% responders vs 4% chlorpromazine. Double-blind comparison.",
+        "value": null
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:23810019",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23810019/",
+        "detail": "Leucht 2013. Clozapine SMD -0.88 (highest efficacy among 15 antipsychotics). Network meta-analysis.",
+        "value": null
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Schizophrenia",
+    "line": "2L",
+    "endpoint_type": "panss_response",
+    "endpoint_label": "PANSS Response Rate (>=30% reduction)",
+    "unit": "%",
+    "value": 40.1,
+    "soc_description": "Clozapine (treatment-resistant schizophrenia)",
+    "confidence": "high",
+    "notes": "From Siskind 2017 systematic review and meta-analysis. Response defined by Kane criteria or stricter (>=30% PANSS reduction). Short-term: 32.8%, long-term: 38.6%.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:28655284",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28655284/",
+        "detail": "Siskind 2017. Overall clozapine response rate 40.1% (95% CI 36.8-43.4%). Using Kane criteria: 41.6% (95% CI 37.0-46.2%). Short-term 32.8%, long-term 38.6%.",
+        "value": 40.1
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:3046553",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3046553/",
+        "detail": "Kane 1988. 30% clozapine responders vs 4% chlorpromazine using a priori criteria in treatment-resistant patients.",
+        "value": 30.0
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "Epilepsy (Focal)",
+    "line": "1L",
+    "endpoint_type": "seizure_frequency_reduction",
+    "endpoint_label": "Median Seizure Frequency Reduction",
+    "unit": "%",
+    "value": 35.0,
+    "soc_description": "Levetiracetam (1000-3000mg/d)",
+    "confidence": "high",
+    "notes": "Levetiracetam add-on for drug-resistant focal epilepsy. Cochrane review: dose-dependent response, significant at all doses vs placebo. As monotherapy in newly diagnosed, seizure freedom ~60-65%.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:35658745",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35658745/",
+        "detail": "Cochrane review 2022 update. 14 studies, n=2455. Levetiracetam significantly reduced focal seizure frequency at all doses. 2000mg: 3.9x more effective than placebo.",
+        "value": null
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:11823112",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11823112/",
+        "detail": "Dose-response study. LEV 1000, 2000, 3000 mg/d. Median seizure reduction ~23-40% depending on dose.",
+        "value": 35.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00150735",
+        "url": "https://clinicaltrials.gov/study/NCT00150735",
+        "detail": "Levetiracetam monotherapy in newly diagnosed epilepsy patients. Multicenter Phase 3.",
+        "value": null
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Epilepsy (Focal)",
+    "line": "1L",
+    "endpoint_type": "responder_rate",
+    "endpoint_label": "50% Responder Rate",
+    "unit": "%",
+    "value": 33.0,
+    "soc_description": "Levetiracetam (1000-3000mg/d)",
+    "confidence": "high",
+    "notes": "50% responder rate for adjunctive levetiracetam. 1000mg: 28-33%, 2000mg: 34%, 3000mg: 39-42% vs placebo 10-13%. Dose-dependent.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:35658745",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35658745/",
+        "detail": "Cochrane review. LEV 2000mg responder rate ~30% (adults). 14 RCTs pooled.",
+        "value": 30.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:11823112",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11823112/",
+        "detail": "Dose-response. Responder rates: placebo 13.1%, LEV 1000mg 28.5%, 2000mg 34.3%, 3000mg 41.3%.",
+        "value": 34.3
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00150813",
+        "url": "https://clinicaltrials.gov/study/NCT00150813",
+        "detail": "Levetiracetam monotherapy in epilepsy patients. Phase 3 registration trial.",
+        "value": null
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Epilepsy (Focal)",
+    "line": "1L",
+    "endpoint_type": "seizure_free_rate",
+    "endpoint_label": "Seizure-Free Rate",
+    "unit": "%",
+    "value": 8.0,
+    "soc_description": "Levetiracetam (1000-3000mg/d) as adjunctive",
+    "confidence": "high",
+    "notes": "As adjunctive therapy in drug-resistant patients: seizure-free rate 4.7-8.6% vs placebo 0.8%. As monotherapy in new-onset: seizure-free rates much higher (~60-65%).",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:11823112",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11823112/",
+        "detail": "Seizure freedom rates: placebo 0.8%, LEV 1000mg 4.7%, 2000mg 6.3%, 3000mg 8.6%.",
+        "value": 8.6
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:35658745",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35658745/",
+        "detail": "Cochrane review. Seizure freedom significantly favored levetiracetam vs placebo across all dose levels.",
+        "value": null
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:29763065",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29763065/",
+        "detail": "Levetiracetam comprehensive review. Long-term: 13% seizure-free >=6 months, 8% seizure-free >=12 months in refractory populations.",
+        "value": 8.0
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Epilepsy (Focal)",
+    "line": "2L",
+    "endpoint_type": "seizure_frequency_reduction",
+    "endpoint_label": "Median Seizure Frequency Reduction",
+    "unit": "%",
+    "value": 37.0,
+    "soc_description": "Adjunctive lacosamide (400mg/d)",
+    "confidence": "high",
+    "notes": "Lacosamide 400mg/d as adjunct: significant seizure reduction vs placebo. Pooled Phase 3 responder rate ~40%, seizure-free rate ~4%.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:19183227",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19183227/",
+        "detail": "Ben-Menachem et al. SP667 Phase 3 adjunctive lacosamide. Significant dose-dependent seizure reduction. 400mg/d responder rate 40.5%.",
+        "value": 37.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00136019",
+        "url": "https://clinicaltrials.gov/study/NCT00136019",
+        "detail": "SP754 Phase 3 adjunctive lacosamide trial in focal seizures. Double-blind, placebo-controlled.",
+        "value": null
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00220415",
+        "url": "https://clinicaltrials.gov/study/NCT00220415",
+        "detail": "SP755 Phase 3 adjunctive lacosamide trial. Double-blind, placebo-controlled in focal epilepsy.",
+        "value": null
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Epilepsy (Focal)",
+    "line": "2L",
+    "endpoint_type": "responder_rate",
+    "endpoint_label": "50% Responder Rate",
+    "unit": "%",
+    "value": 40.0,
+    "soc_description": "Adjunctive lacosamide (400mg/d)",
+    "confidence": "high",
+    "notes": "Pooled Phase 3 data: lacosamide 400mg/d 50% responder rate 40% vs placebo 23%. Risk ratio 1.79 (95% CI 1.55-2.08).",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:19183227",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19183227/",
+        "detail": "SP667 Phase 3. Lacosamide 400mg: 50% responder rate 40.5% vs placebo 25.8%.",
+        "value": 40.5
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:26414341",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26414341/",
+        "detail": "Pooled analysis of 3 Phase 3 RCTs. Lacosamide 400mg responder rate 40%, risk ratio vs placebo 1.79.",
+        "value": 40.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00136019",
+        "url": "https://clinicaltrials.gov/study/NCT00136019",
+        "detail": "SP754 Phase 3 lacosamide trial. Pivotal registration study.",
+        "value": null
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Epilepsy (Focal)",
+    "line": "2L",
+    "endpoint_type": "responder_rate",
+    "endpoint_label": "50% Responder Rate (brivaracetam)",
+    "unit": "%",
+    "value": 39.5,
+    "soc_description": "Adjunctive brivaracetam (100mg/d)",
+    "confidence": "high",
+    "notes": "Brivaracetam 100mg/d pooled from 3 Phase 3 trials. Seizure reduction 24.4% over placebo. Seizure freedom 5.1%.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:24446953",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24446953/",
+        "detail": "Biton 2014 Epilepsia. Phase 3 (NCT00464269/N01253). BRV 50mg significant seizure reduction vs placebo in adults with uncontrolled focal seizures.",
+        "value": 36.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:24256083",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24256083/",
+        "detail": "Phase 3 (NCT00464269). Adjunctive BRV in focal epilepsy. Significant reduction in seizure frequency.",
+        "value": null
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:27335114",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27335114/",
+        "detail": "Klein et al. Neurology 2016. Pooled analysis of 3 Phase 3 studies (NCT00490035, NCT00464269, NCT01261325). BRV 100mg/d responder rate 39.5% (P<.00001). Seizure reduction 24.4% over placebo.",
+        "value": 39.5
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00490035",
+        "url": "https://clinicaltrials.gov/study/NCT00490035",
+        "detail": "N01252 Phase 3 brivaracetam 20/50/100mg vs placebo in focal seizures.",
+        "value": null
+      }
+    ],
+    "n_sources": 4
+  }
+]

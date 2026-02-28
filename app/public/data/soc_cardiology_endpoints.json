@@ -1,0 +1,1045 @@
+[
+  {
+    "disease": "Heart Failure with Reduced EF (HFrEF)",
+    "line": "1L",
+    "endpoint_type": "cv_death_or_hf_hospitalization",
+    "endpoint_label": "CV Death or HF Hospitalization",
+    "unit": "%",
+    "value": 26.5,
+    "soc_description": "ACEi (enalapril) + beta-blocker + MRA (standard HFrEF therapy)",
+    "confidence": "high",
+    "notes": "Enalapril arm of PARADIGM-HF represents gold-standard ACEi-based therapy. SOLVD Treatment Trial established ACEi benefit. Placebo arms of SGLT2i trials on top of standard SOC also informative.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01035255",
+        "url": "https://clinicaltrials.gov/study/NCT01035255",
+        "detail": "PARADIGM-HF: Enalapril arm (active comparator) in 4212 HFrEF patients; 26.5% primary composite event rate over median 27 months",
+        "value": 26.5
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03036124",
+        "url": "https://clinicaltrials.gov/study/NCT03036124",
+        "detail": "DAPA-HF: Placebo arm (on background SOC incl ACEi/ARB+BB+MRA); 21.2% primary composite over median 18.2 months",
+        "value": 21.2
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03057977",
+        "url": "https://clinicaltrials.gov/study/NCT03057977",
+        "detail": "EMPEROR-Reduced: Placebo arm (on background SOC); 24.7% primary composite over median 16 months",
+        "value": 24.7
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 25176015",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25176015/",
+        "detail": "PARADIGM-HF primary publication (McMurray et al., NEJM 2014). Enalapril arm event rate 26.5%.",
+        "value": 26.5
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "Heart Failure with Reduced EF (HFrEF)",
+    "line": "1L",
+    "endpoint_type": "all_cause_mortality",
+    "endpoint_label": "All-Cause Mortality",
+    "unit": "%",
+    "value": 19.8,
+    "soc_description": "ACEi (enalapril) + beta-blocker + MRA (standard HFrEF therapy)",
+    "confidence": "high",
+    "notes": "Enalapril arm from PARADIGM-HF (19.8%); SOLVD Treatment enalapril arm (35.2% over 41 months). DAPA-HF placebo arm 13.9% over 18.2 months.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01035255",
+        "url": "https://clinicaltrials.gov/study/NCT01035255",
+        "detail": "PARADIGM-HF: Enalapril arm all-cause mortality 19.8% over median 27 months",
+        "value": 19.8
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00000516",
+        "url": "https://clinicaltrials.gov/study/NCT00000516",
+        "detail": "SOLVD Treatment: Enalapril arm all-cause mortality 35.2% over mean 41.4 months (placebo 39.7%)",
+        "value": 35.2
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03036124",
+        "url": "https://clinicaltrials.gov/study/NCT03036124",
+        "detail": "DAPA-HF: Placebo arm all-cause mortality 13.9% over median 18.2 months",
+        "value": 13.9
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 2057034",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2057034/",
+        "detail": "SOLVD Treatment Trial primary publication (NEJM 1991). Enalapril 35.2% vs placebo 39.7% mortality.",
+        "value": 35.2
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "Heart Failure with Reduced EF (HFrEF)",
+    "line": "1L",
+    "endpoint_type": "hf_hospitalization",
+    "endpoint_label": "HF Hospitalization Rate",
+    "unit": "%",
+    "value": 13.7,
+    "soc_description": "ACEi/ARB + beta-blocker + MRA (standard HFrEF therapy)",
+    "confidence": "high",
+    "notes": "Placebo arm rates on background SOC from DAPA-HF and EMPEROR-Reduced represent modern SOC HF hospitalization rates.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03036124",
+        "url": "https://clinicaltrials.gov/study/NCT03036124",
+        "detail": "DAPA-HF: Placebo arm first worsening HF event 13.7% (HF hospitalization 13.4%) over median 18.2 months",
+        "value": 13.7
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03057977",
+        "url": "https://clinicaltrials.gov/study/NCT03057977",
+        "detail": "EMPEROR-Reduced: Placebo arm HF hospitalization 18.3% over median 16 months",
+        "value": 18.3
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 31535829",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31535829/",
+        "detail": "DAPA-HF primary publication (McMurray et al., NEJM 2019). Placebo arm HF hosp 13.4%.",
+        "value": 13.4
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Heart Failure with Reduced EF (HFrEF)",
+    "line": "2L",
+    "endpoint_type": "cv_death_or_hf_hospitalization",
+    "endpoint_label": "CV Death or HF Hospitalization",
+    "unit": "%",
+    "value": 16.3,
+    "soc_description": "Add SGLT2i (dapagliflozin/empagliflozin) to standard therapy",
+    "confidence": "high",
+    "notes": "DAPA-HF dapagliflozin arm 16.3% vs placebo 21.2% (HR 0.74). EMPEROR-Reduced empagliflozin HR 0.75. PARADIGM-HF sacubitril/valsartan arm 21.8% vs enalapril 26.5% (HR 0.80).",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03036124",
+        "url": "https://clinicaltrials.gov/study/NCT03036124",
+        "detail": "DAPA-HF: Dapagliflozin arm 16.3% primary composite (HR 0.74 vs placebo); median 18.2 months",
+        "value": 16.3
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03057977",
+        "url": "https://clinicaltrials.gov/study/NCT03057977",
+        "detail": "EMPEROR-Reduced: Empagliflozin arm HR 0.75 for CV death/HF hospitalization vs placebo; 3730 patients",
+        "value": null
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01035255",
+        "url": "https://clinicaltrials.gov/study/NCT01035255",
+        "detail": "PARADIGM-HF: Sacubitril/valsartan arm 21.8% vs enalapril 26.5% (HR 0.80); median 27 months",
+        "value": 21.8
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 32865377",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32865377/",
+        "detail": "EMPEROR-Reduced primary publication (Packer et al., NEJM 2020). HR 0.75 (95% CI 0.65-0.86).",
+        "value": null
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "Heart Failure with Reduced EF (HFrEF)",
+    "line": "2L",
+    "endpoint_type": "all_cause_mortality",
+    "endpoint_label": "All-Cause Mortality",
+    "unit": "%",
+    "value": 11.6,
+    "soc_description": "Add SGLT2i (dapagliflozin) or sacubitril/valsartan to standard therapy",
+    "confidence": "high",
+    "notes": "DAPA-HF dapagliflozin arm 11.6% all-cause mortality vs placebo 13.9%. PARADIGM-HF sacubitril/valsartan 17.0% vs enalapril 19.8%.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03036124",
+        "url": "https://clinicaltrials.gov/study/NCT03036124",
+        "detail": "DAPA-HF: Dapagliflozin arm all-cause mortality 11.6% vs placebo 13.9% over median 18.2 months",
+        "value": 11.6
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01035255",
+        "url": "https://clinicaltrials.gov/study/NCT01035255",
+        "detail": "PARADIGM-HF: Sacubitril/valsartan arm all-cause mortality 17.0% vs enalapril 19.8% over median 27 months",
+        "value": 17.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 31535829",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31535829/",
+        "detail": "DAPA-HF primary publication (McMurray et al., NEJM 2019). Dapagliflozin all-cause mortality 11.6%.",
+        "value": 11.6
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Heart Failure with Reduced EF (HFrEF)",
+    "line": "2L",
+    "endpoint_type": "hf_hospitalization",
+    "endpoint_label": "HF Hospitalization Rate",
+    "unit": "%",
+    "value": 10.0,
+    "soc_description": "Add SGLT2i (dapagliflozin) to standard therapy",
+    "confidence": "high",
+    "notes": "DAPA-HF dapagliflozin arm: first worsening HF event 10.0% vs placebo 13.7% (HR 0.70).",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03036124",
+        "url": "https://clinicaltrials.gov/study/NCT03036124",
+        "detail": "DAPA-HF: Dapagliflozin arm worsening HF event 10.0% vs placebo 13.7% (HR 0.70, 95% CI 0.59-0.83)",
+        "value": 10.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03057977",
+        "url": "https://clinicaltrials.gov/study/NCT03057977",
+        "detail": "EMPEROR-Reduced: Empagliflozin reduced total HF hospitalizations HR 0.70 (95% CI 0.58-0.85)",
+        "value": null
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 31535829",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31535829/",
+        "detail": "DAPA-HF primary publication. Dapagliflozin HF hosp HR 0.70.",
+        "value": 10.0
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Type 2 Diabetes",
+    "line": "1L",
+    "endpoint_type": "hba1c_reduction",
+    "endpoint_label": "HbA1c Reduction from Baseline",
+    "unit": "%",
+    "value": 1.12,
+    "soc_description": "Metformin monotherapy",
+    "confidence": "high",
+    "notes": "Meta-analyses show metformin monotherapy reduces HbA1c by ~1.12% vs placebo. DeFronzo 1995 showed 1.4% absolute reduction (from 8.6% to 7.1%). Hirst 2012 meta-analysis found 1.12% (95% CI 0.92-1.32).",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID 7623902",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7623902/",
+        "detail": "DeFronzo et al. (NEJM 1995): Multicenter Metformin Study, 289 patients. HbA1c reduced to 7.1% (metformin) vs 8.6% (placebo) at 29 weeks, ~1.4% reduction.",
+        "value": 1.4
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 22275444",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22275444/",
+        "detail": "Hirst et al. (Diabetes Care 2012): Meta-analysis quantifying metformin effect. HbA1c reduction 1.12% (95% CI 0.92-1.32) vs placebo.",
+        "value": 1.12
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 9742977",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9742977/",
+        "detail": "UKPDS 34 (Lancet 1998): Metformin in overweight T2D patients. Median HbA1c 7.4% in metformin group vs 8.0% conventional; 0.6% difference.",
+        "value": 0.6
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 32501595",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32501595/",
+        "detail": "Cochrane review: Metformin monotherapy for adults with type 2 diabetes mellitus (2020).",
+        "value": null
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "Type 2 Diabetes",
+    "line": "1L",
+    "endpoint_type": "hba1c_goal_attainment",
+    "endpoint_label": "HbA1c <7% Attainment",
+    "unit": "%",
+    "value": 51,
+    "soc_description": "Metformin monotherapy",
+    "confidence": "medium",
+    "notes": "Clinical trials and real-world studies show 36-67% achieving HbA1c <7% with metformin monotherapy, depending on baseline HbA1c and duration. Representative estimate ~51%.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID 7623902",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7623902/",
+        "detail": "DeFronzo 1995: Metformin achieved mean HbA1c 7.1% from baseline ~8.4%; a substantial proportion achieved <7%.",
+        "value": null
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 9742977",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9742977/",
+        "detail": "UKPDS 34 (Lancet 1998): Median HbA1c 7.4% with metformin; ~50% below 7% depending on disease duration.",
+        "value": null
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "Type 2 Diabetes",
+    "line": "1L",
+    "endpoint_type": "weight_change",
+    "endpoint_label": "Weight Change",
+    "unit": "kg",
+    "value": -1.0,
+    "soc_description": "Metformin monotherapy",
+    "confidence": "high",
+    "notes": "Metformin is weight-neutral to mildly weight-reducing. DPP showed -2.1 kg over 2.8 years. DeFronzo 1995: -0.6 kg at 29 weeks. Typical range -0.6 to -2.0 kg.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID 7623902",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7623902/",
+        "detail": "DeFronzo 1995: Metformin group lost 0.6 kg at 29 weeks (placebo lost 1.1 kg, NS).",
+        "value": -0.6
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 9742977",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9742977/",
+        "detail": "UKPDS 34: Metformin associated with less weight gain than sulfonylurea/insulin in overweight T2D.",
+        "value": null
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 30874963",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30874963/",
+        "detail": "Metformin Mechanisms in Human Obesity and Weight Loss review (Curr Obes Rep 2019). DPP: -2.1 kg over 2.8 yrs.",
+        "value": -2.1
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Type 2 Diabetes",
+    "line": "2L",
+    "endpoint_type": "hba1c_reduction",
+    "endpoint_label": "HbA1c Reduction from Baseline",
+    "unit": "%",
+    "value": 0.77,
+    "soc_description": "Metformin + SGLT2i (empagliflozin) or metformin + DPP-4i (sitagliptin) or metformin + sulfonylurea",
+    "confidence": "high",
+    "notes": "Add-on therapies to metformin: SGLT2i reduces HbA1c by 0.6-0.8%; DPP-4i by 0.65-1.1%; sulfonylurea by ~0.8%. Values represent additional reduction from the add-on agent.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01159600",
+        "url": "https://clinicaltrials.gov/study/NCT01159600",
+        "detail": "EMPA-REG MET: Empagliflozin 25mg add-on to metformin. HbA1c reduction -0.77% (10mg: -0.70%) at 24 weeks.",
+        "value": 0.77
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00968812",
+        "url": "https://clinicaltrials.gov/study/NCT00968812",
+        "detail": "Canagliflozin vs glimepiride as add-on to metformin. Phase 3, 1450 patients, 52-week core period.",
+        "value": null
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 17300595",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17300595/",
+        "detail": "Sitagliptin vs glipizide add-on to metformin (Nauck et al. 2007): Sitagliptin HbA1c reduction -0.67% at 52 weeks.",
+        "value": 0.67
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01986881",
+        "url": "https://clinicaltrials.gov/study/NCT01986881",
+        "detail": "VERTIS CV substudy: Ertugliflozin add-on to metformin+SU. Placebo-adjusted HbA1c -0.66% to -0.75%.",
+        "value": 0.7
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "Type 2 Diabetes",
+    "line": "2L",
+    "endpoint_type": "weight_change",
+    "endpoint_label": "Weight Change",
+    "unit": "kg",
+    "value": -2.5,
+    "soc_description": "Metformin + SGLT2i (empagliflozin/dapagliflozin)",
+    "confidence": "high",
+    "notes": "SGLT2i add-on to metformin shows -2 to -3 kg weight loss. DPP-4i is weight-neutral (~0 kg). Sulfonylureas cause +1 to +2 kg weight gain.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01159600",
+        "url": "https://clinicaltrials.gov/study/NCT01159600",
+        "detail": "EMPA-REG MET: Empagliflozin 25mg add-on to metformin. Weight change -2.46 kg (10mg: -2.08 kg) at 24 weeks.",
+        "value": -2.46
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 17300595",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17300595/",
+        "detail": "Sitagliptin vs glipizide: Sitagliptin -1.5 kg weight loss vs glipizide +1.1 kg at 52 weeks.",
+        "value": -1.5
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 26984361",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26984361/",
+        "detail": "Canagliflozin vs glimepiride on metformin: greater simultaneous HbA1c and body weight reduction with SGLT2i.",
+        "value": null
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Type 2 Diabetes",
+    "line": "2L",
+    "endpoint_type": "hba1c_goal_attainment",
+    "endpoint_label": "HbA1c <7% Attainment",
+    "unit": "%",
+    "value": 55,
+    "soc_description": "Metformin + second-line agent (SGLT2i, DPP-4i, or sulfonylurea)",
+    "confidence": "medium",
+    "notes": "Combination therapy with metformin generally improves goal attainment by 10-20% over monotherapy. Approximate 50-60% goal attainment depending on baseline HbA1c and agent choice.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01159600",
+        "url": "https://clinicaltrials.gov/study/NCT01159600",
+        "detail": "EMPA-REG MET: Higher proportion achieving HbA1c <7% with empagliflozin + metformin vs placebo + metformin.",
+        "value": null
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 17300595",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17300595/",
+        "detail": "Sitagliptin add-on to metformin: ~60% achieved HbA1c <7% with sitagliptin vs similar rates with glipizide.",
+        "value": 60
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "Hypertension",
+    "line": "1L",
+    "endpoint_type": "sbp_reduction",
+    "endpoint_label": "SBP Reduction",
+    "unit": "mmHg",
+    "value": 15.0,
+    "soc_description": "ACEi or ARB or CCB monotherapy",
+    "confidence": "high",
+    "notes": "ALLHAT showed SBP reductions of ~15 mmHg with monotherapy (amlodipine/lisinopril/chlorthalidone). Amlodipine meta-analysis: -17.5 mmHg. SPRINT standard arm achieved 136 mmHg from baseline ~140 mmHg.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00000542",
+        "url": "https://clinicaltrials.gov/study/NCT00000542",
+        "detail": "ALLHAT: 33,357 patients randomized to chlorthalidone, amlodipine, or lisinopril. Baseline SBP ~146 mmHg; achieved ~134-136 mmHg on monotherapy.",
+        "value": 12.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 12479763",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12479763/",
+        "detail": "ALLHAT primary publication (JAMA 2002). Blood pressure reduction across all arms ~10-15 mmHg SBP.",
+        "value": 14.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 12637111",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12637111/",
+        "detail": "Amlodipine SBP reduction meta-analysis (Clin Ther 2003): Mean SBP reduction -17.5 mmHg with amlodipine monotherapy across multiple RCTs.",
+        "value": 17.5
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Hypertension",
+    "line": "1L",
+    "endpoint_type": "bp_control_rate",
+    "endpoint_label": "BP Control Rate <140/90",
+    "unit": "%",
+    "value": 40,
+    "soc_description": "ACEi or ARB or CCB monotherapy",
+    "confidence": "medium",
+    "notes": "Monotherapy achieves BP <140/90 in approximately 30-50% of patients. ALLHAT: only ~27% on monotherapy; other trials report higher rates of 40-50%.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00000542",
+        "url": "https://clinicaltrials.gov/study/NCT00000542",
+        "detail": "ALLHAT: Only 27% of 33,357 participants (3-arm primary analysis) achieved goal BP (<140/90 mmHg) on monotherapy.",
+        "value": 27
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 12479763",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12479763/",
+        "detail": "ALLHAT primary publication (JAMA 2002). Demonstrated inadequacy of monotherapy for many patients.",
+        "value": 27
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 15207952",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15207952/",
+        "detail": "VALUE trial (Lancet 2004): BP control rates with valsartan/amlodipine monotherapy. ~40-50% control rates.",
+        "value": 45
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Hypertension",
+    "line": "1L",
+    "endpoint_type": "mace_reduction",
+    "endpoint_label": "MACE Reduction",
+    "unit": "%",
+    "value": 25,
+    "soc_description": "Intensive BP lowering (target <120 mmHg) vs standard (target <140 mmHg)",
+    "confidence": "high",
+    "notes": "SPRINT demonstrated 25% MACE reduction and 27% all-cause mortality reduction with intensive vs standard BP control.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01206062",
+        "url": "https://clinicaltrials.gov/study/NCT01206062",
+        "detail": "SPRINT: 9,361 patients. Intensive (<120 mmHg) vs standard (<140 mmHg). HR 0.75 (95% CI 0.64-0.89) for primary composite. 25% MACE reduction.",
+        "value": 25
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 26551272",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26551272/",
+        "detail": "SPRINT primary publication (NEJM 2015). Primary composite HR 0.75; all-cause mortality HR 0.73.",
+        "value": 25
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "Hypertension",
+    "line": "2L",
+    "endpoint_type": "sbp_reduction",
+    "endpoint_label": "SBP Reduction",
+    "unit": "mmHg",
+    "value": 21,
+    "soc_description": "Combination therapy (ACEi/ARB + CCB or diuretic)",
+    "confidence": "high",
+    "notes": "ACCOMPLISH achieved SBP ~131-132 mmHg from baseline. Combination therapy typically reduces SBP by 20-25 mmHg total.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00170950",
+        "url": "https://clinicaltrials.gov/study/NCT00170950",
+        "detail": "ACCOMPLISH: 11,506 patients. Benazepril+amlodipine achieved mean 131.6/73.3 mmHg; benazepril+HCTZ achieved 132.5/74.4 mmHg.",
+        "value": 21
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01206062",
+        "url": "https://clinicaltrials.gov/study/NCT01206062",
+        "detail": "SPRINT intensive arm: Achieved mean SBP 121.4 mmHg (from baseline ~140 mmHg), typically requiring combination therapy.",
+        "value": 19
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 19052124",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19052124/",
+        "detail": "ACCOMPLISH primary publication (Jamerson et al., NEJM 2008). ACEi+CCB vs ACEi+HCTZ.",
+        "value": 21
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Hypertension",
+    "line": "2L",
+    "endpoint_type": "bp_control_rate",
+    "endpoint_label": "BP Control Rate <140/90",
+    "unit": "%",
+    "value": 75,
+    "soc_description": "Combination therapy (ACEi + CCB or diuretic)",
+    "confidence": "high",
+    "notes": "Combination therapy substantially improves BP control over monotherapy. ACCOMPLISH and SPRINT achieved ~75-80% control rates with combination regimens.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00170950",
+        "url": "https://clinicaltrials.gov/study/NCT00170950",
+        "detail": "ACCOMPLISH: Combination therapy achieved BP control in ~75% of patients in both arms.",
+        "value": 75
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01206062",
+        "url": "https://clinicaltrials.gov/study/NCT01206062",
+        "detail": "SPRINT: Standard arm (<140 target) achieved control in ~80% using combination therapy; intensive arm (<120 target) in ~60%.",
+        "value": 80
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 19052124",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19052124/",
+        "detail": "ACCOMPLISH publication. Both combination regimens achieved significantly higher BP control than monotherapy.",
+        "value": 75
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Hypertension",
+    "line": "2L",
+    "endpoint_type": "mace_reduction",
+    "endpoint_label": "MACE Reduction (ACEi+CCB vs ACEi+diuretic)",
+    "unit": "%",
+    "value": 20,
+    "soc_description": "ACEi + CCB combination therapy (vs ACEi + diuretic)",
+    "confidence": "high",
+    "notes": "ACCOMPLISH showed 19.6% relative risk reduction with benazepril+amlodipine vs benazepril+HCTZ despite similar BP control.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00170950",
+        "url": "https://clinicaltrials.gov/study/NCT00170950",
+        "detail": "ACCOMPLISH: HR 0.80 (95% CI 0.72-0.90, P<0.001) for primary composite CVD endpoint. 9.6% vs 11.8% event rates.",
+        "value": 20
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 19052124",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19052124/",
+        "detail": "ACCOMPLISH primary publication (Jamerson et al., NEJM 2008). Benazepril+amlodipine superior: 552 events (9.6%) vs 679 events (11.8%).",
+        "value": 20
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "NASH/MASH",
+    "line": "1L",
+    "endpoint_type": "nash_resolution",
+    "endpoint_label": "NASH Resolution",
+    "unit": "%",
+    "value": 25,
+    "soc_description": "Lifestyle modification (diet + exercise)",
+    "confidence": "high",
+    "notes": "Prospective study of 293 patients showed 25% NASH resolution with lifestyle modification at 52 weeks. Among those with >=5% weight loss, 58% achieved resolution. Placebo arms of MAESTRO-NASH (with lifestyle counseling) showed 9.7%.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID 25865049",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25865049/",
+        "detail": "Vilar-Gomez et al. (Gastroenterology 2015): 293 NASH patients, 52-week lifestyle intervention. 25% achieved NASH resolution; 58% of those with >=5% weight loss.",
+        "value": 25
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03900429",
+        "url": "https://clinicaltrials.gov/study/NCT03900429",
+        "detail": "MAESTRO-NASH placebo arm (all received lifestyle counseling): 9.7% NASH resolution at 52 weeks (lower because fibrotic population F1B-F3).",
+        "value": 9.7
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 38324483",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38324483/",
+        "detail": "MAESTRO-NASH primary publication (Harrison et al., NEJM 2024). Placebo arm NASH resolution 9.7%.",
+        "value": 9.7
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "NASH/MASH",
+    "line": "1L",
+    "endpoint_type": "fibrosis_improvement",
+    "endpoint_label": "Fibrosis Improvement >=1 Stage",
+    "unit": "%",
+    "value": 19,
+    "soc_description": "Lifestyle modification (diet + exercise)",
+    "confidence": "high",
+    "notes": "Vilar-Gomez 2015: 19% fibrosis regression with lifestyle modification; 45% in those with >=10% weight loss. MAESTRO-NASH placebo arm: 14.2%.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID 25865049",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25865049/",
+        "detail": "Vilar-Gomez et al. (Gastroenterology 2015): 19% (56/293) had regression of fibrosis with lifestyle modification at 52 weeks.",
+        "value": 19
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03900429",
+        "url": "https://clinicaltrials.gov/study/NCT03900429",
+        "detail": "MAESTRO-NASH placebo arm: 14.2% achieved fibrosis improvement >=1 stage with no worsening of NAS.",
+        "value": 14.2
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 38324483",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38324483/",
+        "detail": "MAESTRO-NASH primary publication (NEJM 2024). Placebo fibrosis improvement 14.2%.",
+        "value": 14.2
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "NASH/MASH",
+    "line": "1L",
+    "endpoint_type": "nas_score_reduction",
+    "endpoint_label": "NAS Score Reduction >=2 Points",
+    "unit": "%",
+    "value": 47,
+    "soc_description": "Lifestyle modification (diet + exercise)",
+    "confidence": "medium",
+    "notes": "Vilar-Gomez 2015 showed 47% of patients had NAS reductions with lifestyle modification. 82% of those with >=5% weight loss achieved >=2 point NAS reduction.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID 25865049",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25865049/",
+        "detail": "Vilar-Gomez et al. (Gastroenterology 2015): 47% (138/293) had NAS reductions; 82% of >=5% weight-losers achieved >=2 point NAS reduction.",
+        "value": 47
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 25354830",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25354830/",
+        "detail": "Glass et al. (Dig Dis Sci 2015): Total body weight loss >=10% associated with improved hepatic fibrosis in NASH patients.",
+        "value": null
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "NASH/MASH",
+    "line": "2L",
+    "endpoint_type": "nash_resolution",
+    "endpoint_label": "NASH Resolution",
+    "unit": "%",
+    "value": 29.9,
+    "soc_description": "Resmetirom (100 mg) pharmacotherapy",
+    "confidence": "high",
+    "notes": "MAESTRO-NASH Phase 3: Resmetirom 80mg 25.9%, 100mg 29.9% vs placebo 9.7%. First FDA-approved NASH treatment (March 2024).",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03900429",
+        "url": "https://clinicaltrials.gov/study/NCT03900429",
+        "detail": "MAESTRO-NASH: 966 patients with NASH and fibrosis (F1B-F3). Resmetirom 100mg NASH resolution 29.9% vs placebo 9.7% (P<0.001).",
+        "value": 29.9
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 38324483",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38324483/",
+        "detail": "Harrison et al. (NEJM 2024): MAESTRO-NASH Phase 3 primary publication. 80mg: 25.9%, 100mg: 29.9%, placebo: 9.7%.",
+        "value": 29.9
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "NASH/MASH",
+    "line": "2L",
+    "endpoint_type": "fibrosis_improvement",
+    "endpoint_label": "Fibrosis Improvement >=1 Stage",
+    "unit": "%",
+    "value": 25.9,
+    "soc_description": "Resmetirom (100 mg) pharmacotherapy",
+    "confidence": "high",
+    "notes": "MAESTRO-NASH: Resmetirom 80mg 24.2%, 100mg 25.9% vs placebo 14.2% for fibrosis improvement >=1 stage without worsening NAS.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03900429",
+        "url": "https://clinicaltrials.gov/study/NCT03900429",
+        "detail": "MAESTRO-NASH: Resmetirom 100mg fibrosis improvement 25.9% vs placebo 14.2% (P<0.001). 80mg: 24.2%.",
+        "value": 25.9
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 38324483",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38324483/",
+        "detail": "Harrison et al. (NEJM 2024): MAESTRO-NASH Phase 3. Fibrosis improvement: 80mg 24.2%, 100mg 25.9%, placebo 14.2%.",
+        "value": 25.9
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "NASH/MASH",
+    "line": "2L",
+    "endpoint_type": "nas_score_reduction",
+    "endpoint_label": "NAS Score Reduction >=2 Points",
+    "unit": "%",
+    "value": 55,
+    "soc_description": "Resmetirom pharmacotherapy",
+    "confidence": "medium",
+    "notes": "Resmetirom achieved higher NAS score reductions than placebo. Combined endpoint of NASH resolution OR >=1 stage fibrosis improvement: resmetirom 100mg ~50% vs placebo ~19%.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03900429",
+        "url": "https://clinicaltrials.gov/study/NCT03900429",
+        "detail": "MAESTRO-NASH: Combined NASH resolution OR fibrosis improvement: resmetirom 100mg ~50%, 80mg ~42%, placebo ~19%.",
+        "value": 50
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 38324483",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38324483/",
+        "detail": "Harrison et al. (NEJM 2024): Significant improvements in NAS score components with resmetirom vs placebo.",
+        "value": null
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "Hypercholesterolemia",
+    "line": "1L",
+    "endpoint_type": "ldl_reduction",
+    "endpoint_label": "LDL-C Reduction",
+    "unit": "%",
+    "value": 50,
+    "soc_description": "High-intensity statin (atorvastatin 40-80mg or rosuvastatin 20-40mg)",
+    "confidence": "high",
+    "notes": "High-intensity statins reduce LDL-C by >=50%. TNT: atorvastatin 80mg achieved LDL 77 mg/dL. JUPITER: rosuvastatin 20mg reduced LDL-C by 50%. CTT meta-analysis: ~1 mmol/L reduction per standard dose.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00327691",
+        "url": "https://clinicaltrials.gov/study/NCT00327691",
+        "detail": "TNT trial: 10,001 patients with CHD. Atorvastatin 80mg achieved mean LDL 77 mg/dL (vs 101 mg/dL with 10mg). ~50% LDL reduction.",
+        "value": 50
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00239681",
+        "url": "https://clinicaltrials.gov/study/NCT00239681",
+        "detail": "JUPITER: 17,802 patients. Rosuvastatin 20mg reduced LDL-C by 50% from median baseline 108 mg/dL to 55 mg/dL.",
+        "value": 50
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 15755765",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15755765/",
+        "detail": "TNT primary publication (LaRosa et al., NEJM 2005). Atorvastatin 80mg: LDL 77 mg/dL; 10mg: LDL 101 mg/dL.",
+        "value": 50
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 18997196",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18997196/",
+        "detail": "JUPITER primary publication (Ridker et al., NEJM 2008). Rosuvastatin 20mg: 50% LDL reduction.",
+        "value": 50
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "Hypercholesterolemia",
+    "line": "1L",
+    "endpoint_type": "ldl_goal_attainment",
+    "endpoint_label": "LDL-C Goal Attainment (<70 mg/dL)",
+    "unit": "%",
+    "value": 30,
+    "soc_description": "High-intensity statin monotherapy",
+    "confidence": "medium",
+    "notes": "Real-world data shows only ~20-30% achieve LDL <70 mg/dL on statin monotherapy. TERESA study: ~26%. US database studies: ~30%. Clinical trial efficacy is higher but real-world adherence limits attainment.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID 29273856",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29273856/",
+        "detail": "Treatment patterns and LDL-C goal attainment study (Clin Res Cardiol 2018): ~80% of patients on high-intensity statins failed to achieve LDL <70 mg/dL.",
+        "value": 20
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00327691",
+        "url": "https://clinicaltrials.gov/study/NCT00327691",
+        "detail": "TNT: Atorvastatin 80mg achieved mean LDL 77 mg/dL. ~50% of patients likely achieved <70 mg/dL in the trial setting.",
+        "value": null
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "Hypercholesterolemia",
+    "line": "1L",
+    "endpoint_type": "mace_reduction",
+    "endpoint_label": "MACE Reduction (per 1 mmol/L LDL-C lowering)",
+    "unit": "%",
+    "value": 22,
+    "soc_description": "High-intensity statin therapy",
+    "confidence": "high",
+    "notes": "CTT 2010 meta-analysis: ~22% reduction in major vascular events per 1 mmol/L LDL reduction. TNT: 22% relative risk reduction with 80mg vs 10mg atorvastatin. JUPITER: 44% MACE reduction (HR 0.56) with rosuvastatin in primary prevention.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID 21067804",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21067804/",
+        "detail": "CTT Collaboration 2010 meta-analysis (Lancet): 170,000 participants in 26 trials. ~22% major vascular event reduction per 1 mmol/L LDL-C reduction.",
+        "value": 22
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00327691",
+        "url": "https://clinicaltrials.gov/study/NCT00327691",
+        "detail": "TNT: Atorvastatin 80mg vs 10mg. 22% relative risk reduction (HR 0.78). 8.7% vs 10.9% primary endpoint rates.",
+        "value": 22
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00239681",
+        "url": "https://clinicaltrials.gov/study/NCT00239681",
+        "detail": "JUPITER: Rosuvastatin 20mg vs placebo in primary prevention. HR 0.56 for primary endpoint (44% reduction).",
+        "value": 44
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 16214597",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16214597/",
+        "detail": "CTT 2005 meta-analysis (Lancet): 90,056 participants in 14 statin trials. ~20% major vascular event reduction per mmol/L LDL-C reduction.",
+        "value": 20
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "Hypercholesterolemia",
+    "line": "2L",
+    "endpoint_type": "ldl_reduction",
+    "endpoint_label": "LDL-C Reduction (additional with ezetimibe or PCSK9i)",
+    "unit": "%",
+    "value": 59,
+    "soc_description": "Statin + PCSK9 inhibitor (evolocumab) or statin + ezetimibe",
+    "confidence": "high",
+    "notes": "FOURIER: evolocumab added 59% LDL reduction on top of statin (to median 30 mg/dL). IMPROVE-IT: ezetimibe added ~23% LDL reduction on statin (from 70 to 54 mg/dL).",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01764633",
+        "url": "https://clinicaltrials.gov/study/NCT01764633",
+        "detail": "FOURIER: 27,564 patients on statin + evolocumab. 59% additional LDL reduction. Median LDL from 92 to 30 mg/dL.",
+        "value": 59
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00202878",
+        "url": "https://clinicaltrials.gov/study/NCT00202878",
+        "detail": "IMPROVE-IT: 18,144 post-ACS patients. Simvastatin+ezetimibe vs simvastatin alone. Additional 23% LDL reduction (70 to 54 mg/dL).",
+        "value": 23
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 28304224",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28304224/",
+        "detail": "FOURIER primary publication (Sabatine et al., NEJM 2017). Evolocumab reduced LDL 59% from baseline.",
+        "value": 59
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 26039521",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26039521/",
+        "detail": "IMPROVE-IT primary publication (Cannon et al., NEJM 2015). Ezetimibe+simvastatin: LDL 54 mg/dL vs simvastatin: 70 mg/dL.",
+        "value": 23
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "Hypercholesterolemia",
+    "line": "2L",
+    "endpoint_type": "ldl_goal_attainment",
+    "endpoint_label": "LDL-C Goal Attainment (<70 mg/dL)",
+    "unit": "%",
+    "value": 87,
+    "soc_description": "Statin + PCSK9 inhibitor (evolocumab)",
+    "confidence": "high",
+    "notes": "FOURIER: 87% of evolocumab-treated patients achieved LDL <70 mg/dL; 67% achieved <40 mg/dL. IMPROVE-IT: ezetimibe+statin achieved median LDL 54 mg/dL.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01764633",
+        "url": "https://clinicaltrials.gov/study/NCT01764633",
+        "detail": "FOURIER: At 48 weeks, 87% of evolocumab patients achieved LDL <70 mg/dL; 67% achieved <40 mg/dL.",
+        "value": 87
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 28304224",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28304224/",
+        "detail": "FOURIER primary publication. 87% LDL <70 mg/dL goal attainment with evolocumab on statin background.",
+        "value": 87
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "Hypercholesterolemia",
+    "line": "2L",
+    "endpoint_type": "mace_reduction",
+    "endpoint_label": "MACE Reduction",
+    "unit": "%",
+    "value": 15,
+    "soc_description": "Statin + PCSK9 inhibitor (evolocumab) or statin + ezetimibe",
+    "confidence": "high",
+    "notes": "FOURIER: 15% primary endpoint reduction (HR 0.85), 20% key secondary endpoint reduction (HR 0.80). IMPROVE-IT: 6.4% relative reduction (HR 0.936, 2.0% absolute).",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01764633",
+        "url": "https://clinicaltrials.gov/study/NCT01764633",
+        "detail": "FOURIER: Primary endpoint HR 0.85 (15% reduction); key secondary (CV death/MI/stroke) HR 0.80 (20% reduction). 9.8% vs 11.3% event rates.",
+        "value": 15
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00202878",
+        "url": "https://clinicaltrials.gov/study/NCT00202878",
+        "detail": "IMPROVE-IT: Primary endpoint HR 0.936 (6.4% relative reduction). 32.7% vs 34.7% 7-year event rates.",
+        "value": 6.4
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 28304224",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28304224/",
+        "detail": "FOURIER publication (Sabatine et al., NEJM 2017). Primary HR 0.85; secondary HR 0.80.",
+        "value": 15
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID 26039521",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26039521/",
+        "detail": "IMPROVE-IT publication (Cannon et al., NEJM 2015). HR 0.936 for primary composite.",
+        "value": 6.4
+      }
+    ],
+    "n_sources": 4
+  }
+]

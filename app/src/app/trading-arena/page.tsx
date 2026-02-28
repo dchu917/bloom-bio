@@ -8,6 +8,7 @@ import { AgentFeed } from "@/components/arena/AgentFeed";
 import { PortfolioPanel } from "@/components/arena/PortfolioPanel";
 import { TradeLog } from "@/components/arena/TradeLog";
 import { CatalystTimeline } from "@/components/arena/CatalystTimeline";
+import { CatalystCalendar } from "@/components/arena/CatalystCalendar";
 import { BookOpen, ChevronDown } from "lucide-react";
 
 const fetcher = (url: string) => fetch(url).then((r) => r.json());
@@ -437,7 +438,7 @@ export default function TradingArenaPage() {
           <h3 className="text-sm font-semibold text-gray-900 mb-3 sticky top-0 bg-white pb-2 border-b border-gray-50">
             Agent Reasoning
           </h3>
-          <AgentFeed events={events} isRunning={isRunning} />
+          <AgentFeed events={events} isRunning={isRunning} scenarios={scenarios} />
         </div>
 
         {/* Sidebar - 2/5 */}
@@ -452,6 +453,16 @@ export default function TradingArenaPage() {
           <PortfolioPanel portfolio={portfolio} />
           <TradeLog trades={trades} />
         </div>
+      </div>
+
+      {/* Calendar view */}
+      <div className="mt-4">
+        <CatalystCalendar
+          scenarios={scenarios}
+          trades={trades}
+          positions={portfolio?.positions ?? []}
+          isDone={isDone}
+        />
       </div>
     </div>
   );

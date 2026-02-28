@@ -18,7 +18,7 @@ const TOOLS = [
   {
     name: "search_pubmed",
     description:
-      "Search PubMed for clinical trial publications, meta-analyses, or other medical literature relevant to evaluating a biotech catalyst. Returns titles, PMIDs, and abstracts from a curated article bank.",
+      "Search PubMed for clinical trial publications, meta-analyses, or other medical literature published BEFORE the catalyst date. Results are automatically filtered to exclude post-catalyst publications, preventing information leakage. Returns titles, PMIDs, and abstracts from a curated article bank.",
     params: [
       { name: "query", type: "string", required: true, description: 'PubMed search query (e.g. "NSCLC 2L PD-L1 phase 3")' },
       { name: "max_results", type: "number", required: false, description: "Max results to return (default 3)" },

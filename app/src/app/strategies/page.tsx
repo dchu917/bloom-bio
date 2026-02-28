@@ -53,7 +53,7 @@ const EXAMPLE_STRATEGIES: Omit<Strategy, "id" | "created_at" | "updated_at">[] =
 
 const TOOL_COMMANDS = [
   { name: "compare_to_soc", description: "Compare trial results vs standard-of-care benchmarks", params: "disease, line, reported_orr, reported_pfs, reported_os" },
-  { name: "search_pubmed", description: "Search PubMed for clinical trial publications", params: "query, max_results" },
+  { name: "search_pubmed", description: "Search PubMed for pre-catalyst publications only", params: "query, max_results" },
   { name: "execute_trade", description: "Execute a stock or options trade", params: "ticker, direction, notional, reasoning, strike" },
   { name: "get_portfolio", description: "Get current portfolio state", params: "" },
   { name: "get_stock_info", description: "Get pre-catalyst stock price and company fundamentals", params: "ticker" },

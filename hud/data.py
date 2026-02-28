@@ -146,6 +146,7 @@ PUBMED_ARTICLES: dict[str, list[dict[str, Any]]] = {
             "authors": "Chen Y, Liu H, Wang S, et al.",
             "journal": "Journal of Clinical Oncology",
             "year": 2025,
+            "published_date": "2025-06-15",
             "doi": "10.1200/JCO.25.00847",
             "abstract": (
                 "Background: Bispecific antibodies simultaneously targeting PD-L1 and VEGF pathways "
@@ -174,6 +175,7 @@ PUBMED_ARTICLES: dict[str, list[dict[str, Any]]] = {
             "authors": "Ramalingam SS, Hellmann MD, Rizvi NA, et al.",
             "journal": "The Lancet Oncology",
             "year": 2024,
+            "published_date": "2024-09-01",
             "doi": "10.1016/S1470-2045(24)00234-7",
             "abstract": (
                 "Background: Docetaxel remains the standard comparator in 2L NSCLC trials, but multiple "
@@ -201,6 +203,7 @@ PUBMED_ARTICLES: dict[str, list[dict[str, Any]]] = {
             "authors": "Long GV, Dummer R, Flaherty KT, et al.",
             "journal": "New England Journal of Medicine",
             "year": 2025,
+            "published_date": "2025-03-20",
             "doi": "10.1056/NEJMra2501234",
             "abstract": (
                 "The combination of dabrafenib and trametinib has been the standard BRAF-targeted therapy "
@@ -228,6 +231,7 @@ PUBMED_ARTICLES: dict[str, list[dict[str, Any]]] = {
             "authors": "Fakih MG, Kopetz S, Desai J, et al.",
             "journal": "Nature Reviews Clinical Oncology",
             "year": 2025,
+            "published_date": "2025-05-10",
             "doi": "10.1038/s41571-025-00912-3",
             "abstract": (
                 "KRAS G12C mutations occur in ~3-4% of mCRC patients and represent an actionable target. "
@@ -254,6 +258,7 @@ PUBMED_ARTICLES: dict[str, list[dict[str, Any]]] = {
             "authors": "Sharma P, Allison JP, et al.",
             "journal": "Nature Medicine",
             "year": 2025,
+            "published_date": "2025-01-15",
             "doi": "10.1038/s41591-025-01234-5",
             "abstract": (
                 "The treatment landscape for advanced solid tumors has evolved rapidly with the advent of "
@@ -276,7 +281,13 @@ PUBMED_ARTICLES: dict[str, list[dict[str, Any]]] = {
 }
 
 
-def search_pubmed(query: str, max_results: int = 3) -> dict[str, Any]:
+def search_pubmed(
+    query: str,
+    max_results: int = 3,
+    before_date: str | None = None,
+) -> dict[str, Any]:
+    """Search scaffold PubMed bank. If before_date is given (ISO date),
+    only articles published before that date are returned."""
     q = query.lower()
 
     articles = PUBMED_ARTICLES["default"]
@@ -294,8 +305,16 @@ def search_pubmed(query: str, max_results: int = 3) -> dict[str, Any]:
         elif "colorectal" in q or "crc" in q or "kras" in q:
             articles = PUBMED_ARTICLES["crc"]
 
-    return {
+    # Enforce pre-catalyst date cutoff
+    if before_date:
+        articles = [a for a in articles if a.get("published_date", "") < before_date]
+
+    result: dict[str, Any] = {
         "query": query,
         "total_results": len(articles),
         "results": articles[:max_results],
     }
+    if before_date:
+        result["cutoff_date"] = before_date
+        result["note"] = f"Results limited to articles published before {before_date} (pre-catalyst)"
+    return result

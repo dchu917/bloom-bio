@@ -66,8 +66,11 @@ def tool_compare_to_soc(
 
 @env.tool()
 def tool_search_pubmed(query: str, max_results: int = 3) -> str:
-    """Search PubMed for clinical trial publications and medical literature."""
-    result = search_pubmed(query=query, max_results=max_results)
+    """Search PubMed for clinical trial publications published BEFORE the catalyst date. Results are automatically filtered to prevent information leakage."""
+    state = _get_state()
+    # Use earliest catalyst date as cutoff
+    cutoff = min(s.catalyst_date for s in state.scenarios)
+    result = search_pubmed(query=query, max_results=max_results, before_date=cutoff)
     return json.dumps(result)
 
 

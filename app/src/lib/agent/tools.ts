@@ -55,7 +55,7 @@ export const TOOL_DEFINITIONS: ToolDefinition[] = [
     function: {
       name: "search_pubmed",
       description:
-        "Search PubMed for clinical trial publications, meta-analyses, or other medical literature relevant to evaluating a biotech catalyst. Returns titles, PMIDs, and abstracts.",
+        "Search PubMed for clinical trial publications, meta-analyses, or other medical literature published BEFORE the catalyst date. Results are automatically filtered to exclude post-catalyst publications to prevent information leakage. Returns titles, PMIDs, and abstracts.",
       parameters: {
         type: "object",
         properties: {
@@ -192,7 +192,7 @@ export function handleToolCall(
     case "compare_to_soc":
       return handleCompareToSoc(input);
     case "search_pubmed":
-      return handleSearchPubmed(input);
+      return handleSearchPubmed(input, ctx);
     case "execute_trade":
       return handleExecuteTrade(input, ctx);
     case "get_portfolio":
@@ -303,6 +303,7 @@ const PUBMED_ARTICLES: Record<string, Array<{
   authors: string;
   journal: string;
   year: number;
+  published_date: string; // ISO date for pre-catalyst filtering
   doi: string;
   abstract: string;
   key_findings: string[];
@@ -315,6 +316,7 @@ const PUBMED_ARTICLES: Record<string, Array<{
       authors: "Chen Y, Liu H, Wang S, et al.",
       journal: "Journal of Clinical Oncology",
       year: 2025,
+      published_date: "2025-06-15",
       doi: "10.1200/JCO.25.00847",
       abstract: "Background: Bispecific antibodies simultaneously targeting PD-L1 and VEGF pathways represent a promising therapeutic strategy in advanced NSCLC. We performed a systematic review of published Phase 2/3 trials evaluating PD-L1/VEGF bispecifics in the second-line setting. Methods: We searched PubMed, EMBASE, and conference proceedings through December 2024. Primary endpoint was ORR; secondary endpoints included PFS and safety. Results: Eight trials (n=2,847 patients) met inclusion criteria. Pooled ORR was 38.2% (95% CI: 33.1-43.5%), compared to 15-20% for docetaxel monotherapy. Median PFS ranged from 5.8 to 8.2 months. Grade 3+ treatment-related AEs occurred in 25-35% of patients, with hypertension (12%) and proteinuria (8%) being the most common VEGF-related toxicities. Conclusions: PD-L1/VEGF bispecifics demonstrate clinically meaningful improvements over chemotherapy in 2L NSCLC, with a manageable safety profile.",
       key_findings: [
@@ -331,6 +333,7 @@ const PUBMED_ARTICLES: Record<string, Array<{
       authors: "Ramalingam SS, Hellmann MD, Rizvi NA, et al.",
       journal: "The Lancet Oncology",
       year: 2024,
+      published_date: "2024-09-01",
       doi: "10.1016/S1470-2045(24)00234-7",
       abstract: "Background: Docetaxel remains the standard comparator in 2L NSCLC trials, but multiple immunotherapy combinations have shown superiority. We updated our meta-analysis with 14 randomized Phase 3 trials. Methods: Individual patient data from 14 trials (n=8,932) were pooled. Results: Docetaxel ORR was 13.5% (95% CI: 12.1-15.0%). Immune checkpoint inhibitor combinations achieved ORR 22-45% depending on the regimen. The absolute ORR improvement needed for clinical meaningfulness was estimated at >10% over docetaxel. PFS hazard ratios <0.65 were associated with OS benefit. Conclusions: ORR improvements >10% and PFS HR <0.65 vs docetaxel reliably translate to OS benefit in 2L NSCLC.",
       key_findings: [
@@ -349,6 +352,7 @@ const PUBMED_ARTICLES: Record<string, Array<{
       authors: "Long GV, Dummer R, Flaherty KT, et al.",
       journal: "New England Journal of Medicine",
       year: 2025,
+      published_date: "2025-03-20",
       doi: "10.1056/NEJMra2501234",
       abstract: "The combination of dabrafenib and trametinib has been the standard BRAF-targeted therapy for V600-mutant melanoma since 2014, achieving ORR ~64% and median PFS ~11 months. However, resistance remains inevitable, and toxicities including pyrexia (25-30%), rash, and fatigue limit tolerability. Next-generation dual inhibitors aim to improve both efficacy and tolerability through novel binding modes and improved pharmacokinetics. Early clinical data from three compounds show ORR 65-75% and potentially improved PFS, with notably lower pyrexia rates (8-15%). This review examines the preclinical rationale, clinical data, and competitive positioning of next-gen BRAF/MEK inhibitors.",
       key_findings: [
@@ -367,6 +371,7 @@ const PUBMED_ARTICLES: Record<string, Array<{
       authors: "Fakih MG, Kopetz S, Desai J, et al.",
       journal: "Nature Reviews Clinical Oncology",
       year: 2025,
+      published_date: "2025-05-10",
       doi: "10.1038/s41571-025-00912-3",
       abstract: "KRAS G12C mutations occur in ~3-4% of mCRC patients and represent an actionable target. Sotorasib and adagrasib achieved ORR 7-19% as monotherapy in 3L+ mCRC, below expectations set by NSCLC data. The CodeBreaK 300 trial showed sotorasib + panitumumab achieved ORR 26.4% vs 0% for investigator choice, establishing the combination paradigm. Key challenges include primary and acquired resistance, patient selection, and the modest absolute response rates. Median PFS with combination approaches is 5.6 months. Novel covalent and non-covalent KRAS G12C inhibitors in development aim for deeper target engagement and higher ORR.",
       key_findings: [
@@ -385,6 +390,7 @@ const PUBMED_ARTICLES: Record<string, Array<{
       authors: "Sharma P, Allison JP, et al.",
       journal: "Nature Medicine",
       year: 2025,
+      published_date: "2025-01-15",
       doi: "10.1038/s41591-025-01234-5",
       abstract: "The treatment landscape for advanced solid tumors has evolved rapidly with the advent of immune checkpoint inhibitors, antibody-drug conjugates, and targeted therapies. This review provides updated benchmarks for interpreting clinical trial results across major tumor types. Key considerations include: historical control arm response rates, the minimum clinically meaningful improvement thresholds, and the evolving regulatory requirements for accelerated and full approval. We provide tumor-specific guidance for evaluating ORR, PFS, and OS data in the context of current standard of care.",
       key_findings: [
@@ -398,7 +404,7 @@ const PUBMED_ARTICLES: Record<string, Array<{
   ]
 };
 
-function handleSearchPubmed(input: Record<string, unknown>): Record<string, unknown> {
+function handleSearchPubmed(input: Record<string, unknown>, ctx: ToolContext): Record<string, unknown> {
   const query = (input.query as string).toLowerCase();
 
   // Match articles based on disease keywords in the query
@@ -416,17 +422,25 @@ function handleSearchPubmed(input: Record<string, unknown>): Record<string, unkn
     else if (query.includes("colorectal") || query.includes("crc") || query.includes("kras")) articles = PUBMED_ARTICLES.crc;
   }
 
+  // Enforce pre-catalyst date cutoff: only return articles published before the earliest catalyst date
+  const catalystDates = ctx.scenarios.map((s) => s.catalyst_date).sort();
+  const cutoffDate = catalystDates[0]; // earliest catalyst date
+  const filtered = articles.filter((a) => a.published_date < cutoffDate);
+
   const maxResults = (input.max_results as number) || 3;
 
   return {
     query: input.query as string,
-    total_results: articles.length,
-    results: articles.slice(0, maxResults).map((a) => ({
+    cutoff_date: cutoffDate,
+    note: `Results limited to articles published before ${cutoffDate} (pre-catalyst)`,
+    total_results: filtered.length,
+    results: filtered.slice(0, maxResults).map((a) => ({
       pmid: a.pmid,
       title: a.title,
       authors: a.authors,
       journal: a.journal,
       year: a.year,
+      published_date: a.published_date,
       doi: a.doi,
       abstract: a.abstract,
       key_findings: a.key_findings,

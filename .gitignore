@@ -1,0 +1,7 @@
+# Data files (too large for git)
+data/clinical_trials_2020_2025.csv
+data/raw_json/
+data/resume_state.json
+
+# OS
+.DS_Store

@@ -13,10 +13,15 @@ function formatMoney(value: number): string {
 
 const WEEKDAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 
+interface CatalystEntry {
+  scenario: CatalystScenario;
+  revealed: boolean;
+  trade: Trade | undefined;
+}
+
 interface DayData {
   day: number;
-  catalysts: { scenario: CatalystScenario; revealed: boolean }[];
-  trades: Trade[];
+  catalysts: CatalystEntry[];
   dayPnl: number;
   cumulativePnl: number;
 }
@@ -45,22 +50,11 @@ function buildCalendar(
     }
   }
 
-  // Map ticker -> trade
-  const tickerTrades = new Map<string, Trade[]>();
-  for (const t of trades) {
-    const list = tickerTrades.get(t.ticker) ?? [];
-    list.push(t);
-    tickerTrades.set(t.ticker, list);
-  }
-
   // Map ticker -> position P&L (only when done)
   const tickerPnl = new Map<string, number>();
   if (isDone) {
     for (const pos of positions) {
-      tickerPnl.set(
-        pos.ticker,
-        (tickerPnl.get(pos.ticker) ?? 0) + pos.pnl
-      );
+      tickerPnl.set(pos.ticker, (tickerPnl.get(pos.ticker) ?? 0) + pos.pnl);
     }
   }
 
@@ -68,36 +62,61 @@ function buildCalendar(
   let cumPnl = 0;
 
   for (let i = 0; i < firstDay; i++) {
-    days.push({ day: 0, catalysts: [], trades: [], dayPnl: 0, cumulativePnl: 0 });
+    days.push({ day: 0, catalysts: [], dayPnl: 0, cumulativePnl: 0 });
   }
 
   for (let d = 1; d <= daysInMonth; d++) {
     const scenariosForDay = dateMap.get(d) ?? [];
-    const dayTrades: Trade[] = [];
     let dayPnl = 0;
 
-    const catalysts = scenariosForDay.map((s) => {
+    const catalysts: CatalystEntry[] = scenariosForDay.map((s) => {
       const revealed =
         isDone ||
         analyzedTickers.has(s.ticker) ||
         trades.some((t) => t.ticker === s.ticker);
+      const trade = trades.find((t) => t.ticker === s.ticker);
 
-      if (revealed) {
-        const ts = tickerTrades.get(s.ticker) ?? [];
-        dayTrades.push(...ts);
-        if (isDone) {
-          dayPnl += tickerPnl.get(s.ticker) ?? 0;
-        }
+      if (revealed && isDone) {
+        dayPnl += tickerPnl.get(s.ticker) ?? 0;
       }
 
-      return { scenario: s, revealed };
+      return { scenario: s, revealed, trade };
     });
 
     cumPnl += dayPnl;
-    days.push({ day: d, catalysts, trades: dayTrades, dayPnl, cumulativePnl: cumPnl });
+    days.push({ day: d, catalysts, dayPnl, cumulativePnl: cumPnl });
   }
 
   return days;
+}
+
+/** Find the day number the agent is currently on */
+function getCurrentDay(
+  scenarios: CatalystScenario[],
+  trades: Trade[],
+  analyzedTickers: Set<string>,
+  isRunning: boolean,
+  isDone: boolean
+): number | null {
+  if (isDone) {
+    // Return the last catalyst day
+    const last = scenarios[scenarios.length - 1];
+    if (!last) return null;
+    return new Date(last.catalyst_date + "T00:00:00").getDate();
+  }
+  if (!isRunning) return null;
+
+  // Find latest touched scenario's day
+  const sorted = [...scenarios].sort(
+    (a, b) => new Date(a.catalyst_date).getTime() - new Date(b.catalyst_date).getTime()
+  );
+  for (let i = sorted.length - 1; i >= 0; i--) {
+    const s = sorted[i];
+    if (analyzedTickers.has(s.ticker) || trades.some((t) => t.ticker === s.ticker)) {
+      return new Date(s.catalyst_date + "T00:00:00").getDate();
+    }
+  }
+  return null;
 }
 
 // ── Component ──────────────────────────────────────────────────────────
@@ -107,12 +126,14 @@ export function CatalystCalendar({
   trades,
   positions,
   analyzedTickers,
+  isRunning,
   isDone,
 }: {
   scenarios: CatalystScenario[];
   trades: Trade[];
   positions: Position[];
   analyzedTickers: Set<string>;
+  isRunning: boolean;
   isDone: boolean;
 }) {
   const days = useMemo(
@@ -120,9 +141,11 @@ export function CatalystCalendar({
     [scenarios, trades, positions, analyzedTickers, isDone]
   );
 
-  const revealedDays = days.filter((d) =>
-    d.catalysts.some((c) => c.revealed)
+  const currentDay = useMemo(
+    () => getCurrentDay(scenarios, trades, analyzedTickers, isRunning, isDone),
+    [scenarios, trades, analyzedTickers, isRunning, isDone]
   );
+
   const totalCatalysts = scenarios.length;
   const revealedCount = days.reduce(
     (n, d) => n + d.catalysts.filter((c) => c.revealed).length,
@@ -131,40 +154,40 @@ export function CatalystCalendar({
   const tradesPlaced = trades.length;
   const totalPnl = isDone ? days[days.length - 1]?.cumulativePnl ?? 0 : 0;
 
+  // For cumulative P&L chart - only catalyst days with revealed entries
+  const catalystDaysWithPnl = days.filter(
+    (d) => d.catalysts.length > 0 && d.catalysts.some((c) => c.revealed)
+  );
+
   return (
     <div className="bg-white rounded-2xl border border-gray-100 p-4">
       <div className="flex items-center justify-between mb-4">
-        <h3 className="text-sm font-semibold text-gray-900">
-          March 2026
-        </h3>
-        {isDone && (
-          <div
-            className={`text-xs font-bold px-2 py-1 rounded-lg ${
-              totalPnl >= 0
-                ? "bg-emerald-100 text-emerald-700"
-                : "bg-red-100 text-red-700"
-            }`}
-          >
-            {totalPnl >= 0 ? "+" : ""}
-            {formatMoney(totalPnl)}
-          </div>
-        )}
-      </div>
-
-      {/* Summary chips */}
-      <div className="flex gap-3 mb-4">
-        <div className="text-xs text-gray-400">
-          <span className="font-semibold text-gray-600">{revealedCount}</span>/{totalCatalysts} catalysts
+        <h3 className="text-sm font-semibold text-gray-900">March 2026</h3>
+        <div className="flex items-center gap-2">
+          {(isRunning || isDone) && (
+            <span className="text-xs text-gray-400">
+              {revealedCount}/{totalCatalysts} catalysts
+              {tradesPlaced > 0 && ` \u00B7 ${tradesPlaced} trades`}
+            </span>
+          )}
+          {isDone && (
+            <div
+              className={`text-xs font-bold px-2 py-1 rounded-lg ${
+                totalPnl >= 0
+                  ? "bg-emerald-100 text-emerald-700"
+                  : "bg-red-100 text-red-700"
+              }`}
+            >
+              {totalPnl >= 0 ? "+" : ""}
+              {formatMoney(totalPnl)}
+            </div>
+          )}
         </div>
-        {tradesPlaced > 0 && (
-          <div className="text-xs text-gray-400">
-            <span className="font-semibold text-gray-600">{tradesPlaced}</span> trades
-          </div>
-        )}
       </div>
 
       {/* Calendar grid */}
       <div className="grid grid-cols-7 gap-px bg-gray-100 rounded-xl overflow-hidden">
+        {/* Weekday headers */}
         {WEEKDAYS.map((wd) => (
           <div
             key={wd}
@@ -174,57 +197,90 @@ export function CatalystCalendar({
           </div>
         ))}
 
+        {/* Day cells */}
         {days.map((d, i) => {
           if (d.day === 0) {
             return <div key={`empty-${i}`} className="bg-white min-h-[72px]" />;
           }
 
-          const hasAnyCatalyst = d.catalysts.length > 0;
+          const hasCatalyst = d.catalysts.length > 0;
           const hasRevealed = d.catalysts.some((c) => c.revealed);
+          const isCurrentDay = currentDay === d.day;
+          const isPast = currentDay != null && d.day < currentDay;
           const hasPnl = isDone && d.dayPnl !== 0;
 
           return (
             <div
               key={d.day}
-              className="bg-white min-h-[72px] p-1.5 relative"
+              className={`min-h-[72px] p-1.5 relative transition-colors ${
+                isCurrentDay && isRunning
+                  ? "bg-emerald-50 ring-2 ring-inset ring-emerald-300"
+                  : isCurrentDay && isDone
+                  ? "bg-emerald-50/50"
+                  : isPast && hasRevealed
+                  ? "bg-gray-50/50"
+                  : "bg-white"
+              }`}
             >
               {/* Day number */}
-              <div
-                className={`text-xs font-medium mb-1 ${
-                  hasRevealed
-                    ? "text-gray-900"
-                    : hasAnyCatalyst
-                    ? "text-gray-400"
-                    : "text-gray-300"
-                }`}
-              >
-                {d.day}
+              <div className="flex items-center gap-1 mb-1">
+                <span
+                  className={`text-xs font-medium ${
+                    isCurrentDay
+                      ? "text-emerald-700 font-bold"
+                      : hasCatalyst
+                      ? "text-gray-900"
+                      : "text-gray-300"
+                  }`}
+                >
+                  {d.day}
+                </span>
+                {/* Catalyst dot indicator — always visible for catalyst days */}
+                {hasCatalyst && !hasRevealed && (
+                  <div className="flex gap-0.5">
+                    {d.catalysts.map((c) => (
+                      <div
+                        key={c.scenario.ticker}
+                        className={`w-1.5 h-1.5 rounded-full ${
+                          isCurrentDay && isRunning
+                            ? "bg-emerald-300 animate-pulse"
+                            : "bg-gray-300"
+                        }`}
+                      />
+                    ))}
+                  </div>
+                )}
+                {/* Pulsing indicator on current day */}
+                {isCurrentDay && isRunning && (
+                  <span className="relative flex h-1.5 w-1.5 ml-auto">
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
+                    <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-emerald-500" />
+                  </span>
+                )}
               </div>
 
-              {/* Catalyst tickers — only show revealed ones */}
-              {hasAnyCatalyst && (
+              {/* Catalyst tickers */}
+              {hasCatalyst && (
                 <div className="space-y-0.5">
                   {d.catalysts.map((c) => {
                     if (!c.revealed) {
-                      // Dim placeholder dot for unrevealed catalysts
+                      // Show dim placeholder for upcoming catalysts
                       return (
                         <div
                           key={c.scenario.ticker}
-                          className="flex items-center gap-1"
+                          className="text-[9px] px-1 py-0.5 rounded bg-gray-50 text-gray-300 truncate"
                         >
-                          <div className="w-1.5 h-1.5 rounded-full bg-gray-200" />
-                          <span className="text-[9px] text-gray-300">???</span>
+                          Catalyst
                         </div>
                       );
                     }
 
-                    const trade = d.trades.find((t) => t.ticker === c.scenario.ticker);
                     const isBullish =
-                      trade &&
-                      (trade.direction === "long" || trade.direction === "call");
+                      c.trade &&
+                      (c.trade.direction === "long" || c.trade.direction === "call");
                     const isBearish =
-                      trade &&
-                      (trade.direction === "short" || trade.direction === "put");
+                      c.trade &&
+                      (c.trade.direction === "short" || c.trade.direction === "put");
 
                     return (
                       <div
@@ -249,9 +305,7 @@ export function CatalystCalendar({
               {hasPnl && (
                 <div
                   className={`absolute bottom-1 right-1 text-[8px] font-bold px-1 py-0.5 rounded ${
-                    d.dayPnl > 0
-                      ? "text-emerald-600"
-                      : "text-red-600"
+                    d.dayPnl > 0 ? "text-emerald-600" : "text-red-600"
                   }`}
                 >
                   {d.dayPnl > 0 ? "+" : ""}
@@ -264,15 +318,15 @@ export function CatalystCalendar({
       </div>
 
       {/* Cumulative P&L bar (only when done) */}
-      {isDone && revealedDays.length > 0 && (
+      {isDone && catalystDaysWithPnl.length > 0 && (
         <div className="mt-4">
           <div className="text-[10px] font-semibold uppercase tracking-widest text-gray-400 mb-2">
             Cumulative P&L by Catalyst Day
           </div>
           <div className="flex items-end gap-1 h-16">
-            {revealedDays.map((d) => {
+            {catalystDaysWithPnl.map((d) => {
               const maxAbs = Math.max(
-                ...revealedDays.map((dd) => Math.abs(dd.cumulativePnl)),
+                ...catalystDaysWithPnl.map((dd) => Math.abs(dd.cumulativePnl)),
                 1
               );
               const height = Math.max(
@@ -291,7 +345,7 @@ export function CatalystCalendar({
                       isPositive ? "bg-emerald-400" : "bg-red-400"
                     }`}
                     style={{ height: `${height}%` }}
-                    title={`Day ${d.day}: ${formatMoney(d.cumulativePnl)} cumulative`}
+                    title={`Mar ${d.day}: ${formatMoney(d.cumulativePnl)} cumulative`}
                   />
                   <span className="text-[8px] text-gray-400">{d.day}</span>
                 </div>

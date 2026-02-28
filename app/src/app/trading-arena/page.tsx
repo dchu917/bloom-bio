@@ -434,15 +434,15 @@ export default function TradingArenaPage() {
       {/* Main content: Agent Feed + Sidebar */}
       <div className="mt-4 grid grid-cols-1 lg:grid-cols-5 gap-4">
         {/* Agent feed - 3/5 */}
-        <div className="lg:col-span-3 bg-white rounded-2xl border border-gray-100 p-4 min-h-[500px] max-h-[700px] overflow-auto">
-          <h3 className="text-sm font-semibold text-gray-900 mb-3 sticky top-0 bg-white pb-2 border-b border-gray-50">
+        <div className="lg:col-span-3 bg-white rounded-2xl border border-gray-100 p-4 max-h-[500px] overflow-auto">
+          <h3 className="text-sm font-semibold text-gray-900 mb-3 sticky top-0 bg-white pb-2 border-b border-gray-50 z-10">
             Agent Reasoning
           </h3>
           <AgentFeed events={events} isRunning={isRunning} scenarios={scenarios} />
         </div>
 
         {/* Sidebar - 2/5 */}
-        <div className="lg:col-span-2 space-y-4">
+        <div className="lg:col-span-2 max-h-[500px] overflow-auto space-y-4">
           <CatalystTimeline
             scenarios={scenarios}
             trades={trades}
@@ -462,6 +462,7 @@ export default function TradingArenaPage() {
           trades={trades}
           positions={portfolio?.positions ?? []}
           analyzedTickers={analyzedTickers}
+          isRunning={isRunning}
           isDone={isDone}
         />
       </div>

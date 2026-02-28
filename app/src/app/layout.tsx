@@ -14,8 +14,8 @@ import "./globals.css";
 
 const NAV_ITEMS = [
   { href: "/", label: "Overview", icon: LayoutDashboard },
-  { href: "/soc-reference", label: "SOC References", icon: ClipboardList },
   { href: "/trading-arena", label: "Trading Arena", icon: TrendingUp },
+  { href: "/soc-reference", label: "SOC References", icon: ClipboardList },
   { href: "/strategies", label: "Strategies", icon: BookOpen },
   { href: "/leaderboard", label: "Leaderboard", icon: Trophy },
 ];

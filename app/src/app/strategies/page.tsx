@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect, useCallback, useRef } from "react";
 import { Strategy } from "@/lib/agent/types";
 import {
   Plus,
@@ -51,6 +51,14 @@ const EXAMPLE_STRATEGIES: Omit<Strategy, "id" | "created_at" | "updated_at">[] =
   },
 ];
 
+const TOOL_COMMANDS = [
+  { name: "compare_to_soc", description: "Compare trial results vs standard-of-care benchmarks", params: "disease, line, reported_orr, reported_pfs, reported_os" },
+  { name: "search_pubmed", description: "Search PubMed for clinical trial publications", params: "query, max_results" },
+  { name: "execute_trade", description: "Execute a stock or options trade", params: "ticker, direction, notional, reasoning, strike" },
+  { name: "get_portfolio", description: "Get current portfolio state", params: "" },
+  { name: "get_stock_info", description: "Get stock price and catalyst details", params: "ticker" },
+];
+
 function StrategyForm({
   initial,
   onSave,
@@ -63,6 +71,93 @@ function StrategyForm({
   const [name, setName] = useState(initial?.name || "");
   const [description, setDescription] = useState(initial?.description || "");
   const [prompt, setPrompt] = useState(initial?.prompt || "");
+
+  // Autocomplete state
+  const [showAutocomplete, setShowAutocomplete] = useState(false);
+  const [autocompleteFilter, setAutocompleteFilter] = useState("");
+  const [selectedIndex, setSelectedIndex] = useState(0);
+  const [slashStart, setSlashStart] = useState(-1);
+  const textareaRef = useRef<HTMLTextAreaElement>(null);
+  const dropdownRef = useRef<HTMLDivElement>(null);
+
+  const filteredTools = TOOL_COMMANDS.filter((t) =>
+    t.name.toLowerCase().includes(autocompleteFilter.toLowerCase())
+  );
+
+  const insertTool = (toolName: string) => {
+    const before = prompt.slice(0, slashStart);
+    const after = prompt.slice(slashStart + 1 + autocompleteFilter.length);
+    setPrompt(before + toolName + after);
+    setShowAutocomplete(false);
+    setAutocompleteFilter("");
+    setSlashStart(-1);
+    // Re-focus textarea after insert
+    setTimeout(() => {
+      const ta = textareaRef.current;
+      if (ta) {
+        ta.focus();
+        const cursor = before.length + toolName.length;
+        ta.setSelectionRange(cursor, cursor);
+      }
+    }, 0);
+  };
+
+  const handlePromptChange = (e: React.ChangeEvent<HTMLTextAreaElement>) => {
+    const value = e.target.value;
+    const cursor = e.target.selectionStart ?? value.length;
+    setPrompt(value);
+
+    // Detect `/` at start of word (after space, newline, or at position 0)
+    const textBeforeCursor = value.slice(0, cursor);
+    const lastSlash = textBeforeCursor.lastIndexOf("/");
+    if (lastSlash >= 0 && (lastSlash === 0 || /\s/.test(value[lastSlash - 1]))) {
+      const filterText = textBeforeCursor.slice(lastSlash + 1);
+      // Only show autocomplete if no space after the slash (still typing the command)
+      if (!/\s/.test(filterText)) {
+        setSlashStart(lastSlash);
+        setAutocompleteFilter(filterText);
+        setSelectedIndex(0);
+        setShowAutocomplete(true);
+        return;
+      }
+    }
+    setShowAutocomplete(false);
+  };
+
+  const handleKeyDown = (e: React.KeyboardEvent<HTMLTextAreaElement>) => {
+    if (!showAutocomplete || filteredTools.length === 0) return;
+
+    if (e.key === "ArrowDown") {
+      e.preventDefault();
+      setSelectedIndex((prev) => (prev + 1) % filteredTools.length);
+    } else if (e.key === "ArrowUp") {
+      e.preventDefault();
+      setSelectedIndex((prev) => (prev - 1 + filteredTools.length) % filteredTools.length);
+    } else if (e.key === "Enter" || e.key === "Tab") {
+      e.preventDefault();
+      insertTool(filteredTools[selectedIndex].name);
+    } else if (e.key === "Escape") {
+      e.preventDefault();
+      setShowAutocomplete(false);
+    }
+  };
+
+  // Dismiss on outside click
+  useEffect(() => {
+    if (!showAutocomplete) return;
+    const handler = (e: MouseEvent) => {
+      if (
+        dropdownRef.current &&
+        !dropdownRef.current.contains(e.target as Node) &&
+        textareaRef.current &&
+        !textareaRef.current.contains(e.target as Node)
+      ) {
+        setShowAutocomplete(false);
+      }
+    };
+    document.addEventListener("mousedown", handler);
+    return () => document.removeEventListener("mousedown", handler);
+  }, [showAutocomplete]);
 
   return (
     <div className="bg-white rounded-2xl border border-gray-200 p-6 space-y-4">
@@ -90,20 +185,52 @@ function StrategyForm({
           className="w-full px-3 py-2 rounded-lg border border-gray-200 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500"
         />
       </div>
-      <div>
+      <div className="relative">
         <label className="block text-sm font-medium text-gray-700 mb-1">
           Strategy Prompt
         </label>
         <p className="text-xs text-gray-400 mb-2">
-          Custom instructions appended to the agent&apos;s system prompt. Tell the model how to analyze data, what instruments to use, how to size positions, etc.
+          Custom instructions appended to the agent&apos;s system prompt. Type <kbd className="px-1 py-0.5 bg-gray-100 rounded text-[10px] font-mono">/</kbd> to insert a tool reference.
         </p>
         <textarea
+          ref={textareaRef}
           value={prompt}
-          onChange={(e) => setPrompt(e.target.value)}
+          onChange={handlePromptChange}
+          onKeyDown={handleKeyDown}
           rows={6}
-          placeholder="e.g., Focus on options for high-conviction plays. Go long calls when ORR exceeds SOC by >10%..."
+          placeholder="e.g., Focus on options for high-conviction plays. Type / to insert tool names..."
           className="w-full px-3 py-2 rounded-lg border border-gray-200 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500 resize-y"
         />
+        {showAutocomplete && filteredTools.length > 0 && (
+          <div
+            ref={dropdownRef}
+            className="absolute left-0 right-0 mt-1 bg-white rounded-xl border border-gray-200 shadow-lg z-20 overflow-hidden"
+          >
+            <div className="px-3 py-1.5 border-b border-gray-100">
+              <span className="text-[10px] font-medium text-gray-400 uppercase tracking-wider">Tools</span>
+            </div>
+            {filteredTools.map((tool, i) => (
+              <button
+                key={tool.name}
+                onClick={() => insertTool(tool.name)}
+                onMouseEnter={() => setSelectedIndex(i)}
+                className={`w-full text-left px-3 py-2 flex items-start gap-3 transition-colors ${
+                  i === selectedIndex ? "bg-emerald-50" : "hover:bg-gray-50"
+                }`}
+              >
+                <code className="text-xs font-mono font-semibold text-emerald-700 whitespace-nowrap mt-0.5">
+                  {tool.name}
+                </code>
+                <div className="min-w-0">
+                  <p className="text-xs text-gray-600 truncate">{tool.description}</p>
+                  {tool.params && (
+                    <p className="text-[10px] text-gray-400 font-mono truncate">{tool.params}</p>
+                  )}
+                </div>
+              </button>
+            ))}
+          </div>
+        )}
       </div>
       <div className="flex items-center gap-2 pt-2">
         <button

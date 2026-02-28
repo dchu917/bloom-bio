@@ -14,6 +14,7 @@ const fetcher = (url: string) => fetch(url).then((r) => r.json());
 
 const STRATEGIES_KEY = "bloom-bio-strategies";
 const LEADERBOARD_KEY = "bloom-bio-leaderboard";
+const SESSION_RUN_KEY = "bloom-arena-run";
 
 function loadStrategies(): Strategy[] {
   if (typeof window === "undefined") return [];
@@ -71,7 +72,6 @@ export default function TradingArenaPage() {
       if (ev.type === "tool_call") {
         const input = ev.input as Record<string, unknown>;
         if (typeof input.ticker === "string") tickers.add(input.ticker);
-        // compare_to_soc uses disease/line — match back to scenarios
         if (ev.tool === "compare_to_soc" && scenarios) {
           const d = (input.disease as string)?.toLowerCase();
           const l = input.line as string;
@@ -84,18 +84,129 @@ export default function TradingArenaPage() {
     return tickers;
   }, [events, scenarios]);
 
-  // Ref to capture trades for leaderboard saving (avoids stale closure)
+  // Stable refs for use inside callbacks (avoid stale closures)
+  const runIdRef = useRef<string | null>(null);
   const tradesRef = useRef<Trade[]>([]);
   tradesRef.current = trades;
+  const selectedStrategyRef = useRef(selectedStrategy);
+  selectedStrategyRef.current = selectedStrategy;
+
+  // ── Event handler (stable — no deps) ─────────────────────────────
+
+  const handleEvent = useCallback((event: AgentEvent) => {
+    setEvents((prev) => {
+      const next = [...prev, event];
+      // Persist to sessionStorage for refresh resilience
+      try {
+        sessionStorage.setItem(
+          SESSION_RUN_KEY,
+          JSON.stringify({
+            runId: runIdRef.current,
+            events: next,
+            running: event.type !== "done" && event.type !== "error",
+          })
+        );
+      } catch {
+        /* quota exceeded — ignore */
+      }
+      return next;
+    });
+
+    switch (event.type) {
+      case "portfolio_update":
+        setPortfolio(event.portfolio);
+        break;
+      case "trade":
+        setTrades((prev) => [...prev, event.trade]);
+        break;
+      case "done":
+        setPortfolio(event.final_portfolio);
+        setReward(event.reward);
+        setIsDone(true);
+        setIsRunning(false);
+        saveToLeaderboard({
+          id: `run-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
+          strategy_id: selectedStrategyRef.current?.id ?? null,
+          strategy_name: selectedStrategyRef.current?.name ?? "Default (No Strategy)",
+          reward: event.reward,
+          total_pnl: event.final_portfolio.total_pnl,
+          total_value: event.final_portfolio.total_value,
+          starting_cash: event.final_portfolio.starting_cash,
+          trades_count: event.final_portfolio.trades?.length ?? tradesRef.current.length,
+          trades: event.final_portfolio.trades?.length
+            ? event.final_portfolio.trades
+            : [...tradesRef.current],
+          positions: event.final_portfolio.positions,
+          timestamp: Date.now(),
+        });
+        break;
+      case "error":
+        setIsRunning(false);
+        break;
+    }
+  }, []);
+
+  // ── SSE stream consumer (shared by start + reconnect) ─────────────
+
+  const consumeStream = useCallback(
+    async (response: Response) => {
+      const reader = response.body?.getReader();
+      if (!reader) return;
+
+      const decoder = new TextDecoder();
+      let buffer = "";
+
+      try {
+        while (true) {
+          const { done, value } = await reader.read();
+          if (done) break;
+
+          buffer += decoder.decode(value, { stream: true });
+          const lines = buffer.split("\n");
+          buffer = lines.pop() || "";
+
+          for (const line of lines) {
+            if (!line.startsWith("data: ")) continue;
+            const json = line.slice(6).trim();
+            if (!json) continue;
+
+            try {
+              const parsed = JSON.parse(json);
+              // run_id is a transport-level event, not a domain event
+              if (parsed.type === "run_id") {
+                runIdRef.current = parsed.id;
+                continue;
+              }
+              handleEvent(parsed as AgentEvent);
+            } catch {
+              /* malformed event */
+            }
+          }
+        }
+      } catch (err) {
+        if (err instanceof DOMException && err.name === "AbortError") return;
+        const message = err instanceof Error ? err.message : "Connection error";
+        setEvents((prev) => [...prev, { type: "error", message }]);
+      }
+    },
+    [handleEvent]
+  );
+
+  // ── Start a new run ────────────────────────────────────────────────
 
   const handleStart = useCallback(async () => {
-    // Reset state
+    // Cancel any existing connection
+    abortRef.current?.abort();
+
+    // Clear state
     setEvents([]);
     setPortfolio(null);
     setTrades([]);
     setIsRunning(true);
     setIsDone(false);
     setReward(null);
+    runIdRef.current = null;
+    sessionStorage.removeItem(SESSION_RUN_KEY);
 
     const controller = new AbortController();
     abortRef.current = controller;
@@ -120,71 +231,10 @@ export default function TradingArenaPage() {
         return;
       }
 
-      const reader = res.body?.getReader();
-      if (!reader) return;
-
-      const decoder = new TextDecoder();
-      let buffer = "";
-
-      while (true) {
-        const { done, value } = await reader.read();
-        if (done) break;
-
-        buffer += decoder.decode(value, { stream: true });
-        const lines = buffer.split("\n");
-        buffer = lines.pop() || "";
-
-        for (const line of lines) {
-          if (!line.startsWith("data: ")) continue;
-          const json = line.slice(6).trim();
-          if (!json) continue;
-
-          try {
-            const event: AgentEvent = JSON.parse(json);
-            setEvents((prev) => [...prev, event]);
-
-            if (event.type === "portfolio_update") {
-              setPortfolio(event.portfolio);
-            }
-            if (event.type === "trade") {
-              setTrades((prev) => [...prev, event.trade]);
-            }
-            if (event.type === "done") {
-              setPortfolio(event.final_portfolio);
-              setReward(event.reward);
-              setIsDone(true);
-
-              // Save to leaderboard
-              const leaderboardEntry: LeaderboardEntry = {
-                id: `run-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
-                strategy_id: selectedStrategy?.id ?? null,
-                strategy_name: selectedStrategy?.name ?? "Default (No Strategy)",
-                reward: event.reward,
-                total_pnl: event.final_portfolio.total_pnl,
-                total_value: event.final_portfolio.total_value,
-                starting_cash: event.final_portfolio.starting_cash,
-                trades_count: tradesRef.current.length + (event.final_portfolio.trades?.length ? 0 : 0),
-                trades: [...tradesRef.current],
-                positions: event.final_portfolio.positions,
-                timestamp: Date.now(),
-              };
-              // Use trades from the final portfolio if available
-              if (event.final_portfolio.trades?.length) {
-                leaderboardEntry.trades = event.final_portfolio.trades;
-                leaderboardEntry.trades_count = event.final_portfolio.trades.length;
-              } else {
-                leaderboardEntry.trades_count = tradesRef.current.length;
-              }
-              saveToLeaderboard(leaderboardEntry);
-            }
-          } catch {
-            // skip malformed events
-          }
-        }
-      }
+      await consumeStream(res);
     } catch (err: unknown) {
       if (err instanceof DOMException && err.name === "AbortError") {
-        // User stopped
+        // User stopped or navigated away — don't show error
       } else {
         const message = err instanceof Error ? err.message : "Connection error";
         setEvents((prev) => [...prev, { type: "error", message }]);
@@ -192,11 +242,93 @@ export default function TradingArenaPage() {
     } finally {
       setIsRunning(false);
     }
-  }, [selectedStrategy]);
+  }, [selectedStrategy, consumeStream]);
+
+  // ── Reconnect to an existing run ───────────────────────────────────
+
+  const reconnect = useCallback(
+    async (runId: string, fromIndex: number) => {
+      const controller = new AbortController();
+      abortRef.current = controller;
+
+      try {
+        const res = await fetch(
+          `/api/agent/run?id=${encodeURIComponent(runId)}&from=${fromIndex}`,
+          { signal: controller.signal }
+        );
+
+        if (!res.ok) {
+          // Run expired or server restarted — show what we have
+          setIsRunning(false);
+          return;
+        }
+
+        await consumeStream(res);
+      } catch (err: unknown) {
+        if (!(err instanceof DOMException && err.name === "AbortError")) {
+          setIsRunning(false);
+        }
+      } finally {
+        setIsRunning(false);
+      }
+    },
+    [consumeStream]
+  );
+
+  // ── Stop the current run ───────────────────────────────────────────
 
   const handleStop = useCallback(() => {
     abortRef.current?.abort();
     setIsRunning(false);
+    // Mark session as stopped so refresh doesn't try to reconnect
+    try {
+      const stored = sessionStorage.getItem(SESSION_RUN_KEY);
+      if (stored) {
+        const data = JSON.parse(stored);
+        data.running = false;
+        sessionStorage.setItem(SESSION_RUN_KEY, JSON.stringify(data));
+      }
+    } catch {
+      /* ignore */
+    }
+  }, []);
+
+  // ── Restore state from sessionStorage on mount ─────────────────────
+
+  useEffect(() => {
+    const stored = sessionStorage.getItem(SESSION_RUN_KEY);
+    if (!stored) return;
+
+    try {
+      const { runId, events: storedEvents, running } = JSON.parse(stored);
+      if (!storedEvents?.length) return;
+
+      // Restore UI state from stored events
+      setEvents(storedEvents);
+      let lastPortfolio: Portfolio | null = null;
+      const restoredTrades: Trade[] = [];
+      for (const ev of storedEvents) {
+        if (ev.type === "portfolio_update") lastPortfolio = ev.portfolio;
+        if (ev.type === "trade") restoredTrades.push(ev.trade);
+        if (ev.type === "done") {
+          lastPortfolio = ev.final_portfolio;
+          setReward(ev.reward);
+          setIsDone(true);
+        }
+      }
+      if (lastPortfolio) setPortfolio(lastPortfolio);
+      setTrades(restoredTrades);
+
+      // If the run was still active, reconnect to pick up new events
+      if (running && runId) {
+        runIdRef.current = runId;
+        setIsRunning(true);
+        reconnect(runId, storedEvents.length);
+      }
+    } catch {
+      /* corrupted data — ignore */
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   if (!scenarios) {

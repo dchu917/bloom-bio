@@ -1,0 +1,2245 @@
+[
+  {
+    "disease": "Biliary",
+    "line": "1L",
+    "soc_orr": 24.8,
+    "soc_description": "Gemcitabine + cisplatin",
+    "confidence": "high",
+    "notes": "",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT04924062",
+        "url": "https://clinicaltrials.gov/study/NCT04924062",
+        "detail": "Pembrolizumab (MK-3475) Plus Gemcitabine/Cisplatin Versus Placebo Plus Gemcitabine/Cisplatin for First-Line Advanced and (Control: Arm B (Placebo+Gemcitabine+Cisplatin))",
+        "orr": 28.9
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT04003636",
+        "url": "https://clinicaltrials.gov/study/NCT04003636",
+        "detail": "Pembrolizumab (MK-3475) Plus Gemcitabine/Cisplatin Versus Placebo Plus Gemcitabine/Cisplatin for First-Line Advanced and (Control: Arm B (Placebo+Gemcitabine+Cisplatin))",
+        "orr": 28.5
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:35309350",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35309350/",
+        "detail": "Efficacy and Safety of Anti-PD1/PDL1 in Advanced Biliary Tract Cancer: A Systematic Review and Meta-Analysis.",
+        "orr": 17.4
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "Biliary",
+    "line": "2L",
+    "soc_orr": 10,
+    "soc_description": "FOLFOX or ABC-06",
+    "confidence": "medium",
+    "notes": "PubMed reported ICI pooled ORR, not chemotherapy SOC",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:31846579",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31846579/",
+        "detail": "ABC-06: FOLFOX 2L ORR ~5-10%. Limited 2L data."
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:35309350",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35309350/",
+        "detail": "Efficacy and Safety of Anti-PD1/PDL1 in Advanced Biliary Tract Cancer: A Systematic Review and Meta-Analysis.",
+        "orr": 17.4
+      }
+    ],
+    "n_trials": 7
+  },
+  {
+    "disease": "Biliary",
+    "line": "3L+",
+    "soc_orr": 5,
+    "soc_description": "BSC",
+    "confidence": "low",
+    "notes": "No 3L+ randomized data; BSC standard",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:31846579",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31846579/",
+        "detail": "Extrapolated from ABC-06; no standard 3L+ with ORR data"
+      }
+    ],
+    "n_trials": 1
+  },
+  {
+    "disease": "Bladder",
+    "line": "1L",
+    "soc_orr": 40,
+    "soc_description": "Platinum-based chemo",
+    "confidence": "high",
+    "notes": "Cisplatin-eligible ORR ~45%, cisplatin-ineligible ~30-36%. Blended ~40%",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "NCT02807636",
+        "url": "",
+        "detail": "IMvigor130: gem/cis ORR ~44.8%, gem/carbo lower ~36%. Blended ~40%."
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03361865",
+        "url": "https://clinicaltrials.gov/study/NCT03361865",
+        "detail": "Pembrolizumab in Combination With Epacadostat or Placebo in Cisplatin-ineligible Urothelial Carcinoma (KEYNOTE-672/ECHO- (Control: Pembrolizumab 200 mg + Placebo BID)",
+        "orr": 24.5
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02807636",
+        "url": "https://clinicaltrials.gov/study/NCT02807636",
+        "detail": "Study of Atezolizumab as Monotherapy and in Combination With Platinum-Based Chemotherapy in Participants With Untreated  (Control: Placebo+Gemcitabine+Carboplatin/Cisplatin)",
+        "orr": 44.8
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02853305",
+        "url": "https://clinicaltrials.gov/study/NCT02853305",
+        "detail": "Study of Pembrolizumab With or Without Platinum-based Combination Chemotherapy Versus Chemotherapy Alone in Urothelial C (Control: ST Chemotherapy (Chemo))",
+        "orr": 44.9
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03410693",
+        "url": "https://clinicaltrials.gov/study/NCT03410693",
+        "detail": "Study of Rogaratinib (BAY1163877) vs Chemotherapy in Patients With FGFR (Fibroblast Growth Factor Receptor)-Positive Loc (Control: Chemotherapy_Overall Population)",
+        "orr": 21.6
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03898180",
+        "url": "https://clinicaltrials.gov/study/NCT03898180",
+        "detail": "Study of First-line Pembrolizumab (MK-3475) With Lenvatinib (MK-7902/E7080) in Urothelial Carcinoma Cisplatin-ineligible (Control: Pembrolizumab + Placebo)",
+        "orr": 28.9
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "Bladder",
+    "line": "2L",
+    "soc_orr": 9.5,
+    "soc_description": "Docetaxel or vinflunine",
+    "confidence": "low",
+    "notes": "",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03374488",
+        "url": "https://clinicaltrials.gov/study/NCT03374488",
+        "detail": "Pembrolizumab + Epacadostat vs Pembrolizumab + Placebo in Recurrent or Progressive Metastatic Urothelial Carcinoma (Control: Pembrolizumab 200 mg + Placebo BID)",
+        "orr": 9.5
+      }
+    ],
+    "n_trials": 7
+  },
+  {
+    "disease": "Bladder",
+    "line": "3L+",
+    "soc_orr": 5,
+    "soc_description": "BSC",
+    "confidence": "unvalidated",
+    "notes": "No programmatic sources found; keeping current value",
+    "sources": [],
+    "n_trials": 1
+  },
+  {
+    "disease": "Breast",
+    "line": "1L",
+    "soc_orr": 33.1,
+    "soc_description": "Taxane-based chemo",
+    "confidence": "medium",
+    "notes": "",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01234337",
+        "url": "https://clinicaltrials.gov/study/NCT01234337",
+        "detail": "Phase III Trial Comparing Capecitabine in Combination With Sorafenib or Placebo in the Treatment of Locally Advanced or  (Control: Placebo + Capecitabine)",
+        "orr": 15.5
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02819518",
+        "url": "https://clinicaltrials.gov/study/NCT02819518",
+        "detail": "Study of Pembrolizumab (MK-3475) Plus Chemotherapy vs. Placebo Plus Chemotherapy for Previously Untreated Locally Recurr (Control: Part 2: Placebo + Chemotherapy)",
+        "orr": 37.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03901339",
+        "url": "https://clinicaltrials.gov/study/NCT03901339",
+        "detail": "Study of Sacituzumab Govitecan-hziy Versus Treatment of Physician's Choice in Participants With HR+/HER2- Metastatic Bre (Control: Treatment of Physician's Choice (TPC))",
+        "orr": 14.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03262935",
+        "url": "https://clinicaltrials.gov/study/NCT03262935",
+        "detail": "SYD985 vs. Physician's Choice in Participants With HER2-positive Locally Advanced or Metastatic Breast Cancer (Control: Physician's Choice)",
+        "orr": 29.5
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01808573",
+        "url": "https://clinicaltrials.gov/study/NCT01808573",
+        "detail": "A Study of Neratinib Plus Capecitabine Versus Lapatinib Plus Capecitabine in Patients With HER2+ Metastatic Breast Cance (Control: Lapatinib Plus Capecitabine)",
+        "orr": 26.7
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:34275458",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34275458/",
+        "detail": "A systematic review and meta-analysis of nab-paclitaxel mono-chemotherapy for metastatic breast cancer.",
+        "orr": 46.0
+      }
+    ],
+    "n_trials": 2
+  },
+  {
+    "disease": "Breast",
+    "line": "2L",
+    "soc_orr": 20,
+    "soc_description": "Capecitabine or eribulin",
+    "confidence": "medium",
+    "notes": "CTGov returned heterogeneous breast subtypes; single-agent 2L ORR ~15-25%",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "NCT01492101",
+        "url": "",
+        "detail": "EMBRACE: eribulin/TPC ORR 12-17%. Capecitabine 2L ORR ~20%"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02819518",
+        "url": "https://clinicaltrials.gov/study/NCT02819518",
+        "detail": "Study of Pembrolizumab (MK-3475) Plus Chemotherapy vs. Placebo Plus Chemotherapy for Previously Untreated Locally Recurr (Control: Part 2: Placebo + Chemotherapy)",
+        "orr": 37.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01492101",
+        "url": "https://clinicaltrials.gov/study/NCT01492101",
+        "detail": "The BEACON Study (Breast Cancer Outcomes With NKTR-102) (Control: Physician's Treatment of Choice)",
+        "orr": 17.0
+      }
+    ],
+    "n_trials": 5
+  },
+  {
+    "disease": "Breast",
+    "line": "3L+",
+    "soc_orr": 12,
+    "soc_description": "Physician's choice chemo",
+    "confidence": "medium",
+    "notes": "PubMed reported nab-paclitaxel ORR, not physician's choice SOC",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:21612468",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21612468/",
+        "detail": "EMBRACE: physician's choice ORR ~12%; eribulin 3L ORR ~12%"
+      }
+    ],
+    "n_trials": 2
+  },
+  {
+    "disease": "CRC",
+    "line": "1L",
+    "soc_orr": 50.2,
+    "soc_description": "FOLFOX/FOLFIRI + bevacizumab",
+    "confidence": "medium",
+    "notes": "",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02563002",
+        "url": "https://clinicaltrials.gov/study/NCT02563002",
+        "detail": "Study of Pembrolizumab (MK-3475) vs Standard Therapy in Participants With Microsatellite Instability-High (MSI-H) or Mis (Control: Standard of Care (SOC))",
+        "orr": 33.1
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00700102",
+        "url": "https://clinicaltrials.gov/study/NCT00700102",
+        "detail": "A Study of Avastin (Bevacizumab) Plus Crossover Fluoropyrimidine-Based Chemotherapy in Patients With Metastatic Colorect (Control: Chemotherapy)",
+        "orr": 50.2
+      }
+    ],
+    "n_trials": 2
+  },
+  {
+    "disease": "CRC",
+    "line": "2L",
+    "soc_orr": 12,
+    "soc_description": "FOLFIRI or FOLFOX switch",
+    "confidence": "high",
+    "notes": "CTGov returned placebo-arm ORR, not FOLFIRI SOC ORR",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "NCT00561470",
+        "url": "",
+        "detail": "VELOUR: FOLFIRI arm ORR 11.1%. RAISE: FOLFIRI arm ORR ~13%."
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01955837",
+        "url": "https://clinicaltrials.gov/study/NCT01955837",
+        "detail": "Study of Trifluridine/Tipiracil (TAS-102) in Patients With Metastatic Colorectal Cancer in Asia (Control: Placebo)",
+        "orr": 0.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT05064059",
+        "url": "https://clinicaltrials.gov/study/NCT05064059",
+        "detail": "A Study of Coformulated Favezelimab/Pembrolizumab (MK-4280A) Versus Standard of Care in Subjects With Previously Treated (Control: Standard of Care (Regorafenib or TAS-102))",
+        "orr": 0.9
+      }
+    ],
+    "n_trials": 7
+  },
+  {
+    "disease": "CRC",
+    "line": "3L+",
+    "soc_orr": 2,
+    "soc_description": "Regorafenib or TAS-102",
+    "confidence": "high",
+    "notes": "PubMed returned embolization/targeted therapy meta-analyses, not systemic 3L+ SOC",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "NCT01103323",
+        "url": "",
+        "detail": "CORRECT: regorafenib ORR 1.0% vs placebo 0.4%. TAS-102 ORR ~1.6%"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01955837",
+        "url": "https://clinicaltrials.gov/study/NCT01955837",
+        "detail": "Study of Trifluridine/Tipiracil (TAS-102) in Patients With Metastatic Colorectal Cancer in Asia (Control: Placebo)",
+        "orr": 0.0
+      }
+    ],
+    "n_trials": 7
+  },
+  {
+    "disease": "Cervical",
+    "line": "1L",
+    "soc_orr": 45,
+    "soc_description": "Platinum + paclitaxel + bevacizumab",
+    "confidence": "high",
+    "notes": "CTGov contaminated with H&N trial and recurrent cervical trials",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:24552320",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24552320/",
+        "detail": "GOG-240: cis/pac+bev ORR ~48%; cis/pac alone ~36%. Modern SOC ~45%"
+      }
+    ],
+    "n_trials": 2
+  },
+  {
+    "disease": "Cervical",
+    "line": "2L",
+    "soc_orr": 12,
+    "soc_description": "Topotecan or pembro mono",
+    "confidence": "medium",
+    "notes": "Single-agent chemo 2L ORR ~10-15%",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "NCT03430843",
+        "url": "",
+        "detail": "KEYNOTE-826: chemo arm ORR 9.8%. But broader 2L ORR with single-agent ~10-15%."
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT04697628",
+        "url": "https://clinicaltrials.gov/study/NCT04697628",
+        "detail": "Tisotumab Vedotin vs Chemotherapy in Recurrent or Metastatic Cervical Cancer (Control: Chemotherapy)",
+        "orr": 5.2
+      }
+    ],
+    "n_trials": 6
+  },
+  {
+    "disease": "DLBCL",
+    "line": "1L",
+    "soc_orr": 86,
+    "soc_description": "R-CHOP",
+    "confidence": "high",
+    "notes": "R-CHOP ORR (CR+PR) ~86-88%; our original 65% was CR rate only",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "NCT00118209",
+        "url": "",
+        "detail": "MAIN: R-CHOP ORR ~88%. POLARIX: R-CHOP ORR 86%. CR rate ~65%."
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00118209",
+        "url": "https://clinicaltrials.gov/study/NCT00118209",
+        "detail": "Rituximab and Combination Chemotherapy in Treating Patients With Diffuse Large B-Cell Non-Hodgkin's Lymphoma (Control: Arm A - R-CHOP)",
+        "orr": 88.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02268045",
+        "url": "https://clinicaltrials.gov/study/NCT02268045",
+        "detail": "Study of RTXM83 Plus CHOP Chemotherapy Versus a Rituximab Plus CHOP Therapy in Patients With Non Hodgkin's Lymphoma (Control: MabThera-CHOP)",
+        "orr": 82.9
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "DLBCL",
+    "line": "2L",
+    "soc_orr": 46,
+    "soc_description": "R-ICE or R-DHAP",
+    "confidence": "high",
+    "notes": "Salvage chemo 2L ORR ~40-65% depending on regimen; using 46%",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "NCT03391466",
+        "url": "",
+        "detail": "TRANSFORM: SOC arm ORR 50%. CORAL: R-ICE/R-DHAP ORR ~63%. Using ~46% as blended."
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01321541",
+        "url": "https://clinicaltrials.gov/study/NCT01321541",
+        "detail": "Comparison of Pixantrone + Rituximab With Gemcitabine + Rituximab in Patients With Aggressive B-cell Non-Hodgkin Lymphom (Control: Gemcitabine + Rituximab)",
+        "orr": 43.9
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03391466",
+        "url": "https://clinicaltrials.gov/study/NCT03391466",
+        "detail": "Study of Effectiveness of Axicabtagene Ciloleucel Compared to Standard of Care Therapy in Patients With Relapsed/Refract (Control: Standard of Care Therapy)",
+        "orr": 50.0
+      }
+    ],
+    "n_trials": 2
+  },
+  {
+    "disease": "DLBCL",
+    "line": "3L+",
+    "soc_orr": 26,
+    "soc_description": "Salvage chemo",
+    "confidence": "medium",
+    "notes": "SCHOLAR-1 is the benchmark for R/R DLBCL 3L+",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:28774879",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28774879/",
+        "detail": "SCHOLAR-1: R/R DLBCL 3L+ ORR ~26%"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01321541",
+        "url": "https://clinicaltrials.gov/study/NCT01321541",
+        "detail": "Comparison of Pixantrone + Rituximab With Gemcitabine + Rituximab in Patients With Aggressive B-cell Non-Hodgkin Lymphom (Control: Gemcitabine + Rituximab)",
+        "orr": 43.9
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03391466",
+        "url": "https://clinicaltrials.gov/study/NCT03391466",
+        "detail": "Study of Effectiveness of Axicabtagene Ciloleucel Compared to Standard of Care Therapy in Patients With Relapsed/Refract (Control: Standard of Care Therapy)",
+        "orr": 50.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:39413356",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39413356/",
+        "detail": "Efficacy and Safety of Ibrutinib as Monotherapy or Combination Therapy in Relapsed/Refractory Diffuse Large B-cell Lymph",
+        "orr": 19.0
+      }
+    ],
+    "n_trials": 2
+  },
+  {
+    "disease": "Endometrial",
+    "line": "1L",
+    "soc_orr": 52,
+    "soc_description": "Carboplatin + paclitaxel",
+    "confidence": "medium",
+    "notes": "Carbo/pac 1L ORR ~52% in GOG-209; higher in modern IO-era trials",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:16126995",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16126995/",
+        "detail": "GOG-209: carbo/pac ORR ~52%. NRG-GY018 chemo arm ORR ~66% (but includes IO era)."
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:39432670",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39432670/",
+        "detail": "Impact of chemotherapy on patients with mismatch repair deficient advanced endometrial carcinomas-a meta-analysis.",
+        "orr": 64.0
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "Endometrial",
+    "line": "2L",
+    "soc_orr": 15,
+    "soc_description": "Doxorubicin or pembro",
+    "confidence": "medium",
+    "notes": "Complex: TPC ORR ~15% but carbo/pac re-challenge ORR ~50-66%. Using 15% for single-agent 2L comparator.",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "NCT03517449",
+        "url": "",
+        "detail": "GY018: TPC arm ORR 14.7% (doxorubicin/pac/carbo). But carbo/pac 2L ORR ~50-66% in NRG-GY018/RUBY."
+      }
+    ],
+    "n_trials": 5
+  },
+  {
+    "disease": "Esophageal",
+    "line": "1L",
+    "soc_orr": 30,
+    "soc_description": "Fluoropyrimidine + platinum",
+    "confidence": "high",
+    "notes": "Fluoropyrimidine+platinum ORR ~29-30%",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "NCT00678535",
+        "url": "",
+        "detail": "EXPAND: cape/cis ORR 29.9%. KEYNOTE-590 chemo arm ORR ~29%."
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03933449",
+        "url": "https://clinicaltrials.gov/study/NCT03933449",
+        "detail": "Study of Pembrolizumab (MK-3475) Versus Investigator's Choice of Chemotherapy for Participants With Advanced Esophageal/ (Control: Chemotherapy)",
+        "orr": 3.3
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03430843",
+        "url": "https://clinicaltrials.gov/study/NCT03430843",
+        "detail": "A Study of Tislelizumab (BGB-A317) Versus Chemotherapy as Second Line Treatment in Participants With Advanced Esophageal (Control: Investigator Chosen Chemotherapy)",
+        "orr": 9.8
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03189719",
+        "url": "https://clinicaltrials.gov/study/NCT03189719",
+        "detail": "First-line Esophageal Carcinoma Study With Pembrolizumab Plus Chemo vs. Chemo (MK-3475-590/KEYNOTE-590) (Control: Placebo + SOC)",
+        "orr": 29.3
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02564263",
+        "url": "https://clinicaltrials.gov/study/NCT02564263",
+        "detail": "Study of Pembrolizumab (MK-3475) Versus Investigator's Choice Standard Therapy for Participants With Advanced Esophageal (Control: Chemotherapy)",
+        "orr": 6.7
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00678535",
+        "url": "https://clinicaltrials.gov/study/NCT00678535",
+        "detail": "Erbitux in Combination With Xeloda and Cisplatin in Advanced Esophago-gastric Cancer (Control: Cetuximab Plus Capecitabine Plus Cisplatin)",
+        "orr": 29.9
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03783442",
+        "url": "https://clinicaltrials.gov/study/NCT03783442",
+        "detail": "A Study of Tislelizumab (BGB-A317) in Combination With Chemotherapy as First Line Treatment in Participants With Advance (Control: Placebo + Chemotherapy)",
+        "orr": 42.4
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "Esophageal",
+    "line": "2L",
+    "soc_orr": 9.8,
+    "soc_description": "Paclitaxel or ramucirumab",
+    "confidence": "low",
+    "notes": "",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03430843",
+        "url": "https://clinicaltrials.gov/study/NCT03430843",
+        "detail": "A Study of Tislelizumab (BGB-A317) Versus Chemotherapy as Second Line Treatment in Participants With Advanced Esophageal (Control: Investigator Chosen Chemotherapy)",
+        "orr": 9.8
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "Gastric",
+    "line": "1L",
+    "soc_orr": 40,
+    "soc_description": "Fluoropyrimidine + platinum",
+    "confidence": "high",
+    "notes": "Fluoropyrimidine+platinum ORR ~39-46% depending on population",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "NCT03675737",
+        "url": "",
+        "detail": "KEYNOTE-859: chemo arm ORR 42.0%. ATTRACTION-4: chemo arm ORR ~39%"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03675737",
+        "url": "https://clinicaltrials.gov/study/NCT03675737",
+        "detail": "Pembrolizumab (MK-3475) Plus Chemotherapy Versus Placebo Plus Chemotherapy in Participants Gastric or Gastroesophageal J (Control: Placebo + Chemotherapy (FP or CAPOX Regimen))",
+        "orr": 42.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02314117",
+        "url": "https://clinicaltrials.gov/study/NCT02314117",
+        "detail": "A Study of Ramucirumab (LY3009806) in Combination With Capecitabine and Cisplatin in Participants With Stomach Cancer (Control: Placebo + Cisplatin + Capecitabine)",
+        "orr": 36.4
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT04082364",
+        "url": "https://clinicaltrials.gov/study/NCT04082364",
+        "detail": "Combination Margetuximab, Retifanlimab, Tebotelimab, and Chemotherapy Phase 2/3 Trial in HER2+ Gastric/GEJ Cancer (Control: Trastuzumab and Chemotherapy Arm)",
+        "orr": 62.5
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02370498",
+        "url": "https://clinicaltrials.gov/study/NCT02370498",
+        "detail": "A Study of Pembrolizumab (MK-3475) Versus Paclitaxel for Participants With Advanced Gastric/Gastroesophageal Junction Ad (Control: Paclitaxel)",
+        "orr": 15.2
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00678535",
+        "url": "https://clinicaltrials.gov/study/NCT00678535",
+        "detail": "Erbitux in Combination With Xeloda and Cisplatin in Advanced Esophago-gastric Cancer (Control: Cetuximab Plus Capecitabine Plus Cisplatin)",
+        "orr": 29.9
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02545504",
+        "url": "https://clinicaltrials.gov/study/NCT02545504",
+        "detail": "Andecaliximab With mFOLFOX6 as First Line Treatment for Advanced Gastric or Gastroesophageal Junction Adenocarcinoma (Control: Placebo + mFOLFOX6)",
+        "orr": 41.1
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00400179",
+        "url": "https://clinicaltrials.gov/study/NCT00400179",
+        "detail": "A Safety and Efficacy Study in Patients With Gastric Cancer (Control: S-1/Cisplatin)",
+        "orr": 29.1
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03615326",
+        "url": "https://clinicaltrials.gov/study/NCT03615326",
+        "detail": "Pembrolizumab/Placebo Plus Trastuzumab Plus Chemotherapy in Human Epidermal Growth Factor Receptor 2 Positive (HER2+) Ad (Control: Global Standard of Care First Course)",
+        "orr": 60.1
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02494583",
+        "url": "https://clinicaltrials.gov/study/NCT02494583",
+        "detail": "Study of Pembrolizumab (MK-3475) as First-Line Monotherapy and Combination Therapy for Treatment of Advanced Gastric or  (Control: Placebo + SOC Chemotherapy (SOC))",
+        "orr": 37.2
+      }
+    ],
+    "n_trials": 1
+  },
+  {
+    "disease": "Gastric",
+    "line": "2L",
+    "soc_orr": 12.5,
+    "soc_description": "Paclitaxel or ramucirumab",
+    "confidence": "low",
+    "notes": "",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02370498",
+        "url": "https://clinicaltrials.gov/study/NCT02370498",
+        "detail": "A Study of Pembrolizumab (MK-3475) Versus Paclitaxel for Participants With Advanced Gastric/Gastroesophageal Junction Ad (Control: Paclitaxel)",
+        "orr": 12.5
+      }
+    ],
+    "n_trials": 5
+  },
+  {
+    "disease": "Gastric",
+    "line": "3L+",
+    "soc_orr": 5,
+    "soc_description": "BSC or TAS-102",
+    "confidence": "unvalidated",
+    "notes": "No programmatic sources found; keeping current value",
+    "sources": [],
+    "n_trials": 0
+  },
+  {
+    "disease": "Glioma",
+    "line": "1L",
+    "soc_orr": 5,
+    "soc_description": "Temozolomide + radiation",
+    "confidence": "low",
+    "notes": "ORR rarely primary endpoint in GBM; using ~5% as estimate",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:15758009",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15758009/",
+        "detail": "Stupp 2005: TMZ+RT; ORR rarely measured. Measurable response ~5-10%."
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03149003",
+        "url": "https://clinicaltrials.gov/study/NCT03149003",
+        "detail": "A Study of DSP-7888 Dosing Emulsion in Combination With Bevacizumab in Patients With Recurrent or Progressive Glioblasto (Control: Part 2 - Arm 2: Bevacizumab)",
+        "orr": 13.0
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "Glioma",
+    "line": "2L",
+    "soc_orr": 5,
+    "soc_description": "Bevacizumab or lomustine",
+    "confidence": "low",
+    "notes": "Lomustine 2L ORR ~5%; bevacizumab higher but not SOC everywhere",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "NCT03149003",
+        "url": "",
+        "detail": "EORTC 26101: bev ORR ~13% but responses short-lived. Lomustine ORR ~5%."
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03149003",
+        "url": "https://clinicaltrials.gov/study/NCT03149003",
+        "detail": "A Study of DSP-7888 Dosing Emulsion in Combination With Bevacizumab in Patients With Recurrent or Progressive Glioblasto (Control: Part 2 - Arm 2: Bevacizumab)",
+        "orr": 13.0
+      }
+    ],
+    "n_trials": 1
+  },
+  {
+    "disease": "Glioma",
+    "line": "3L+",
+    "soc_orr": 3,
+    "soc_description": "BSC",
+    "confidence": "low",
+    "notes": "No 3L+ randomized data; ORR essentially nil",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:15758009",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15758009/",
+        "detail": "No standard 3L+ for GBM. Lomustine/bev ORR declining with each line."
+      }
+    ],
+    "n_trials": 1
+  },
+  {
+    "disease": "HCC",
+    "line": "1L",
+    "soc_orr": 27,
+    "soc_description": "Sorafenib or atezolizumab/bevacizumab",
+    "confidence": "high",
+    "notes": "SOC shifted from sorafenib to atezo/bev; using modern 1L SOC ORR ~27%",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "NCT03434379",
+        "url": "",
+        "detail": "IMbrave150: atezo/bev ORR ~30% (now 1L SOC). Old sorafenib ORR ~7-12%."
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01761266",
+        "url": "https://clinicaltrials.gov/study/NCT01761266",
+        "detail": "A Multicenter, Open-Label, Phase 3 Trial to Compare the Efficacy and Safety of Lenvatinib (E7080) Versus Sorafenib in Fi (Control: Lenvatinib)",
+        "orr": 24.1
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02329860",
+        "url": "https://clinicaltrials.gov/study/NCT02329860",
+        "detail": "Study of Apatinib After Systemic Therapy in Patients With Hepatocellular Carcinoma(AHELP) (Control: Placebo)",
+        "orr": 1.5
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03412773",
+        "url": "https://clinicaltrials.gov/study/NCT03412773",
+        "detail": "A Study of Tislelizumab Versus Sorafenib in Participants With Unresectable Hepatocellular Carcinoma (HCC) (Control: Arm B: Sorafenib)",
+        "orr": 5.4
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01774344",
+        "url": "https://clinicaltrials.gov/study/NCT01774344",
+        "detail": "Study of Regorafenib After Sorafenib in Patients With Hepatocellular Carcinoma (Control: Placebo)",
+        "orr": 4.1
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02576509",
+        "url": "https://clinicaltrials.gov/study/NCT02576509",
+        "detail": "An Investigational Immuno-therapy Study of Nivolumab Compared to Sorafenib as a First Treatment in Patients With Advance (Control: Sorafenib 400 mg)",
+        "orr": 7.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02562755",
+        "url": "https://clinicaltrials.gov/study/NCT02562755",
+        "detail": "Hepatocellular Carcinoma Study Comparing Vaccinia Virus Based Immunotherapy Plus Sorafenib vs Sorafenib Alone (Control: Pexa-Vec Followed by Sorafenib)",
+        "orr": 19.2
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03434379",
+        "url": "https://clinicaltrials.gov/study/NCT03434379",
+        "detail": "A Study of Atezolizumab in Combination With Bevacizumab Compared With Sorafenib in Patients With Untreated Locally Advan (Control: Sorafenib - Global)",
+        "orr": 5.5
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02435433",
+        "url": "https://clinicaltrials.gov/study/NCT02435433",
+        "detail": "A Study of Ramucirumab (LY3009806) Versus Placebo in Participants With Hepatocellular Carcinoma and Elevated Baseline Al (Control: Placebo + BSC)",
+        "orr": 1.1
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "HCC",
+    "line": "2L",
+    "soc_orr": 10,
+    "soc_description": "Regorafenib or cabozantinib",
+    "confidence": "medium",
+    "notes": "CTGov returned trials with high placebo group ORR due to assessment bias",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "NCT01774344",
+        "url": "",
+        "detail": "RESORCE: regorafenib ORR 11% vs placebo 4%. Cabo ORR ~4%"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03062358",
+        "url": "https://clinicaltrials.gov/study/NCT03062358",
+        "detail": "Study of Pembrolizumab (MK-3475) or Placebo Given With Best Supportive Care in Asian Participants With Previously Treate (Control: Placebo + BSC)",
+        "orr": 1.3
+      }
+    ],
+    "n_trials": 2
+  },
+  {
+    "disease": "HNSCC",
+    "line": "1L",
+    "soc_orr": 36.7,
+    "soc_description": "Platinum + 5-FU + cetuximab",
+    "confidence": "high",
+    "notes": "Moderate difference: 6.7pp from current",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02369874",
+        "url": "https://clinicaltrials.gov/study/NCT02369874",
+        "detail": "Study of MEDI4736 Monotherapy and in Combination With Tremelimumab Versus Standard of Care Therapy in Patients With Head (Control: Standard of Care (SoC))",
+        "orr": 17.3
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02741570",
+        "url": "https://clinicaltrials.gov/study/NCT02741570",
+        "detail": "Study of Nivolumab in Combination With Ipilimumab Compared to the Standard of Care (Extreme Regimen) as First Line Treat (Control: EXTREME Regimen)",
+        "orr": 37.1
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02383966",
+        "url": "https://clinicaltrials.gov/study/NCT02383966",
+        "detail": "Phase III Trial to Assess Efficacy and Safety of Cetuximab for the Treatment of Chinese Participants With Head and Neck  (Control: Cisplatin/Carboplatin + 5-Flurouracil)",
+        "orr": 26.6
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02358031",
+        "url": "https://clinicaltrials.gov/study/NCT02358031",
+        "detail": "A Study of Pembrolizumab (MK-3475) for First Line Treatment of Recurrent or Metastatic Squamous Cell Cancer of the Head  (Control: Cetuximab + Chemotherapy (Control))",
+        "orr": 36.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03358472",
+        "url": "https://clinicaltrials.gov/study/NCT03358472",
+        "detail": "Pembrolizumab Plus Epacadostat, Pembrolizumab Monotherapy, and the EXTREME Regimen in Recurrent or Metastatic Head and N (Control: EXTREME)",
+        "orr": 34.3
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02347332",
+        "url": "https://clinicaltrials.gov/study/NCT02347332",
+        "detail": "Phase III Study of Vinflunine Plus Methotrexate Versus Methotrexate Alone in Patients With Head and Neck Cancer (Control: Vinflunine Plus Methotrexate)",
+        "orr": 17.8
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:36253001",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36253001/",
+        "detail": "Efficacy of cetuximab plus PD-1 inhibitor differs by HPV status in head and neck squamous cell carcinoma: a systematic r",
+        "orr": 38.0
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "HNSCC",
+    "line": "2L",
+    "soc_orr": 13,
+    "soc_description": "Methotrexate or cetuximab",
+    "confidence": "high",
+    "notes": "CTGov returned 1L trials; CheckMate-141 IC arm ORR 5.8% is conservative",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:27718784",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27718784/",
+        "detail": "CheckMate-141: investigator's choice (MTX/docetaxel/cetuximab) ORR 5.8%. But broader 2L ORR ~13%"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT05523323",
+        "url": "https://clinicaltrials.gov/study/NCT05523323",
+        "detail": "A Study of Pembrolizumab (MK-3475) With or Without Lenvatinib (E7080/MK-7902) as First Line (1L) Intervention in a Progr (Control: Pembrolizumab + Placebo)",
+        "orr": 9.8
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02252042",
+        "url": "https://clinicaltrials.gov/study/NCT02252042",
+        "detail": "Pembrolizumab (MK-3475) Versus Standard Treatment for Recurrent or Metastatic Head and Neck Cancer (MK-3475-040/KEYNOTE- (Control: Standard Treatment)",
+        "orr": 10.1
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02383966",
+        "url": "https://clinicaltrials.gov/study/NCT02383966",
+        "detail": "Phase III Trial to Assess Efficacy and Safety of Cetuximab for the Treatment of Chinese Participants With Head and Neck  (Control: Cisplatin/Carboplatin + 5-Flurouracil)",
+        "orr": 26.6
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:36253001",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36253001/",
+        "detail": "Efficacy of cetuximab plus PD-1 inhibitor differs by HPV status in head and neck squamous cell carcinoma: a systematic r",
+        "orr": 16.0
+      }
+    ],
+    "n_trials": 4
+  },
+  {
+    "disease": "HNSCC",
+    "line": "3L+",
+    "soc_orr": 5,
+    "soc_description": "BSC",
+    "confidence": "medium",
+    "notes": "CTGov returned wrong-line trials",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "NCT02347332",
+        "url": "",
+        "detail": "No standard 3L+ for HNSCC; BSC or MTX monotherapy"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02347332",
+        "url": "https://clinicaltrials.gov/study/NCT02347332",
+        "detail": "Phase III Study of Vinflunine Plus Methotrexate Versus Methotrexate Alone in Patients With Head and Neck Cancer (Control: Vinflunine Plus Methotrexate)",
+        "orr": 17.8
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "Leukemia",
+    "line": "1L",
+    "soc_orr": 70,
+    "soc_description": "Standard induction",
+    "confidence": "medium",
+    "notes": "AML uses CR rate, not ORR. Standard 7+3 CR ~60-70%",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:28849110",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28849110/",
+        "detail": "7+3 induction CR rate ~60-70% for AML"
+      }
+    ],
+    "n_trials": 2
+  },
+  {
+    "disease": "Leukemia",
+    "line": "2L",
+    "soc_orr": 30,
+    "soc_description": "Salvage chemo",
+    "confidence": "medium",
+    "notes": "AML salvage CR rate ~20-30%",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:15175443",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15175443/",
+        "detail": "Salvage chemotherapy CR rate ~20-30%"
+      }
+    ],
+    "n_trials": 4
+  },
+  {
+    "disease": "Leukemia",
+    "line": "3L+",
+    "soc_orr": 15,
+    "soc_description": "BSC",
+    "confidence": "low",
+    "notes": "Extrapolated from 2L salvage data",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:15175443",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15175443/",
+        "detail": "Extrapolated from salvage data; diminishing returns each line"
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "Lymphoma",
+    "line": "1L",
+    "soc_orr": 79.4,
+    "soc_description": "R-CHOP",
+    "confidence": "medium",
+    "notes": "",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03976102",
+        "url": "https://clinicaltrials.gov/study/NCT03976102",
+        "detail": "Compare Efficacy, Safety, and Immunogenicity of Proposed Rituximab Biosimilar (DRL_RI) With MabThera\u00ae in LTB Follicular  (Control: Arm B: MabThera\u00ae)",
+        "orr": 79.4
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03112174",
+        "url": "https://clinicaltrials.gov/study/NCT03112174",
+        "detail": "Study of Ibrutinib Combined With Venetoclax in Subjects With Mantle Cell Lymphoma (MCL) (Control: Randomization Phase: Ibrutinib + Placebo)",
+        "orr": 74.4
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "Lymphoma",
+    "line": "2L",
+    "soc_orr": 50,
+    "soc_description": "R-ICE/R-DHAP salvage",
+    "confidence": "medium",
+    "notes": "CTGov mixed various lymphoma subtypes",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:20008625",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20008625/",
+        "detail": "CORAL: R-ICE/R-DHAP ORR ~63%. Salvage chemo ORR ~40-65%"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01321541",
+        "url": "https://clinicaltrials.gov/study/NCT01321541",
+        "detail": "Comparison of Pixantrone + Rituximab With Gemcitabine + Rituximab in Patients With Aggressive B-cell Non-Hodgkin Lymphom (Control: Gemcitabine + Rituximab)",
+        "orr": 43.9
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01239797",
+        "url": "https://clinicaltrials.gov/study/NCT01239797",
+        "detail": "Phase III Study of Lenalidomide and Dexamethasone With or Without Elotuzumab to Treat Relapsed or Refractory Multiple My (Control: Lenalidomide + Dexamethasone)",
+        "orr": 65.5
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03734016",
+        "url": "https://clinicaltrials.gov/study/NCT03734016",
+        "detail": "A Study of Zanubrutinib (BGB-3111) Versus Ibrutinib in Participants With Relapsed/Refractory Chronic Lymphocytic Leukemi (Control: Ibrutinib)",
+        "orr": 74.2
+      }
+    ],
+    "n_trials": 16
+  },
+  {
+    "disease": "Lymphoma",
+    "line": "3L+",
+    "soc_orr": 30,
+    "soc_description": "Salvage chemo or lonca/pola",
+    "confidence": "medium",
+    "notes": "CTGov mixed subtypes; SCHOLAR-1 is R/R DLBCL-focused",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:28774879",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28774879/",
+        "detail": "SCHOLAR-1: salvage ORR ~26%; pola-BR ORR ~45%"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01321541",
+        "url": "https://clinicaltrials.gov/study/NCT01321541",
+        "detail": "Comparison of Pixantrone + Rituximab With Gemcitabine + Rituximab in Patients With Aggressive B-cell Non-Hodgkin Lymphom (Control: Gemcitabine + Rituximab)",
+        "orr": 43.9
+      }
+    ],
+    "n_trials": 12
+  },
+  {
+    "disease": "Melanoma",
+    "line": "1L",
+    "soc_orr": 29.8,
+    "soc_description": "Ipilimumab or dacarbazine",
+    "confidence": "high",
+    "notes": "",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00769704",
+        "url": "https://clinicaltrials.gov/study/NCT00769704",
+        "detail": "Efficacy and Safety Study of Talimogene Laherparepvec Compared to Granulocyte Macrophage Colony Stimulating Factor (GM-C (Control: GM-CSF)",
+        "orr": 2.1
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00324155",
+        "url": "https://clinicaltrials.gov/study/NCT00324155",
+        "detail": "Dacarbazine and Ipilimumab vs. Dacarbazine With Placebo in Untreated Unresectable Stage III or IV Melanoma (Control: Placebo and Dacarbazine)",
+        "orr": 10.3
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01597908",
+        "url": "https://clinicaltrials.gov/study/NCT01597908",
+        "detail": "Dabrafenib Plus Trametinib vs Vemurafenib Alone in Unresectable or Metastatic BRAF V600E/K Cutaneous Melanoma (Control: Vemurafenib)",
+        "orr": 53.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT04889118",
+        "url": "https://clinicaltrials.gov/study/NCT04889118",
+        "detail": "Safety and Efficacy Study of Pembrolizumab (MK-3475) Combined With Lenvatinib (MK-7902/E7080) as First-line Intervention (Control: Pembrolizumab+Placebo)",
+        "orr": 16.4
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01721746",
+        "url": "https://clinicaltrials.gov/study/NCT01721746",
+        "detail": "A Study to Compare BMS-936558 to the Physician's Choice of Either Dacarbazine or Carboplatin and Paclitaxel in Advanced  (Control: Investigator's Choice (Dacarbazine or Carboplatin+Paclitaxel))",
+        "orr": 9.8
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03820986",
+        "url": "https://clinicaltrials.gov/study/NCT03820986",
+        "detail": "Safety and Efficacy Study of Pembrolizumab (MK-3475) Combined With Lenvatinib (MK-7902/E7080) as First-line Intervention (Control: Pembrolizumab+Placebo)",
+        "orr": 35.6
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01368276",
+        "url": "https://clinicaltrials.gov/study/NCT01368276",
+        "detail": "An Extended Use Study of Safety and Efficacy of Talimogene Laherparepvec in Melanoma (Control: GM-CSF)",
+        "orr": 33.3
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01909453",
+        "url": "https://clinicaltrials.gov/study/NCT01909453",
+        "detail": "Study Comparing Combination of LGX818 Plus MEK162 Versus Vemurafenib and LGX818 Monotherapy in BRAF Mutant Melanoma (Control: Part 1: Vemurafenib 960 mg BID)",
+        "orr": 40.3
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01763164",
+        "url": "https://clinicaltrials.gov/study/NCT01763164",
+        "detail": "Study Comparing the Efficacy of MEK162 Versus Dacarbazine in Unresectable or Metastatic NRAS Mutation-positive Melanoma (Control: Dacarbazine)",
+        "orr": 6.8
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01866319",
+        "url": "https://clinicaltrials.gov/study/NCT01866319",
+        "detail": "Study to Evaluate the Safety and Efficacy of Two Different Dosing Schedules of Pembrolizumab (MK-3475) Compared to Ipili (Control: Pembrolizumab Q3W)",
+        "orr": 32.9
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:36648215",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36648215/",
+        "detail": "Neoadjuvant treatment for stage III and IV cutaneous melanoma.",
+        "orr": 23.5
+      }
+    ],
+    "n_trials": 4
+  },
+  {
+    "disease": "Melanoma",
+    "line": "2L",
+    "soc_orr": 9.1,
+    "soc_description": "Ipilimumab or chemo",
+    "confidence": "medium",
+    "notes": "",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00094653",
+        "url": "https://clinicaltrials.gov/study/NCT00094653",
+        "detail": "MDX-010 Antibody, MDX-1379 Melanoma Vaccine, or MDX-010/MDX-1379 Combination Treatment for Patients With Unresectable or (Control: Ipilimumab Plus gp100)",
+        "orr": 5.7
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:36648215",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36648215/",
+        "detail": "Neoadjuvant treatment for stage III and IV cutaneous melanoma.",
+        "orr": 16.0
+      }
+    ],
+    "n_trials": 4
+  },
+  {
+    "disease": "Melanoma",
+    "line": "3L+",
+    "soc_orr": 8.3,
+    "soc_description": "Dacarbazine/temozolomide",
+    "confidence": "low",
+    "notes": "",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:36648215",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36648215/",
+        "detail": "Neoadjuvant treatment for stage III and IV cutaneous melanoma.",
+        "orr": 8.3
+      }
+    ],
+    "n_trials": 3
+  },
+  {
+    "disease": "Mesothelioma",
+    "line": "1L",
+    "soc_orr": 40,
+    "soc_description": "Pemetrexed + platinum",
+    "confidence": "high",
+    "notes": "Pemetrexed/cisplatin ORR well-established at ~40%",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:12748244",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12748244/",
+        "detail": "Vogelzang 2003: pem/cis ORR 41.3% vs cis alone 16.7%"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00128102",
+        "url": "https://clinicaltrials.gov/study/NCT00128102",
+        "detail": "Suberoylanilide Hydroxamic Acid (Vorinostat, MK-0683) Versus Placebo in Advanced Malignant Pleural Mesothelioma (MK-0683 (Control: Placebo)",
+        "orr": 0.31
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:37567387",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37567387/",
+        "detail": "Meta-Analysis on the Combination of Chemotherapy With Programmed Death-Ligand 1 and Programmed Cell Death Protein 1 Bloc",
+        "orr": 63.2
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "Myeloma",
+    "line": "1L",
+    "soc_orr": 80.0,
+    "soc_description": "VRd",
+    "confidence": "high",
+    "notes": "",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01818752",
+        "url": "https://clinicaltrials.gov/study/NCT01818752",
+        "detail": "Phase 3 Study of Carfilzomib, Melphalan, Prednisone vs Bortezomib, Melphalan, Prednisone in Newly Diagnosed Multiple Mye (Control: Bortezomib, Melphalan, Prednisone)",
+        "orr": 78.8
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01850524",
+        "url": "https://clinicaltrials.gov/study/NCT01850524",
+        "detail": "IXAZOMIB Plus Lenalidomide and Dexamethasone Versus Placebo Plus Lenalidomide and Dexamethasone in Adult Patients With N (Control: Placebo + LenDex)",
+        "orr": 80.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02252172",
+        "url": "https://clinicaltrials.gov/study/NCT02252172",
+        "detail": "Study Comparing Daratumumab, Lenalidomide, and Dexamethasone With Lenalidomide and Dexamethasone in Participants With Pr (Control: Daratumumab + Lenalidomide + Dexamethasone (DRd))",
+        "orr": 92.9
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "Myeloma",
+    "line": "2L",
+    "soc_orr": 50,
+    "soc_description": "Len/dex or bort/dex",
+    "confidence": "medium",
+    "notes": "Myeloma response criteria differ from solid tumor ORR",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:17655012",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17655012/",
+        "detail": "APEX: bort ORR ~43%; POLLUX: len/dex ORR ~63%"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00813150",
+        "url": "https://clinicaltrials.gov/study/NCT00813150",
+        "detail": "Study of Bortezomib and Dexamethasone With or Without Cyclophosphamide in Patients With Relapsed or Not Controllable Mul (Control: Vcd (Bortezomib + Low-dose Dexamethasone + Cyclophosphamide))",
+        "orr": 70.2
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01239797",
+        "url": "https://clinicaltrials.gov/study/NCT01239797",
+        "detail": "Phase III Study of Lenalidomide and Dexamethasone With or Without Elotuzumab to Treat Relapsed or Refractory Multiple My (Control: Lenalidomide + Dexamethasone)",
+        "orr": 65.5
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02990338",
+        "url": "https://clinicaltrials.gov/study/NCT02990338",
+        "detail": "Multinational Clinical Study Comparing Isatuximab, Pomalidomide, and Dexamethasone to Pomalidomide and Dexamethasone in  (Control: Pd (Pomalidomide + Dexamethasone))",
+        "orr": 35.3
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01102426",
+        "url": "https://clinicaltrials.gov/study/NCT01102426",
+        "detail": "Aplidin - Dexamethasone in Relapsed/Refractory Myeloma (Control: Plitidepsin+Dexamethasone)",
+        "orr": 22.8
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "Myeloma",
+    "line": "3L+",
+    "soc_orr": 30,
+    "soc_description": "Pom/dex or daratumumab",
+    "confidence": "medium",
+    "notes": "Myeloma response criteria differ from solid tumor ORR",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:25482145",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25482145/",
+        "detail": "MM-003: pom/dex ORR ~31%"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02990338",
+        "url": "https://clinicaltrials.gov/study/NCT02990338",
+        "detail": "Multinational Clinical Study Comparing Isatuximab, Pomalidomide, and Dexamethasone to Pomalidomide and Dexamethasone in  (Control: Pd (Pomalidomide + Dexamethasone))",
+        "orr": 35.3
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01102426",
+        "url": "https://clinicaltrials.gov/study/NCT01102426",
+        "detail": "Aplidin - Dexamethasone in Relapsed/Refractory Myeloma (Control: Plitidepsin+Dexamethasone)",
+        "orr": 22.8
+      }
+    ],
+    "n_trials": 11
+  },
+  {
+    "disease": "NET",
+    "line": "1L",
+    "soc_orr": 10,
+    "soc_description": "Somatostatin analogs",
+    "confidence": "medium",
+    "notes": "SSA ORR ~2-4% but NET trials often compare to everolimus (ORR ~5-10%)",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:19223235",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19223235/",
+        "detail": "PROMID/CLARINET: SSA ORR ~2-4%. But everolimus/sunitinib 1L ORR ~5-10%."
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00769704",
+        "url": "https://clinicaltrials.gov/study/NCT00769704",
+        "detail": "Efficacy and Safety Study of Talimogene Laherparepvec Compared to Granulocyte Macrophage Colony Stimulating Factor (GM-C (Control: GM-CSF)",
+        "orr": 2.1
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00324155",
+        "url": "https://clinicaltrials.gov/study/NCT00324155",
+        "detail": "Dacarbazine and Ipilimumab vs. Dacarbazine With Placebo in Untreated Unresectable Stage III or IV Melanoma (Control: Placebo and Dacarbazine)",
+        "orr": 10.3
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01597908",
+        "url": "https://clinicaltrials.gov/study/NCT01597908",
+        "detail": "Dabrafenib Plus Trametinib vs Vemurafenib Alone in Unresectable or Metastatic BRAF V600E/K Cutaneous Melanoma (Control: Vemurafenib)",
+        "orr": 53.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT04889118",
+        "url": "https://clinicaltrials.gov/study/NCT04889118",
+        "detail": "Safety and Efficacy Study of Pembrolizumab (MK-3475) Combined With Lenvatinib (MK-7902/E7080) as First-line Intervention (Control: Pembrolizumab+Placebo)",
+        "orr": 16.4
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00510068",
+        "url": "https://clinicaltrials.gov/study/NCT00510068",
+        "detail": "Efficacy and Safety of Everolimus (RAD001) Compared to Placebo in Patients With Advanced Neuroendocrine Tumors (Control: Placebo)",
+        "orr": 2.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01721746",
+        "url": "https://clinicaltrials.gov/study/NCT01721746",
+        "detail": "A Study to Compare BMS-936558 to the Physician's Choice of Either Dacarbazine or Carboplatin and Paclitaxel in Advanced  (Control: Investigator's Choice (Dacarbazine or Carboplatin+Paclitaxel))",
+        "orr": 9.8
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03820986",
+        "url": "https://clinicaltrials.gov/study/NCT03820986",
+        "detail": "Safety and Efficacy Study of Pembrolizumab (MK-3475) Combined With Lenvatinib (MK-7902/E7080) as First-line Intervention (Control: Pembrolizumab+Placebo)",
+        "orr": 35.6
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00412061",
+        "url": "https://clinicaltrials.gov/study/NCT00412061",
+        "detail": "Everolimus and Octreotide in Patients With Advanced Carcinoid Tumor (Control: Octreotide+ Placebo)",
+        "orr": 1.9
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01578239",
+        "url": "https://clinicaltrials.gov/study/NCT01578239",
+        "detail": "A Study Comparing Treatment With 177Lu-DOTA0-Tyr3-Octreotate to Octreotide LAR in Patients With Inoperable, Progressive, (Control: Octreotide LAR)",
+        "orr": 4.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01524783",
+        "url": "https://clinicaltrials.gov/study/NCT01524783",
+        "detail": "Everolimus Plus Best Supportive Care vs Placebo Plus Best Supportive Care in the Treatment of Patients With Advanced Neu (Control: Placebo + BSC)",
+        "orr": 1.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01368276",
+        "url": "https://clinicaltrials.gov/study/NCT01368276",
+        "detail": "An Extended Use Study of Safety and Efficacy of Talimogene Laherparepvec in Melanoma (Control: GM-CSF)",
+        "orr": 100.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:36505835",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36505835/",
+        "detail": "Neoadjuvant therapy in pancreatic neuroendocrine neoplasms: A systematic review and meta-analysis.",
+        "orr": 35.445
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "NET",
+    "line": "2L",
+    "soc_orr": 10,
+    "soc_description": "Everolimus or sunitinib",
+    "confidence": "medium",
+    "notes": "PubMed meta-analysis reported irrelevant ORR; everolimus/sunitinib ORR ~5-10%",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:21296720",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21296720/",
+        "detail": "RADIANT-3: everolimus ORR 5% vs placebo 2%. Sunitinib pNET ORR ~9%."
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:36505835",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36505835/",
+        "detail": "Neoadjuvant therapy in pancreatic neuroendocrine neoplasms: A systematic review and meta-analysis.",
+        "orr": 35.445
+      }
+    ],
+    "n_trials": 3
+  },
+  {
+    "disease": "NSCLC",
+    "line": "1L",
+    "soc_orr": 45,
+    "soc_description": "Platinum doublet chemo",
+    "confidence": "high",
+    "notes": "Modern 1L SOC is IO+chemo with ORR ~45%; pure chemo ORR ~29% is pre-IO era",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "NCT02578680",
+        "url": "",
+        "detail": "KEYNOTE-189: chemo arm ORR 18.9% (pure chemo). But IO combos now SOC, ORR ~45%."
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02220894",
+        "url": "https://clinicaltrials.gov/study/NCT02220894",
+        "detail": "Study of Pembrolizumab (MK-3475) Versus Platinum-Based Chemotherapy for Participants With Programmed Cell Death-Ligand 1 (Control: Chemotherapy (SOC Treatment))",
+        "orr": 26.5
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02578680",
+        "url": "https://clinicaltrials.gov/study/NCT02578680",
+        "detail": "Study of Pemetrexed+Platinum Chemotherapy With or Without Pembrolizumab (MK-3475) in Participants With First Line Metast (Control: Control)",
+        "orr": 18.9
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03829332",
+        "url": "https://clinicaltrials.gov/study/NCT03829332",
+        "detail": "Efficacy and Safety Study of Pembrolizumab (MK-3475) With or Without Lenvatinib (MK-7902/E7080) in Adults With Programme (Control: Pembrolizumab + Placebo)",
+        "orr": 27.7
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00981058",
+        "url": "https://clinicaltrials.gov/study/NCT00981058",
+        "detail": "First-line Treatment of Participants With Stage IV Squamous Non-Small Cell Lung Cancer With Necitumumab and Gemcitabine- (Control: Gemcitabine + Cisplatin)",
+        "orr": 28.8
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02264990",
+        "url": "https://clinicaltrials.gov/study/NCT02264990",
+        "detail": "Study Comparing Veliparib Plus Carboplatin and Paclitaxel Versus Investigator's Choice of Standard Chemotherapy in Adult (Control: Investigator's Choice Chemotherapy)",
+        "orr": 29.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01763645",
+        "url": "https://clinicaltrials.gov/study/NCT01763645",
+        "detail": "A Safety and Efficacy Study of BCD-021 With Paclitaxel and Carboplatin Compared to Avastin With Paclitaxel and Carboplat (Control: Avastin (F. Hoffmann-La Roche Ltd))",
+        "orr": 33.82
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02125461",
+        "url": "https://clinicaltrials.gov/study/NCT02125461",
+        "detail": "A Global Study to Assess the Effects of MEDI4736 Following Concurrent Chemoradiation in Patients With Stage III Unresect (Control: Placebo)",
+        "orr": 17.8
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03663205",
+        "url": "https://clinicaltrials.gov/study/NCT03663205",
+        "detail": "A Study Evaluating the Efficacy and Safety of Tislelizumab Versus Chemotherapy in Advanced Non-Squamous Non-small Cell L (Control: Tislelizumab + Platinum + Pemetrexed)",
+        "orr": 57.8
+      }
+    ],
+    "n_trials": 4
+  },
+  {
+    "disease": "NSCLC",
+    "line": "2L",
+    "soc_orr": 13,
+    "soc_description": "Docetaxel monotherapy",
+    "confidence": "high",
+    "notes": "CTGov returned IO trials inflating median; docetaxel 2L ORR is 10-14%",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "NCT01673867",
+        "url": "",
+        "detail": "CheckMate-057: docetaxel arm ORR 12.8%. KEYNOTE-010: docetaxel ORR 9.3%"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00693992",
+        "url": "https://clinicaltrials.gov/study/NCT00693992",
+        "detail": "Sunitinib Malate as Maintenance Therapy in Treating Patients With Stage III or Stage IV Non-Small Cell Lung Cancer Previ (Control: Arm II (Placebo))",
+        "orr": 5.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01673867",
+        "url": "https://clinicaltrials.gov/study/NCT01673867",
+        "detail": "Study of BMS-936558 (Nivolumab) Compared to Docetaxel in Previously Treated Metastatic Non-squamous NSCLC (Control: Docetaxel)",
+        "orr": 12.8
+      }
+    ],
+    "n_trials": 25
+  },
+  {
+    "disease": "NSCLC",
+    "line": "3L+",
+    "soc_orr": 8,
+    "soc_description": "BSC or docetaxel",
+    "confidence": "medium",
+    "notes": "PubMed meta-analysis reported ICI ORR, not SOC",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:16014882",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16014882/",
+        "detail": "BR.21: erlotinib vs BSC; BSC ORR <1%, erlotinib 8.9%. Docetaxel 3L ORR ~7-8%"
+      }
+    ],
+    "n_trials": 2
+  },
+  {
+    "disease": "Ovarian",
+    "line": "1L",
+    "soc_orr": 70,
+    "soc_description": "Carboplatin + paclitaxel",
+    "confidence": "high",
+    "notes": "CTGov returned platinum-resistant (2L+) trials; 1L carbo/pac ORR is well-established at ~70-80%",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:12517460",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12517460/",
+        "detail": "GOG-158: carbo/pac CR+PR ORR ~70-80%. Standard 1L for advanced ovarian."
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03635489",
+        "url": "https://clinicaltrials.gov/study/NCT03635489",
+        "detail": "A Study of the Efficacy and Safety of Bevacizumab in Chinese Women With Newly Diagnosed, Previously Untreated Stage III  (Control: Placebo + Paclitaxel + Carboplatin)",
+        "orr": 92.9
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "Ovarian",
+    "line": "2L",
+    "soc_orr": 27.6,
+    "soc_description": "Platinum-based re-challenge or PLD",
+    "confidence": "high",
+    "notes": "",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00113607",
+        "url": "https://clinicaltrials.gov/study/NCT00113607",
+        "detail": "An Efficacy and Safety Study for Yondelis (Trabectedin) in Patients With Advanced Relapsed Ovarian Cancer (Control: Trabectedin/DOXIL)",
+        "orr": 27.6
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01846611",
+        "url": "https://clinicaltrials.gov/study/NCT01846611",
+        "detail": "A Study Comparing the Combination of Trabectedin (YONDELIS) and DOXIL/CAELYX With DOXIL/CAELYX for the Treatment of Adva (Control: DOXIL)",
+        "orr": 35.9
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02580058",
+        "url": "https://clinicaltrials.gov/study/NCT02580058",
+        "detail": "A Study Of Avelumab Alone Or In Combination With Pegylated Liposomal Doxorubicin Versus Pegylated Liposomal Doxorubicin  (Control: Pegylated Liposomal Doxorubicin (PLD))",
+        "orr": 4.2
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01196741",
+        "url": "https://clinicaltrials.gov/study/NCT01196741",
+        "detail": "Saracatinib and Paclitaxel in Platinum-resistant Ovarian Cancer (Control: Saracatinib Plus Weekly Paclitaxel)",
+        "orr": 29.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01684878",
+        "url": "https://clinicaltrials.gov/study/NCT01684878",
+        "detail": "Pertuzumab in Platinum-Resistant Low Human Epidermal Growth Factor Receptor 3 (HER3) Messenger Ribonucleic Acid (mRNA) E (Control: Part 2: Placebo+Chemotherapy)",
+        "orr": 8.7
+      }
+    ],
+    "n_trials": 5
+  },
+  {
+    "disease": "Ovarian",
+    "line": "3L+",
+    "soc_orr": 15,
+    "soc_description": "Topotecan or PLD",
+    "confidence": "medium",
+    "notes": "CTGov mixed platinum-sensitive and resistant; PLD/topotecan ORR ~12-20%",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:11309679",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11309679/",
+        "detail": "Gordon 2001: PLD ORR ~12-20%, topotecan ORR ~17%"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01846611",
+        "url": "https://clinicaltrials.gov/study/NCT01846611",
+        "detail": "A Study Comparing the Combination of Trabectedin (YONDELIS) and DOXIL/CAELYX With DOXIL/CAELYX for the Treatment of Adva (Control: DOXIL)",
+        "orr": 35.9
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02580058",
+        "url": "https://clinicaltrials.gov/study/NCT02580058",
+        "detail": "A Study Of Avelumab Alone Or In Combination With Pegylated Liposomal Doxorubicin Versus Pegylated Liposomal Doxorubicin  (Control: Pegylated Liposomal Doxorubicin (PLD))",
+        "orr": 4.2
+      }
+    ],
+    "n_trials": 5
+  },
+  {
+    "disease": "PDAC",
+    "line": "1L",
+    "soc_orr": 23.0,
+    "soc_description": "FOLFIRINOX or Gem/nab-pac",
+    "confidence": "low",
+    "notes": "Moderate difference: 7.0pp from current",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00844649",
+        "url": "https://clinicaltrials.gov/study/NCT00844649",
+        "detail": "Phase III Study of ABI-007(Albumin-bound Paclitaxel) Plus Gemcitabine Versus Gemcitabine in Metastatic Adenocarcinoma of (Control: Albumin-bound Paclitaxel (ABI-007)/Gemcitabine)",
+        "orr": 23.0
+      }
+    ],
+    "n_trials": 2
+  },
+  {
+    "disease": "PDAC",
+    "line": "2L",
+    "soc_orr": 5.6,
+    "soc_description": "5-FU or gemcitabine switch",
+    "confidence": "low",
+    "notes": "",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02923921",
+        "url": "https://clinicaltrials.gov/study/NCT02923921",
+        "detail": "Study of Pegilodecakin (LY3500518) With FOLFOX Compared to FOLFOX Alone Second-line Tx in Participants With Metastatic P (Control: FOLFOX)",
+        "orr": 5.6
+      }
+    ],
+    "n_trials": 3
+  },
+  {
+    "disease": "PDAC",
+    "line": "3L+",
+    "soc_orr": 5,
+    "soc_description": "BSC",
+    "confidence": "unvalidated",
+    "notes": "No programmatic sources found; keeping current value",
+    "sources": [],
+    "n_trials": 0
+  },
+  {
+    "disease": "Prostate",
+    "line": "1L",
+    "soc_orr": 19.8,
+    "soc_description": "ADT + docetaxel",
+    "confidence": "medium",
+    "notes": "",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02288247",
+        "url": "https://clinicaltrials.gov/study/NCT02288247",
+        "detail": "A Study to Assess the Benefit of Treatment Beyond Progression With Enzalutamide in Men Who Are Starting Treatment With D (Control: Placebo)",
+        "orr": 25.9
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03085095",
+        "url": "https://clinicaltrials.gov/study/NCT03085095",
+        "detail": "A Study to Evaluate the Safety and Efficacy of Relugolix in Men With Advanced Prostate Cancer (Control: Leuprolide Acetate)",
+        "orr": 19.8
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "Prostate",
+    "line": "2L",
+    "soc_orr": 15,
+    "soc_description": "Enzalutamide or abiraterone",
+    "confidence": "unvalidated",
+    "notes": "No programmatic sources found; keeping current value",
+    "sources": [],
+    "n_trials": 1
+  },
+  {
+    "disease": "Prostate",
+    "line": "3L+",
+    "soc_orr": 10,
+    "soc_description": "Cabazitaxel",
+    "confidence": "unvalidated",
+    "notes": "No programmatic sources found; keeping current value",
+    "sources": [],
+    "n_trials": 0
+  },
+  {
+    "disease": "RCC",
+    "line": "1L",
+    "soc_orr": 29,
+    "soc_description": "Sunitinib",
+    "confidence": "high",
+    "notes": "Sunitinib 1L ORR ranges 25-39% depending on risk group",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "NCT02231749",
+        "url": "",
+        "detail": "CheckMate-214: sunitinib ORR 27-32%. KEYNOTE-426: sunitinib ORR 35.7%."
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02231749",
+        "url": "https://clinicaltrials.gov/study/NCT02231749",
+        "detail": "Nivolumab Combined With Ipilimumab Versus Sunitinib in Previously Untreated Advanced or Metastatic Renal Cell Carcinoma  (Control: Sunitinib)",
+        "orr": 32.2
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02853331",
+        "url": "https://clinicaltrials.gov/study/NCT02853331",
+        "detail": "Study to Evaluate the Efficacy and Safety of Pembrolizumab (MK-3475) in Combination With Axitinib Versus Sunitinib Monot (Control: Sunitinib)",
+        "orr": 35.7
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02420821",
+        "url": "https://clinicaltrials.gov/study/NCT02420821",
+        "detail": "A Study of Atezolizumab in Combination With Bevacizumab Versus Sunitinib in Participants With Untreated Advanced Renal C (Control: Sunitinib)",
+        "orr": 33.3
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00678392",
+        "url": "https://clinicaltrials.gov/study/NCT00678392",
+        "detail": "Axitinib (AG 013736) As Second Line Therapy For Metastatic Renal Cell Cancer (Control: Sorafenib 400 mg)",
+        "orr": 9.4
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01030783",
+        "url": "https://clinicaltrials.gov/study/NCT01030783",
+        "detail": "A Study to Compare Tivozanib (AV-951) to Sorafenib in Subjects With Advanced Renal Cell Carcinoma (Control: Sorafenib)",
+        "orr": 23.3
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03260894",
+        "url": "https://clinicaltrials.gov/study/NCT03260894",
+        "detail": "Pembrolizumab (MK-3475) Plus Epacadostat vs Standard of Care in mRCC (KEYNOTE-679/ECHO-302) (Control: SoC (Sunitinib or Pazopanib))",
+        "orr": 29.2
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02426125",
+        "url": "https://clinicaltrials.gov/study/NCT02426125",
+        "detail": "A Study of Ramucirumab (LY3009806) Plus Docetaxel in Participants With Urothelial Cancer (Control: Placebo + Docetaxel)",
+        "orr": 13.9
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01668784",
+        "url": "https://clinicaltrials.gov/study/NCT01668784",
+        "detail": "Study of Nivolumab (BMS-936558) vs. Everolimus in Pre-Treated Advanced or Metastatic Clear-cell Renal Cell Carcinoma (Ch (Control: Everolimus)",
+        "orr": 6.1
+      }
+    ],
+    "n_trials": 5
+  },
+  {
+    "disease": "RCC",
+    "line": "2L",
+    "soc_orr": 10,
+    "soc_description": "Everolimus or axitinib",
+    "confidence": "high",
+    "notes": "CTGov returned heterogeneous set; sorafenib/everolimus 2L ORR ~5-10%",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "NCT00678392",
+        "url": "",
+        "detail": "AXIS: sorafenib ORR 9.4%. RECORD-1: everolimus ORR 1.8%"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00678392",
+        "url": "https://clinicaltrials.gov/study/NCT00678392",
+        "detail": "Axitinib (AG 013736) As Second Line Therapy For Metastatic Renal Cell Cancer (Control: Sorafenib 400 mg)",
+        "orr": 9.4
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT04338269",
+        "url": "https://clinicaltrials.gov/study/NCT04338269",
+        "detail": "A Study of Atezolizumab in Combination With Cabozantinib Compared to Cabozantinib Alone in Participants With Advanced Re (Control: Atezolizumab + Cabozantinib)",
+        "orr": 1.5
+      }
+    ],
+    "n_trials": 5
+  },
+  {
+    "disease": "RCC",
+    "line": "3L+",
+    "soc_orr": 5,
+    "soc_description": "BSC",
+    "confidence": "medium",
+    "notes": "Everolimus ORR ~5% in post-2-TKI setting",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:28228285",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28228285/",
+        "detail": "CheckMate-025: everolimus 3L ORR ~5%"
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "SCLC",
+    "line": "1L",
+    "soc_orr": 60,
+    "soc_description": "Platinum + etoposide",
+    "confidence": "high",
+    "notes": "Platinum/etoposide 1L ORR well-established at ~57-67%",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:30345907",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30345907/",
+        "detail": "IMpower133: chemo arm ORR ~64%. CASPIAN: chemo arm ORR ~58%. EP ORR typically 57-67%"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT04005716",
+        "url": "https://clinicaltrials.gov/study/NCT04005716",
+        "detail": "Study of Platinum Plus Etoposide With or Without Tislelizumab in Participants With Untreated Extensive-Stage Small Cell  (Control: Arm B: Placebo + Chemotherapy)",
+        "orr": 61.7
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01763645",
+        "url": "https://clinicaltrials.gov/study/NCT01763645",
+        "detail": "A Safety and Efficacy Study of BCD-021 With Paclitaxel and Carboplatin Compared to Avastin With Paclitaxel and Carboplat (Control: Avastin (F. Hoffmann-La Roche Ltd))",
+        "orr": 37.5
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "SCLC",
+    "line": "2L",
+    "soc_orr": 15,
+    "soc_description": "Topotecan",
+    "confidence": "medium",
+    "notes": "Topotecan 2L ORR depends on platinum sensitivity",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:16740271",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16740271/",
+        "detail": "Topotecan 2L ORR ~7-17% (sensitive relapse higher, refractory lower)"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00693992",
+        "url": "https://clinicaltrials.gov/study/NCT00693992",
+        "detail": "Sunitinib Malate as Maintenance Therapy in Treating Patients With Stage III or Stage IV Non-Small Cell Lung Cancer Previ (Control: Arm II (Placebo))",
+        "orr": 5.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01673867",
+        "url": "https://clinicaltrials.gov/study/NCT01673867",
+        "detail": "Study of BMS-936558 (Nivolumab) Compared to Docetaxel in Previously Treated Metastatic Non-squamous NSCLC (Control: Docetaxel)",
+        "orr": 12.8
+      }
+    ],
+    "n_trials": 2
+  },
+  {
+    "disease": "Sarcoma",
+    "line": "1L",
+    "soc_orr": 25,
+    "soc_description": "Doxorubicin",
+    "confidence": "medium",
+    "notes": "CTGov mixed STS subtypes; doxorubicin monotherapy ORR ~18-26%",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "NCT02451943",
+        "url": "",
+        "detail": "ANNOUNCE: dox arm ORR 18.3%. Historical dox ORR ~14-26%"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02606461",
+        "url": "https://clinicaltrials.gov/study/NCT02606461",
+        "detail": "Selinexor in Advanced Liposarcoma (Control: Phase 3 Double-blinded: Placebo)",
+        "orr": 0.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02451943",
+        "url": "https://clinicaltrials.gov/study/NCT02451943",
+        "detail": "A Study of Doxorubicin Plus Olaratumab (LY3012207) in Participants With Advanced or Metastatic Soft Tissue Sarcoma (Control: Doxorubicin + Placebo)",
+        "orr": 18.3
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01343277",
+        "url": "https://clinicaltrials.gov/study/NCT01343277",
+        "detail": "A Study of Trabectedin or Dacarbazine for the Treatment of Patients With Advanced Liposarcoma or Leiomyosarcoma (Control: Dacarbazine)",
+        "orr": 6.9
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01228734",
+        "url": "https://clinicaltrials.gov/study/NCT01228734",
+        "detail": "A Trial to Compare Oxaliplatin, Folinic Acid (FA) and 5-Fluorouracil (5FU) Combination Chemotherapy (FOLFOX-4) With or W (Control: FOLFOX-4)",
+        "orr": 40.5
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "Sarcoma",
+    "line": "2L",
+    "soc_orr": 10,
+    "soc_description": "Trabectedin or pazopanib",
+    "confidence": "medium",
+    "notes": "PubMed meta-analyses report pooled disease control rate, not ORR",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:22617179",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22617179/",
+        "detail": "PALETTE: pazopanib ORR 6% vs placebo 0%; trabectedin ORR ~10%"
+      }
+    ],
+    "n_trials": 10
+  },
+  {
+    "disease": "Sarcoma",
+    "line": "3L+",
+    "soc_orr": 5,
+    "soc_description": "BSC",
+    "confidence": "medium",
+    "notes": "No randomized 3L+ data; BSC ORR ~0%",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:22617179",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22617179/",
+        "detail": "Extrapolated from PALETTE; no standard 3L+ with measurable ORR"
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "SkinCancer",
+    "line": "1L",
+    "soc_orr": 30,
+    "soc_description": "Cemiplimab or surgery",
+    "confidence": "low",
+    "notes": "No RCT comparator for cSCC; surgery is SOC for resectable",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:30224604",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30224604/",
+        "detail": "Cemiplimab cSCC ORR ~47%; no chemo comparator arm. Historical chemo ORR ~30%"
+      }
+    ],
+    "n_trials": 4
+  },
+  {
+    "disease": "SkinCancer",
+    "line": "2L",
+    "soc_orr": 15,
+    "soc_description": "Chemo or pembro",
+    "confidence": "low",
+    "notes": "Limited cSCC 2L data",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:30224604",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30224604/",
+        "detail": "Limited data; chemo ORR ~15%"
+      }
+    ],
+    "n_trials": 1
+  },
+  {
+    "disease": "SolidTumor",
+    "line": "1L",
+    "soc_orr": 30,
+    "soc_description": "Standard chemo",
+    "confidence": "low",
+    "notes": "Basket trial aggregate",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "",
+        "url": "",
+        "detail": "Aggregate 1L across solid tumors"
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "SolidTumor",
+    "line": "2L",
+    "soc_orr": 10,
+    "soc_description": "Physician's choice",
+    "confidence": "low",
+    "notes": "Basket trial aggregate",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "",
+        "url": "",
+        "detail": "Aggregate 2L across solid tumors"
+      }
+    ],
+    "n_trials": 1
+  },
+  {
+    "disease": "SolidTumor",
+    "line": "3L+",
+    "soc_orr": 5,
+    "soc_description": "BSC",
+    "confidence": "low",
+    "notes": "Basket trial aggregate",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "",
+        "url": "",
+        "detail": "Aggregate 3L+ across solid tumors"
+      }
+    ],
+    "n_trials": 1
+  },
+  {
+    "disease": "SolidTumor",
+    "line": "any",
+    "soc_orr": 10,
+    "soc_description": "BSC or physician's choice",
+    "confidence": "low",
+    "notes": "Basket trial aggregate; highly variable",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "",
+        "url": "",
+        "detail": "Aggregate across solid tumors; no single reference"
+      }
+    ],
+    "n_trials": 4
+  },
+  {
+    "disease": "Thyroid",
+    "line": "1L",
+    "soc_orr": 30,
+    "soc_description": "Lenvatinib or sorafenib",
+    "confidence": "medium",
+    "notes": "TKI-based SOC; using ~30% as conservative estimate across subtypes",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "PMID:25671254",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25671254/",
+        "detail": "SELECT: lenvatinib ORR 64.8% vs placebo 1.5%. SOC is lenvatinib/sorafenib, ORR ~30-65%"
+      }
+    ],
+    "n_trials": 0
+  },
+  {
+    "disease": "Thyroid",
+    "line": "2L",
+    "soc_orr": 15,
+    "soc_description": "Lenvatinib or cabozantinib",
+    "confidence": "low",
+    "notes": "CTGov returned placebo ORR; TKI 2L ORR ~10-15%",
+    "sources": [
+      {
+        "type": "Literature",
+        "id": "NCT00984282",
+        "url": "",
+        "detail": "DECISION: sorafenib ORR 12.2% vs placebo 0.5%. 2L TKI ORR ~10-15%."
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00984282",
+        "url": "https://clinicaltrials.gov/study/NCT00984282",
+        "detail": "Nexavar\u00ae Versus Placebo in Locally Advanced/Metastatic RAI-Refractory Differentiated Thyroid Cancer (Control: Placebo)",
+        "orr": 0.5
+      }
+    ],
+    "n_trials": 5
+  }
+]

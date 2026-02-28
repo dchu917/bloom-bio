@@ -1,0 +1,16 @@
+export const THEME = {
+  primary: "#6b48a3",
+  primaryLight: "#E2D3FA",
+  sage: "#4D7D6A",
+  sky: "#7AAEED",
+  lavender: "#E2D3FA",
+  mint: "#CBFAE8",
+  navy: "#142e4e",
+  teal: "#4D7D6A",
+  amber: "#d97706",
+  rose: "#e11d48",
+  blue: "#7AAEED",
+  sidebarBg: "#142e4e",
+  sidebarFg: "#e2d9f3",
+  surfaceWarm: "#faf8f6",
+} as const;

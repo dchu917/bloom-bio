@@ -1,0 +1,1003 @@
+[
+  {
+    "disease": "Rheumatoid Arthritis",
+    "line": "1L",
+    "endpoint_type": "acr20",
+    "endpoint_label": "ACR20",
+    "unit": "%",
+    "value": 59.0,
+    "soc_description": "Methotrexate monotherapy",
+    "confidence": "high",
+    "notes": "MTX monotherapy ACR20 at week 24 across multiple Phase 3 active-comparator trials",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02706873",
+        "url": "https://clinicaltrials.gov/study/NCT02706873",
+        "detail": "SELECT-EARLY: Upadacitinib vs MTX in MTX-naive RA (MTX arm, week 24)",
+        "value": 59.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01039688",
+        "url": "https://clinicaltrials.gov/study/NCT01039688",
+        "detail": "ORAL Start: Tofacitinib vs MTX in MTX-naive RA (MTX arm, month 6)",
+        "value": 56.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00195663",
+        "url": "https://clinicaltrials.gov/study/NCT00195663",
+        "detail": "PREMIER: Adalimumab+MTX vs MTX vs Adalimumab in early RA (MTX arm, year 1 ACR20)",
+        "value": 63.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:24941177",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24941177/",
+        "detail": "Lancet 2014 - ORAL Start: Tofacitinib vs MTX in RA",
+        "value": 56.0
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "Rheumatoid Arthritis",
+    "line": "1L",
+    "endpoint_type": "acr50",
+    "endpoint_label": "ACR50",
+    "unit": "%",
+    "value": 37.0,
+    "soc_description": "Methotrexate monotherapy",
+    "confidence": "high",
+    "notes": "MTX monotherapy ACR50 at week 24 across multiple Phase 3 trials",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02706873",
+        "url": "https://clinicaltrials.gov/study/NCT02706873",
+        "detail": "SELECT-EARLY: MTX arm ACR50 at week 24",
+        "value": 28.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00195663",
+        "url": "https://clinicaltrials.gov/study/NCT00195663",
+        "detail": "PREMIER: MTX arm ACR50 at year 1",
+        "value": 46.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01039688",
+        "url": "https://clinicaltrials.gov/study/NCT01039688",
+        "detail": "ORAL Start: MTX arm ACR50 at month 6",
+        "value": 27.0
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Rheumatoid Arthritis",
+    "line": "1L",
+    "endpoint_type": "acr70",
+    "endpoint_label": "ACR70",
+    "unit": "%",
+    "value": 16.0,
+    "soc_description": "Methotrexate monotherapy",
+    "confidence": "high",
+    "notes": "MTX monotherapy ACR70 at week 24 across multiple Phase 3 trials",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02706873",
+        "url": "https://clinicaltrials.gov/study/NCT02706873",
+        "detail": "SELECT-EARLY: MTX arm ACR70 at week 24",
+        "value": 18.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01039688",
+        "url": "https://clinicaltrials.gov/study/NCT01039688",
+        "detail": "ORAL Start: MTX arm ACR70 at month 6",
+        "value": 12.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00195663",
+        "url": "https://clinicaltrials.gov/study/NCT00195663",
+        "detail": "PREMIER: MTX arm ACR70 at year 1",
+        "value": 28.0
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Rheumatoid Arthritis",
+    "line": "1L",
+    "endpoint_type": "das28_remission",
+    "endpoint_label": "DAS28 Remission (<2.6)",
+    "unit": "%",
+    "value": 19.0,
+    "soc_description": "Methotrexate monotherapy",
+    "confidence": "medium",
+    "notes": "DAS28-CRP <2.6 at week 24 for MTX monotherapy; ranges from 19-25% in MTX-naive populations",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02706873",
+        "url": "https://clinicaltrials.gov/study/NCT02706873",
+        "detail": "SELECT-EARLY: MTX arm DAS28-CRP <2.6 at week 24",
+        "value": 19.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:32638504",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32638504/",
+        "detail": "SELECT-EARLY publication: MTX arm DAS28-CRP remission",
+        "value": 19.0
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "Rheumatoid Arthritis",
+    "line": "2L",
+    "endpoint_type": "acr20",
+    "endpoint_label": "ACR20",
+    "unit": "%",
+    "value": 63.0,
+    "soc_description": "MTX + TNF inhibitor (adalimumab) or JAK inhibitor (tofacitinib)",
+    "confidence": "high",
+    "notes": "ACR20 for combination therapy (MTX+biologic/JAKi) in MTX inadequate responders at 6 months",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00195663",
+        "url": "https://clinicaltrials.gov/study/NCT00195663",
+        "detail": "PREMIER: Adalimumab+MTX combination arm ACR20 year 1",
+        "value": 73.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00195702",
+        "url": "https://clinicaltrials.gov/study/NCT00195702",
+        "detail": "DE019: Adalimumab 40mg+MTX arm ACR20 at week 24",
+        "value": 63.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00853385",
+        "url": "https://clinicaltrials.gov/study/NCT00853385",
+        "detail": "ORAL Standard: Tofacitinib 5mg+MTX arm ACR20 at month 6",
+        "value": 51.5
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:16385520",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16385520/",
+        "detail": "PREMIER publication: Adalimumab+MTX in early aggressive RA",
+        "value": 73.0
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "Rheumatoid Arthritis",
+    "line": "2L",
+    "endpoint_type": "acr50",
+    "endpoint_label": "ACR50",
+    "unit": "%",
+    "value": 50.0,
+    "soc_description": "MTX + TNF inhibitor (adalimumab/etanercept) or JAK inhibitor (tofacitinib)",
+    "confidence": "high",
+    "notes": "ACR50 for MTX+biologic/JAKi combination therapy",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00195663",
+        "url": "https://clinicaltrials.gov/study/NCT00195663",
+        "detail": "PREMIER: Adalimumab+MTX arm ACR50 at year 1",
+        "value": 62.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00393471",
+        "url": "https://clinicaltrials.gov/study/NCT00393471",
+        "detail": "TEMPO: Etanercept+MTX arm ACR50 at week 52",
+        "value": 69.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:28629665",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28629665/",
+        "detail": "ORAL Strategy: Tofacitinib+MTX arm ACR50 at month 6",
+        "value": 46.0
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Rheumatoid Arthritis",
+    "line": "2L",
+    "endpoint_type": "acr70",
+    "endpoint_label": "ACR70",
+    "unit": "%",
+    "value": 34.0,
+    "soc_description": "MTX + TNF inhibitor (adalimumab/etanercept) or JAK inhibitor (tofacitinib)",
+    "confidence": "high",
+    "notes": "ACR70 for MTX+biologic/JAKi combination therapy at 6-12 months",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00393471",
+        "url": "https://clinicaltrials.gov/study/NCT00393471",
+        "detail": "TEMPO: Etanercept+MTX arm ACR70 at week 52",
+        "value": 43.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00195663",
+        "url": "https://clinicaltrials.gov/study/NCT00195663",
+        "detail": "PREMIER: Adalimumab+MTX arm ACR70 at year 1",
+        "value": 37.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:16572441",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16572441/",
+        "detail": "TEMPO 2-year publication: Etanercept+MTX combination results",
+        "value": 43.0
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Psoriasis (Plaque)",
+    "line": "1L",
+    "endpoint_type": "pasi75",
+    "endpoint_label": "PASI 75",
+    "unit": "%",
+    "value": 36.0,
+    "soc_description": "Methotrexate",
+    "confidence": "high",
+    "notes": "MTX PASI 75 at 12-16 weeks; meta-analysis pooled estimate 45% but CHAMPION RCT data at 16 weeks shows 35.5%",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00235820",
+        "url": "https://clinicaltrials.gov/study/NCT00235820",
+        "detail": "CHAMPION: MTX arm (7.5-25 mg/wk) PASI 75 at week 16",
+        "value": 35.5
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:27168193",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27168193/",
+        "detail": "Meta-analysis of MTX in psoriasis: pooled PASI 75 across 11 studies (n=705)",
+        "value": 45.2
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:18047523",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18047523/",
+        "detail": "CHAMPION trial publication: adalimumab vs MTX vs placebo",
+        "value": 35.5
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Psoriasis (Plaque)",
+    "line": "1L",
+    "endpoint_type": "pasi90",
+    "endpoint_label": "PASI 90",
+    "unit": "%",
+    "value": 14.0,
+    "soc_description": "Methotrexate",
+    "confidence": "medium",
+    "notes": "MTX PASI 90 at week 16; limited direct RCT reporting of this endpoint for MTX monotherapy. CHAMPION trial reported PASI 90 stratified by BMI (range 7-27%)",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00235820",
+        "url": "https://clinicaltrials.gov/study/NCT00235820",
+        "detail": "CHAMPION: MTX arm PASI 90 at week 16 (overall estimate from BMI-stratified data: normal 26.7%, overweight 7.3%, obese 8.7%)",
+        "value": 14.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:18047523",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18047523/",
+        "detail": "CHAMPION publication: MTX arm PASI 90 data",
+        "value": 14.0
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "Psoriasis (Plaque)",
+    "line": "2L",
+    "endpoint_type": "pasi75",
+    "endpoint_label": "PASI 75",
+    "unit": "%",
+    "value": 70.0,
+    "soc_description": "Biologic (adalimumab or ustekinumab)",
+    "confidence": "high",
+    "notes": "PASI 75 at week 12-16 for adalimumab and ustekinumab across landmark Phase 3 trials",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00237887",
+        "url": "https://clinicaltrials.gov/study/NCT00237887",
+        "detail": "REVEAL: Adalimumab arm PASI 75 at week 16 (n=814)",
+        "value": 71.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00235820",
+        "url": "https://clinicaltrials.gov/study/NCT00235820",
+        "detail": "CHAMPION: Adalimumab arm PASI 75 at week 16",
+        "value": 79.6
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00267969",
+        "url": "https://clinicaltrials.gov/study/NCT00267969",
+        "detail": "PHOENIX 1: Ustekinumab 45mg arm PASI 75 at week 12",
+        "value": 67.1
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00307437",
+        "url": "https://clinicaltrials.gov/study/NCT00307437",
+        "detail": "PHOENIX 2: Ustekinumab 45mg arm PASI 75 at week 12",
+        "value": 66.7
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:17936411",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17936411/",
+        "detail": "REVEAL publication: Adalimumab Phase III in psoriasis",
+        "value": 71.0
+      }
+    ],
+    "n_sources": 5
+  },
+  {
+    "disease": "Psoriasis (Plaque)",
+    "line": "2L",
+    "endpoint_type": "pasi90",
+    "endpoint_label": "PASI 90",
+    "unit": "%",
+    "value": 45.0,
+    "soc_description": "Biologic (adalimumab or ustekinumab)",
+    "confidence": "high",
+    "notes": "PASI 90 at week 12-16 for biologics",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00237887",
+        "url": "https://clinicaltrials.gov/study/NCT00237887",
+        "detail": "REVEAL: Adalimumab arm PASI 90 at week 16",
+        "value": 45.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00267969",
+        "url": "https://clinicaltrials.gov/study/NCT00267969",
+        "detail": "PHOENIX 1: Ustekinumab 45mg PASI 90 at week 12",
+        "value": 42.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00307437",
+        "url": "https://clinicaltrials.gov/study/NCT00307437",
+        "detail": "PHOENIX 2: Ustekinumab 45mg PASI 90 at week 12",
+        "value": 42.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:18486739",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18486739/",
+        "detail": "PHOENIX 1 publication: Ustekinumab 76-week results",
+        "value": 42.0
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "Psoriasis (Plaque)",
+    "line": "2L",
+    "endpoint_type": "iga_0_1",
+    "endpoint_label": "IGA 0/1",
+    "unit": "%",
+    "value": 61.0,
+    "soc_description": "Biologic (adalimumab or ustekinumab)",
+    "confidence": "high",
+    "notes": "IGA 0/1 (clear/almost clear) at week 12-16 for biologics; termed PGA in some trials",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00237887",
+        "url": "https://clinicaltrials.gov/study/NCT00237887",
+        "detail": "REVEAL: Adalimumab arm PGA 0/1 (clear/minimal) at week 16",
+        "value": 62.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00267969",
+        "url": "https://clinicaltrials.gov/study/NCT00267969",
+        "detail": "PHOENIX 1: Ustekinumab 45mg PGA 0/1 at week 12",
+        "value": 59.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00307437",
+        "url": "https://clinicaltrials.gov/study/NCT00307437",
+        "detail": "PHOENIX 2: Ustekinumab 90mg PGA 0/1 at week 12",
+        "value": 61.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:18486740",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18486740/",
+        "detail": "PHOENIX 2 publication: Ustekinumab in psoriasis",
+        "value": 61.0
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "Ulcerative Colitis",
+    "line": "1L",
+    "endpoint_type": "clinical_remission",
+    "endpoint_label": "Clinical Remission",
+    "unit": "%",
+    "value": 40.0,
+    "soc_description": "5-ASA (mesalamine) 4.8 g/day",
+    "confidence": "medium",
+    "notes": "Mesalamine induction clinical remission at 6-8 weeks; rates vary by dose and disease severity (35-43%)",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00073021",
+        "url": "https://clinicaltrials.gov/study/NCT00073021",
+        "detail": "ASCEND I/II: Mesalamine 4.8g/d clinical remission at week 6 (moderately active UC)",
+        "value": 43.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:21255059",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21255059/",
+        "detail": "ASCEND I+II combined analysis: mesalamine 4.8g vs 2.4g endoscopic and clinical outcomes",
+        "value": 43.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:19766640",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19766640/",
+        "detail": "ASCEND III: Mesalamine 4.8g/d Phase 3 in moderately active UC: treatment success at week 6",
+        "value": 40.0
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Ulcerative Colitis",
+    "line": "1L",
+    "endpoint_type": "clinical_response",
+    "endpoint_label": "Clinical Response",
+    "unit": "%",
+    "value": 70.0,
+    "soc_description": "5-ASA (mesalamine) 4.8 g/day",
+    "confidence": "medium",
+    "notes": "Clinical response (overall improvement) at week 6 for mesalamine 4.8g/d in moderately active UC",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00073021",
+        "url": "https://clinicaltrials.gov/study/NCT00073021",
+        "detail": "ASCEND II: Mesalamine 4.8g/d overall improvement at week 6",
+        "value": 71.8
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:19766640",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19766640/",
+        "detail": "ASCEND III: Mesalamine 4.8g/d treatment success at week 6",
+        "value": 70.2
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "Ulcerative Colitis",
+    "line": "2L",
+    "endpoint_type": "clinical_remission",
+    "endpoint_label": "Clinical Remission",
+    "unit": "%",
+    "value": 34.0,
+    "soc_description": "Anti-TNF (infliximab) or vedolizumab",
+    "confidence": "high",
+    "notes": "Clinical remission at week 8 (induction) and week 52 (maintenance) for infliximab and vedolizumab",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00036439",
+        "url": "https://clinicaltrials.gov/study/NCT00036439",
+        "detail": "ACT 1: Infliximab 5mg/kg clinical remission at week 8",
+        "value": 38.8
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00096655",
+        "url": "https://clinicaltrials.gov/study/NCT00096655",
+        "detail": "ACT 2: Infliximab 5mg/kg clinical remission at week 8",
+        "value": 33.9
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00783718",
+        "url": "https://clinicaltrials.gov/study/NCT00783718",
+        "detail": "GEMINI 1: Vedolizumab clinical remission at week 6 (induction)",
+        "value": 16.9
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:16339095",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16339095/",
+        "detail": "ACT 1/2 NEJM publication: Infliximab for UC induction/maintenance",
+        "value": 38.8
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "Ulcerative Colitis",
+    "line": "2L",
+    "endpoint_type": "endoscopic_remission",
+    "endpoint_label": "Endoscopic Remission (Mucosal Healing)",
+    "unit": "%",
+    "value": 55.0,
+    "soc_description": "Anti-TNF (infliximab) or vedolizumab",
+    "confidence": "high",
+    "notes": "Mucosal healing (Mayo endoscopy subscore 0 or 1) at week 8 for infliximab; week 52 maintenance for vedolizumab",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00036439",
+        "url": "https://clinicaltrials.gov/study/NCT00036439",
+        "detail": "ACT 1: Infliximab 5mg/kg mucosal healing at week 8",
+        "value": 62.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00783718",
+        "url": "https://clinicaltrials.gov/study/NCT00783718",
+        "detail": "GEMINI 1: Vedolizumab mucosal healing at week 6 (induction)",
+        "value": 40.9
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00783718",
+        "url": "https://clinicaltrials.gov/study/NCT00783718",
+        "detail": "GEMINI 1: Vedolizumab Q8W mucosal healing at week 52 (maintenance)",
+        "value": 51.6
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:23964932",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23964932/",
+        "detail": "GEMINI 1 NEJM publication: Vedolizumab in UC",
+        "value": 40.9
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "Ulcerative Colitis",
+    "line": "2L",
+    "endpoint_type": "clinical_response",
+    "endpoint_label": "Clinical Response",
+    "unit": "%",
+    "value": 65.0,
+    "soc_description": "Anti-TNF (infliximab) or vedolizumab",
+    "confidence": "high",
+    "notes": "Clinical response at week 6-8 (induction) for infliximab and vedolizumab",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00036439",
+        "url": "https://clinicaltrials.gov/study/NCT00036439",
+        "detail": "ACT 1: Infliximab 5mg/kg clinical response at week 8",
+        "value": 69.4
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00096655",
+        "url": "https://clinicaltrials.gov/study/NCT00096655",
+        "detail": "ACT 2: Infliximab 5mg/kg clinical response at week 8",
+        "value": 64.5
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00783718",
+        "url": "https://clinicaltrials.gov/study/NCT00783718",
+        "detail": "GEMINI 1: Vedolizumab clinical response at week 6",
+        "value": 47.1
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:16339095",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16339095/",
+        "detail": "ACT 1/2 publication: Infliximab induction/maintenance in UC",
+        "value": 69.4
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "Crohn's Disease",
+    "line": "1L",
+    "endpoint_type": "clinical_remission",
+    "endpoint_label": "Clinical Remission (CDAI<150)",
+    "unit": "%",
+    "value": 45.0,
+    "soc_description": "Corticosteroids (budesonide) / immunomodulators",
+    "confidence": "high",
+    "notes": "Budesonide induction remission (CDAI<150) at week 8; meta-analysis of placebo-controlled RCTs shows 47% for budesonide vs 22% placebo",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01514240",
+        "url": "https://clinicaltrials.gov/study/NCT01514240",
+        "detail": "Budesonide Phase 3 Japan: Clinical remission (CDAI<150) at week 8 in active CD",
+        "value": 30.4
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:26039678",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26039678/",
+        "detail": "Cochrane review: Budesonide for induction of remission in CD; pooled remission 47% vs 22% placebo (3 studies, n=379)",
+        "value": 47.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:29922676",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29922676/",
+        "detail": "Budesonide Phase 3 Japan publication: Oral budesonide in active CD",
+        "value": 30.4
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Crohn's Disease",
+    "line": "1L",
+    "endpoint_type": "cdai70_response",
+    "endpoint_label": "CDAI-70 Response",
+    "unit": "%",
+    "value": 60.0,
+    "soc_description": "Corticosteroids / immunomodulators (azathioprine)",
+    "confidence": "medium",
+    "notes": "CDAI-70 response to corticosteroids at 8-12 weeks; conventional steroids achieve higher response than budesonide (61% remission = higher response rate)",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:26039678",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26039678/",
+        "detail": "Cochrane review: Conventional steroids remission 61% vs budesonide 52% across 8 studies (n=750)",
+        "value": 61.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00094458",
+        "url": "https://clinicaltrials.gov/study/NCT00094458",
+        "detail": "SONIC: Azathioprine arm corticosteroid-free remission at week 26",
+        "value": 30.0
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "Crohn's Disease",
+    "line": "2L",
+    "endpoint_type": "clinical_remission",
+    "endpoint_label": "Clinical Remission (CDAI<150)",
+    "unit": "%",
+    "value": 40.0,
+    "soc_description": "Anti-TNF (infliximab or adalimumab)",
+    "confidence": "high",
+    "notes": "Clinical remission (CDAI<150) at week 26-30 for anti-TNF maintenance therapy",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00207662",
+        "url": "https://clinicaltrials.gov/study/NCT00207662",
+        "detail": "ACCENT I: Infliximab 5mg/kg Q8W remission at week 30 (among week-2 responders)",
+        "value": 39.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00077779",
+        "url": "https://clinicaltrials.gov/study/NCT00077779",
+        "detail": "CHARM: Adalimumab 40mg EOW remission at week 26 (among week-4 responders)",
+        "value": 40.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00055523",
+        "url": "https://clinicaltrials.gov/study/NCT00055523",
+        "detail": "CLASSIC I: Adalimumab 160/80mg induction remission at week 4",
+        "value": 36.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:12047962",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12047962/",
+        "detail": "ACCENT I Lancet publication: Maintenance infliximab for CD",
+        "value": 39.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:17241859",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17241859/",
+        "detail": "CHARM publication: Adalimumab maintenance in CD",
+        "value": 40.0
+      }
+    ],
+    "n_sources": 5
+  },
+  {
+    "disease": "Crohn's Disease",
+    "line": "2L",
+    "endpoint_type": "cdai70_response",
+    "endpoint_label": "CDAI-70 Response",
+    "unit": "%",
+    "value": 58.0,
+    "soc_description": "Anti-TNF (infliximab or adalimumab)",
+    "confidence": "high",
+    "notes": "CDAI-70 response (decrease >=70 points from baseline) at induction; ACCENT I reported 58% response at week 2",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00207662",
+        "url": "https://clinicaltrials.gov/study/NCT00207662",
+        "detail": "ACCENT I: Clinical response (CDAI-70) at week 2 after single 5mg/kg infliximab infusion",
+        "value": 58.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00055523",
+        "url": "https://clinicaltrials.gov/study/NCT00055523",
+        "detail": "CLASSIC I: Adalimumab 160/80mg CDAI-70 response at week 4",
+        "value": 59.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:12047962",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12047962/",
+        "detail": "ACCENT I Lancet publication",
+        "value": 58.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:16472588",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16472588/",
+        "detail": "CLASSIC I publication: Adalimumab induction in CD",
+        "value": 59.0
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "Crohn's Disease",
+    "line": "2L",
+    "endpoint_type": "endoscopic_response",
+    "endpoint_label": "Endoscopic Response (Mucosal Healing)",
+    "unit": "%",
+    "value": 30.0,
+    "soc_description": "Anti-TNF (infliximab) or combination (infliximab + azathioprine)",
+    "confidence": "high",
+    "notes": "Mucosal healing at week 26; SONIC trial showed mucosal healing in 30% infliximab monotherapy, 44% combination, 17% azathioprine",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00094458",
+        "url": "https://clinicaltrials.gov/study/NCT00094458",
+        "detail": "SONIC: Infliximab monotherapy mucosal healing at week 26",
+        "value": 30.1
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00094458",
+        "url": "https://clinicaltrials.gov/study/NCT00094458",
+        "detail": "SONIC: Infliximab+azathioprine combination mucosal healing at week 26",
+        "value": 43.9
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:20393175",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20393175/",
+        "detail": "SONIC NEJM publication: Infliximab, azathioprine, or combination for CD",
+        "value": 30.1
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Multiple Sclerosis (Relapsing)",
+    "line": "1L",
+    "endpoint_type": "arr",
+    "endpoint_label": "Annualized Relapse Rate (ARR)",
+    "unit": "rate",
+    "value": 0.29,
+    "soc_description": "Interferon beta-1a / glatiramer acetate",
+    "confidence": "high",
+    "notes": "ARR for interferon beta-1a (active comparator arm in OPERA trials) and historical glatiramer acetate data; IFN beta-1a ARR ~0.29 in OPERA, ~0.36 in PRISMS (44 mcg), glatiramer ~0.33",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01247324",
+        "url": "https://clinicaltrials.gov/study/NCT01247324",
+        "detail": "OPERA I: Interferon beta-1a 44mcg SC TIW (Rebif) comparator arm ARR over 96 weeks",
+        "value": 0.29
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01412333",
+        "url": "https://clinicaltrials.gov/study/NCT01412333",
+        "detail": "OPERA II: Interferon beta-1a 44mcg SC TIW (Rebif) comparator arm ARR over 96 weeks",
+        "value": 0.29
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:9820297",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9820297/",
+        "detail": "PRISMS: IFN beta-1a 44mcg SC TIW ARR (0.36) vs placebo (0.82) over 2 years",
+        "value": 0.36
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:12926839",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12926839/",
+        "detail": "Meta-analysis of 3 glatiramer acetate RCTs: GA arm ARR 0.82 vs placebo 1.14",
+        "value": 0.82
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:28002679",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28002679/",
+        "detail": "OPERA I/II NEJM publication: Ocrelizumab vs IFN beta-1a",
+        "value": 0.29
+      }
+    ],
+    "n_sources": 5
+  },
+  {
+    "disease": "Multiple Sclerosis (Relapsing)",
+    "line": "1L",
+    "endpoint_type": "disability_progression",
+    "endpoint_label": "Disability Progression (12-week confirmed)",
+    "unit": "%",
+    "value": 13.6,
+    "soc_description": "Interferon beta-1a",
+    "confidence": "high",
+    "notes": "12-week confirmed disability progression for IFN beta-1a arm in OPERA pooled analysis; represents the standard 1L comparator rate",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01247324",
+        "url": "https://clinicaltrials.gov/study/NCT01247324",
+        "detail": "OPERA I: IFN beta-1a 44mcg SC TIW arm 12-week confirmed disability progression (pooled with OPERA II)",
+        "value": 13.6
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01412333",
+        "url": "https://clinicaltrials.gov/study/NCT01412333",
+        "detail": "OPERA II: IFN beta-1a 44mcg SC TIW arm 12-week confirmed disability progression (pooled with OPERA I)",
+        "value": 13.6
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:28002679",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28002679/",
+        "detail": "OPERA I/II NEJM publication: Pooled disability progression data",
+        "value": 13.6
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Multiple Sclerosis (Relapsing)",
+    "line": "2L",
+    "endpoint_type": "arr",
+    "endpoint_label": "Annualized Relapse Rate (ARR)",
+    "unit": "rate",
+    "value": 0.17,
+    "soc_description": "Fingolimod / natalizumab / ocrelizumab",
+    "confidence": "high",
+    "notes": "ARR for second-line therapies: fingolimod 0.18, natalizumab 0.23, ocrelizumab 0.16",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00289978",
+        "url": "https://clinicaltrials.gov/study/NCT00289978",
+        "detail": "FREEDOMS: Fingolimod 0.5mg ARR over 24 months",
+        "value": 0.18
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00027300",
+        "url": "https://clinicaltrials.gov/study/NCT00027300",
+        "detail": "AFFIRM: Natalizumab 300mg IV Q4W ARR over 2 years",
+        "value": 0.23
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01247324",
+        "url": "https://clinicaltrials.gov/study/NCT01247324",
+        "detail": "OPERA I: Ocrelizumab 600mg IV Q6M ARR over 96 weeks",
+        "value": 0.16
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:20089952",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20089952/",
+        "detail": "FREEDOMS NEJM publication: Fingolimod in relapsing MS",
+        "value": 0.18
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:16510744",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16510744/",
+        "detail": "AFFIRM NEJM publication: Natalizumab for relapsing MS",
+        "value": 0.23
+      }
+    ],
+    "n_sources": 5
+  },
+  {
+    "disease": "Multiple Sclerosis (Relapsing)",
+    "line": "2L",
+    "endpoint_type": "disability_progression",
+    "endpoint_label": "Disability Progression (12-week confirmed)",
+    "unit": "%",
+    "value": 9.0,
+    "soc_description": "Fingolimod / natalizumab / ocrelizumab",
+    "confidence": "high",
+    "notes": "12-week confirmed disability progression for 2L therapies: ocrelizumab 9.1%, fingolimod ~17% (24-mo), natalizumab reduced by 42% vs placebo",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT01247324",
+        "url": "https://clinicaltrials.gov/study/NCT01247324",
+        "detail": "OPERA I/II pooled: Ocrelizumab 12-week confirmed disability progression",
+        "value": 9.1
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00289978",
+        "url": "https://clinicaltrials.gov/study/NCT00289978",
+        "detail": "FREEDOMS: Fingolimod 0.5mg disability progression HR 0.70 vs placebo over 24 months",
+        "value": 17.7
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:28002679",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28002679/",
+        "detail": "OPERA pooled: Ocrelizumab disability progression data",
+        "value": 9.1
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:20089952",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20089952/",
+        "detail": "FREEDOMS: Fingolimod disability progression data",
+        "value": 17.7
+      }
+    ],
+    "n_sources": 4
+  }
+]

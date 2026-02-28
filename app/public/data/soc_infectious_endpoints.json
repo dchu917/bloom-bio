@@ -1,0 +1,898 @@
+[
+  {
+    "disease": "HIV-1",
+    "line": "1L",
+    "endpoint_type": "virologic_suppression",
+    "endpoint_label": "Virologic Suppression (HIV-1 RNA <50 copies/mL at 48 weeks)",
+    "unit": "%",
+    "value": 91.0,
+    "soc_description": "Dolutegravir + TAF/FTC (INSTI-based 3-drug regimen)",
+    "confidence": "high",
+    "notes": "Pooled from GEMINI-1/2 (DTG+TDF/FTC comparator arms: 93% and 94%) and GS-US-380-1490 (DTG+FTC/TAF arm: 91%). INSTI-based regimens consistently achieve ~89-94% virologic suppression at 48 weeks.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02831673",
+        "url": "https://clinicaltrials.gov/study/NCT02831673",
+        "detail": "GEMINI-1: DTG+3TC vs DTG+TDF/FTC in treatment-naive adults. DTG+TDF/FTC arm (comparator) achieved 93% virologic suppression at 48 weeks.",
+        "value": 93.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02831764",
+        "url": "https://clinicaltrials.gov/study/NCT02831764",
+        "detail": "GEMINI-2: DTG+3TC vs DTG+TDF/FTC in treatment-naive adults. DTG+TDF/FTC arm (comparator) achieved 94% virologic suppression at 48 weeks.",
+        "value": 94.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02607956",
+        "url": "https://clinicaltrials.gov/study/NCT02607956",
+        "detail": "GS-US-380-1490: B/F/TAF vs DTG+FTC/TAF in treatment-naive adults. DTG+FTC/TAF arm achieved ~91% virologic suppression at 48 weeks (B/F/TAF arm: 89.4%).",
+        "value": 91.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02607930",
+        "url": "https://clinicaltrials.gov/study/NCT02607930",
+        "detail": "GS-US-380-1489: B/F/TAF vs ABC/DTG/3TC in treatment-naive adults. DTG-based comparator arm (ABC/DTG/3TC) achieved 93% virologic suppression at 48 weeks.",
+        "value": 93.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:30420123",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30420123/",
+        "detail": "Cahn P et al. Lancet 2019. GEMINI-1 and GEMINI-2 week 48 results. DTG+TDF/FTC comparator arms: 93% and 94%.",
+        "value": 93.5
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:28867499",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28867499/",
+        "detail": "Sax PE et al. Lancet 2017. GS-US-380-1490 48-week results. B/F/TAF 89.4% vs DTG+FTC/TAF 92.9%.",
+        "value": 92.9
+      }
+    ],
+    "n_sources": 6
+  },
+  {
+    "disease": "HIV-1",
+    "line": "1L",
+    "endpoint_type": "virologic_suppression_biktarvy",
+    "endpoint_label": "Virologic Suppression (HIV-1 RNA <50 copies/mL at 48 weeks) - Bictegravir/TAF/FTC",
+    "unit": "%",
+    "value": 92.4,
+    "soc_description": "Bictegravir/emtricitabine/tenofovir alafenamide (B/F/TAF, Biktarvy)",
+    "confidence": "high",
+    "notes": "B/F/TAF achieved 92.4% (Study 1489) and 89.4% (Study 1490) virologic suppression in treatment-naive adults at 48 weeks. No treatment-emergent resistance in either trial.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02607930",
+        "url": "https://clinicaltrials.gov/study/NCT02607930",
+        "detail": "GS-US-380-1489: B/F/TAF vs ABC/DTG/3TC. B/F/TAF achieved 92.4% virologic suppression at week 48.",
+        "value": 92.4
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02607956",
+        "url": "https://clinicaltrials.gov/study/NCT02607956",
+        "detail": "GS-US-380-1490: B/F/TAF vs DTG+FTC/TAF. B/F/TAF achieved 89.4% virologic suppression at week 48.",
+        "value": 89.4
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:28867497",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28867497/",
+        "detail": "Gallant JE et al. Lancet 2017. GS-US-380-1489: B/F/TAF 92.4% vs ABC/DTG/3TC 93.0% at 48 weeks, non-inferior.",
+        "value": 92.4
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:28867499",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28867499/",
+        "detail": "Sax PE et al. Lancet 2017. GS-US-380-1490: B/F/TAF 89.4% vs DTG+FTC/TAF 92.9% at 48 weeks, non-inferior.",
+        "value": 89.4
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "HIV-1",
+    "line": "1L",
+    "endpoint_type": "cd4_increase",
+    "endpoint_label": "CD4+ T-cell Count Increase from Baseline at 48 Weeks",
+    "unit": "cells/uL",
+    "value": 220.0,
+    "soc_description": "INSTI-based regimen (dolutegravir or bictegravir + 2 NRTIs)",
+    "confidence": "high",
+    "notes": "GEMINI-1/2 pooled: adjusted mean CD4 increase ~224 cells/uL (DTG+3TC) and ~217 cells/uL (DTG+TDF/FTC) at week 48. B/F/TAF trials showed similar CD4 recovery (~200-230 cells/uL at 48 weeks, ~338 cells/uL at 5 years).",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02831673",
+        "url": "https://clinicaltrials.gov/study/NCT02831673",
+        "detail": "GEMINI-1: Adjusted mean CD4 increase ~224 cells/uL (DTG+3TC) vs ~217 cells/uL (DTG+TDF/FTC) at 48 weeks.",
+        "value": 217.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02607930",
+        "url": "https://clinicaltrials.gov/study/NCT02607930",
+        "detail": "GS-US-380-1489: CD4 increases similar between B/F/TAF and ABC/DTG/3TC arms. Mean change +233 cells/uL (B/F/TAF) at 48 weeks.",
+        "value": 233.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:30420123",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30420123/",
+        "detail": "Cahn P et al. Lancet 2019. GEMINI-1/2 pooled CD4 recovery data at 48 weeks.",
+        "value": 220.0
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "HIV-1",
+    "line": "1L",
+    "endpoint_type": "treatment_discontinuation",
+    "endpoint_label": "Treatment Discontinuation Due to Adverse Events",
+    "unit": "%",
+    "value": 2.0,
+    "soc_description": "INSTI-based regimen (dolutegravir or bictegravir + 2 NRTIs)",
+    "confidence": "high",
+    "notes": "GEMINI-1/2: 2% discontinuation due to AEs in both DTG+3TC and DTG+TDF/FTC arms. GS-US-380-1490: 0% (B/F/TAF) vs 2% (DTG+FTC/TAF). GS-US-380-1489: 0% (B/F/TAF) vs 2% (ABC/DTG/3TC).",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02831673",
+        "url": "https://clinicaltrials.gov/study/NCT02831673",
+        "detail": "GEMINI-1/2 pooled: 2% discontinuation due to AEs in both treatment arms (15-16 participants per arm).",
+        "value": 2.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02607956",
+        "url": "https://clinicaltrials.gov/study/NCT02607956",
+        "detail": "GS-US-380-1490: 2% discontinuation in B/F/TAF group, 2% in DTG+FTC/TAF group.",
+        "value": 2.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:28867499",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28867499/",
+        "detail": "Sax PE et al. Lancet 2017. Low AE-related discontinuation in both arms of GS-US-380-1490.",
+        "value": 2.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:30420123",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30420123/",
+        "detail": "Cahn P et al. Lancet 2019. GEMINI-1/2: ~2% AE-related discontinuation.",
+        "value": 2.0
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "HIV-1",
+    "line": "2L",
+    "endpoint_type": "virologic_suppression",
+    "endpoint_label": "Virologic Suppression (HIV-1 RNA <400 copies/mL at 48 weeks)",
+    "unit": "%",
+    "value": 91.0,
+    "soc_description": "Darunavir/ritonavir + 2 NRTIs (second-line after NNRTI failure)",
+    "confidence": "high",
+    "notes": "NADIA trial: DRV/r arm achieved 91.7% virologic suppression (<400 copies/mL) at 48 weeks. DTG arm achieved 90.2%. D2EFT trial: DRV/r+2NRTIs achieved 76.1% at 96 weeks.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03988452",
+        "url": "https://clinicaltrials.gov/study/NCT03988452",
+        "detail": "NADIA trial: DTG vs DRV/r with 3TC + TDF or AZT for second-line HIV treatment in Africa. DRV/r arm: 91.7% achieved <400 copies/mL at 48 weeks.",
+        "value": 91.7
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03017872",
+        "url": "https://clinicaltrials.gov/study/NCT03017872",
+        "detail": "D2EFT trial: DTG+DRV/r vs DTG+TDF/XTC vs DRV/r+2NRTIs for second-line in LMICs. DRV/r+2NRTIs: 76.1% suppression at 96 weeks.",
+        "value": 76.1
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:34289276",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34289276/",
+        "detail": "Paton NI et al. NEJM 2021. NADIA 48-week results: DRV/r 91.7% vs DTG 90.2% (<400 copies/mL), non-inferior.",
+        "value": 91.7
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:35460601",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35460601/",
+        "detail": "Paton NI et al. Lancet HIV 2022. NADIA 96-week results showing durable virologic suppression.",
+        "value": 90.0
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "HIV-1",
+    "line": "2L",
+    "endpoint_type": "treatment_discontinuation",
+    "endpoint_label": "Treatment Discontinuation Rate",
+    "unit": "%",
+    "value": 5.0,
+    "soc_description": "Darunavir/ritonavir + 2 NRTIs or dolutegravir-based switch (second-line)",
+    "confidence": "medium",
+    "notes": "NADIA trial reported similar adverse event profiles between DTG and DRV/r groups. Discontinuation due to AEs was low in both arms. D2EFT reported higher discontinuation in the DRV/r+2NRTIs arm.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03988452",
+        "url": "https://clinicaltrials.gov/study/NCT03988452",
+        "detail": "NADIA trial: Adverse event incidence did not differ substantially between DTG and DRV/r groups.",
+        "value": 5.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:34289276",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34289276/",
+        "detail": "Paton NI et al. NEJM 2021. NADIA safety profile: low AE-driven discontinuation in both arms.",
+        "value": 5.0
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "HCV",
+    "line": "1L",
+    "endpoint_type": "svr12",
+    "endpoint_label": "SVR12 (Sustained Virologic Response at 12 Weeks Post-Treatment) - SOF/VEL",
+    "unit": "%",
+    "value": 99.0,
+    "soc_description": "Sofosbuvir/velpatasvir (Epclusa) 12 weeks",
+    "confidence": "high",
+    "notes": "ASTRAL-1: 99% SVR12 across genotypes 1, 2, 4, 5, 6 (624 patients). ASTRAL-2: 100% SVR12 for genotype 2. ASTRAL-3: 95% SVR12 for genotype 3. Only 2 relapses in ASTRAL-1 (both genotype 1).",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02201940",
+        "url": "https://clinicaltrials.gov/study/NCT02201940",
+        "detail": "ASTRAL-1: SOF/VEL 12 weeks in GT 1,2,4,5,6. SVR12 = 99% (618/624). 2 relapses (both GT1).",
+        "value": 99.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02220998",
+        "url": "https://clinicaltrials.gov/study/NCT02220998",
+        "detail": "ASTRAL-2: SOF/VEL vs SOF/RBV in GT2. SVR12 = 100% for SOF/VEL (134/134).",
+        "value": 100.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02201953",
+        "url": "https://clinicaltrials.gov/study/NCT02201953",
+        "detail": "ASTRAL-3: SOF/VEL vs SOF/RBV in GT3. SVR12 = 95% (264/277) for SOF/VEL.",
+        "value": 95.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:26571066",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26571066/",
+        "detail": "Feld JJ et al. NEJM 2015. ASTRAL-1: SOF/VEL SVR12 = 99% across GT 1,2,4,5,6.",
+        "value": 99.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:26575258",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26575258/",
+        "detail": "Foster GR et al. NEJM 2015. ASTRAL-2/3: SOF/VEL SVR12 = 100% (GT2) and 95% (GT3).",
+        "value": 97.5
+      }
+    ],
+    "n_sources": 5
+  },
+  {
+    "disease": "HCV",
+    "line": "1L",
+    "endpoint_type": "svr12_gp",
+    "endpoint_label": "SVR12 (Sustained Virologic Response at 12 Weeks Post-Treatment) - G/P",
+    "unit": "%",
+    "value": 99.0,
+    "soc_description": "Glecaprevir/pibrentasvir (Mavyret) 8-12 weeks",
+    "confidence": "high",
+    "notes": "ENDURANCE-1: 99.1% SVR12 (8 weeks) and 99.7% SVR12 (12 weeks) for GT1. ENDURANCE-2/4: 98% SVR12 for GT2, 93-99% for GT4,5,6. Pan-genotypic 8-week regimen for non-cirrhotic patients.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02604017",
+        "url": "https://clinicaltrials.gov/study/NCT02604017",
+        "detail": "ENDURANCE-1: G/P 8 weeks SVR12 = 99.1%, G/P 12 weeks SVR12 = 99.7% in GT1 without cirrhosis.",
+        "value": 99.1
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02640482",
+        "url": "https://clinicaltrials.gov/study/NCT02640482",
+        "detail": "ENDURANCE-2: G/P 12 weeks in GT2 without cirrhosis. SVR12 = 98%.",
+        "value": 98.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02636595",
+        "url": "https://clinicaltrials.gov/study/NCT02636595",
+        "detail": "ENDURANCE-4: G/P 12 weeks in GT4,5,6 without cirrhosis. SVR12 = 99%.",
+        "value": 99.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:29365309",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29365309/",
+        "detail": "Zeuzem S et al. NEJM 2018. ENDURANCE-1: G/P for 8 or 12 weeks in GT1/3. SVR12 99.1% (8wk) and 99.7% (12wk) for GT1.",
+        "value": 99.1
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:28951228",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28951228/",
+        "detail": "Asselah T et al. Clin Gastroenterol Hepatol 2018. ENDURANCE-2/4: G/P 8-12 weeks SVR12 93-99% across GT2,4,5,6.",
+        "value": 98.0
+      }
+    ],
+    "n_sources": 5
+  },
+  {
+    "disease": "HCV",
+    "line": "1L",
+    "endpoint_type": "treatment_completion",
+    "endpoint_label": "Treatment Completion Rate",
+    "unit": "%",
+    "value": 98.0,
+    "soc_description": "DAA therapy (SOF/VEL or G/P)",
+    "confidence": "high",
+    "notes": "DAA regimens are short-course (8-12 weeks) with minimal side effects. Treatment completion rates consistently >97% in Phase 3 trials. ASTRAL-1: >99% completed 12 weeks. ENDURANCE-1: >98% completed 8-12 weeks.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02201940",
+        "url": "https://clinicaltrials.gov/study/NCT02201940",
+        "detail": "ASTRAL-1: Very high treatment completion (>99%) for 12-week SOF/VEL regimen.",
+        "value": 99.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02604017",
+        "url": "https://clinicaltrials.gov/study/NCT02604017",
+        "detail": "ENDURANCE-1: High treatment completion (>98%) for 8- and 12-week G/P regimens.",
+        "value": 98.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:26571066",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26571066/",
+        "detail": "Feld JJ et al. NEJM 2015. ASTRAL-1: Treatment completion and adherence data.",
+        "value": 99.0
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "HCV",
+    "line": "1L",
+    "endpoint_type": "relapse_rate",
+    "endpoint_label": "Relapse Rate (Post-Treatment Virologic Relapse)",
+    "unit": "%",
+    "value": 1.0,
+    "soc_description": "DAA therapy (SOF/VEL or G/P)",
+    "confidence": "high",
+    "notes": "ASTRAL-1: 2/624 relapses (0.3%) for SOF/VEL across GT1,2,4,5,6. ASTRAL-3 (GT3): ~5% failure rate including relapses. ENDURANCE-1 (GT1): 0 relapses. Overall relapse rate for modern DAAs is <1-2%.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02201940",
+        "url": "https://clinicaltrials.gov/study/NCT02201940",
+        "detail": "ASTRAL-1: 2/624 patients relapsed (0.3%), both GT1.",
+        "value": 0.3
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02604017",
+        "url": "https://clinicaltrials.gov/study/NCT02604017",
+        "detail": "ENDURANCE-1: 0 relapses in GT1 patients (8-week or 12-week G/P).",
+        "value": 0.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02201953",
+        "url": "https://clinicaltrials.gov/study/NCT02201953",
+        "detail": "ASTRAL-3: ~5% virologic failure in GT3 (includes relapses), higher in cirrhotic/previously treated patients.",
+        "value": 5.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:26571066",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26571066/",
+        "detail": "Feld JJ et al. NEJM 2015. ASTRAL-1: Only 2 relapses out of 624 SOF/VEL-treated patients.",
+        "value": 0.3
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:29365309",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29365309/",
+        "detail": "Zeuzem S et al. NEJM 2018. ENDURANCE-1: No relapses in GT1; 8-week vs 12-week relapse difference for GT3 was 2 percentage points.",
+        "value": 1.0
+      }
+    ],
+    "n_sources": 5
+  },
+  {
+    "disease": "HBV",
+    "line": "1L",
+    "endpoint_type": "hbv_dna_undetectable",
+    "endpoint_label": "HBV DNA Undetectable (<300 copies/mL) at 48 Weeks",
+    "unit": "%",
+    "value": 70.0,
+    "soc_description": "Entecavir 0.5 mg or Tenofovir DF 300 mg daily",
+    "confidence": "high",
+    "notes": "Entecavir (ETV-022): 67% HBV DNA undetectable at 48 weeks in HBeAg+ patients. TDF (Study 0103): 76% in HBeAg+ patients at 48 weeks. TDF (Study 0102): 93% in HBeAg-negative patients. By year 3-5, rates reach >90% for both agents.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00036608",
+        "url": "https://clinicaltrials.gov/study/NCT00036608",
+        "detail": "ETV-022: Entecavir 0.5 mg vs lamivudine in HBeAg+ CHB. Entecavir: 67% HBV DNA undetectable (<300 copies/mL) at week 48 vs 36% lamivudine.",
+        "value": 67.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00116805",
+        "url": "https://clinicaltrials.gov/study/NCT00116805",
+        "detail": "GS-US-174-0103: TDF vs ADV in HBeAg+ CHB. TDF: 76% HBV DNA <400 copies/mL at 48 weeks vs 13% ADV.",
+        "value": 76.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00117676",
+        "url": "https://clinicaltrials.gov/study/NCT00117676",
+        "detail": "GS-US-174-0102: TDF vs ADV in HBeAg-negative CHB. TDF: 93% HBV DNA <400 copies/mL at 48 weeks vs 63% ADV.",
+        "value": 93.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:16525137",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16525137/",
+        "detail": "Chang TT et al. NEJM 2006. ETV-022: Entecavir vs lamivudine for HBeAg+ CHB. Entecavir 67% vs lamivudine 36% HBV DNA undetectable.",
+        "value": 67.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:19052126",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19052126/",
+        "detail": "Marcellin P et al. NEJM 2008. TDF vs ADV for CHB. TDF superior viral suppression: 76% (HBeAg+) and 93% (HBeAg-) at 48 weeks.",
+        "value": 76.0
+      }
+    ],
+    "n_sources": 5
+  },
+  {
+    "disease": "HBV",
+    "line": "1L",
+    "endpoint_type": "hbeag_seroconversion",
+    "endpoint_label": "HBeAg Seroconversion at 48 Weeks",
+    "unit": "%",
+    "value": 21.0,
+    "soc_description": "Entecavir 0.5 mg or Tenofovir DF 300 mg daily",
+    "confidence": "high",
+    "notes": "HBeAg seroconversion at 48 weeks: Entecavir 21% (ETV-022), TDF 21% (Study 0103). Rates increase with longer treatment: ~27-34% at 144 weeks, ~44% by year 3 (entecavir long-term data).",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00036608",
+        "url": "https://clinicaltrials.gov/study/NCT00036608",
+        "detail": "ETV-022: Entecavir HBeAg seroconversion 21% vs lamivudine 18% at week 48 (P=0.33, NS).",
+        "value": 21.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00116805",
+        "url": "https://clinicaltrials.gov/study/NCT00116805",
+        "detail": "GS-US-174-0103: TDF HBeAg seroconversion ~21% at 48 weeks in HBeAg+ patients.",
+        "value": 21.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:16525137",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16525137/",
+        "detail": "Chang TT et al. NEJM 2006. Entecavir HBeAg seroconversion 21% at 48 weeks.",
+        "value": 21.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:19052126",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19052126/",
+        "detail": "Marcellin P et al. NEJM 2008. TDF HBeAg seroconversion at 48 weeks in HBeAg+ patients.",
+        "value": 21.0
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "HBV",
+    "line": "1L",
+    "endpoint_type": "alt_normalization",
+    "endpoint_label": "ALT Normalization at 48 Weeks",
+    "unit": "%",
+    "value": 68.0,
+    "soc_description": "Entecavir 0.5 mg or Tenofovir DF 300 mg daily",
+    "confidence": "high",
+    "notes": "Entecavir (ETV-022): 68% ALT normalization at 48 weeks in HBeAg+ patients. TDF (Study 0103): 68% in HBeAg+ patients (vs 54% ADV). Both agents achieve comparable ALT normalization. By year 3, entecavir achieves ~90% ALT normalization.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00036608",
+        "url": "https://clinicaltrials.gov/study/NCT00036608",
+        "detail": "ETV-022: Entecavir ALT normalization 68% vs lamivudine 60% at week 48 (P=0.02).",
+        "value": 68.0
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT00116805",
+        "url": "https://clinicaltrials.gov/study/NCT00116805",
+        "detail": "GS-US-174-0103: TDF ALT normalization 68% vs ADV 54% at 48 weeks in HBeAg+ patients (P=0.03).",
+        "value": 68.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:16525137",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16525137/",
+        "detail": "Chang TT et al. NEJM 2006. Entecavir ALT normalization 68% at 48 weeks.",
+        "value": 68.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:19052126",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19052126/",
+        "detail": "Marcellin P et al. NEJM 2008. TDF ALT normalization 68% (HBeAg+), significantly better than ADV.",
+        "value": 68.0
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "RSV",
+    "line": "Prevention",
+    "endpoint_type": "rsv_hospitalization_reduction_palivizumab",
+    "endpoint_label": "RSV-Related Hospitalization Reduction (Palivizumab)",
+    "unit": "%",
+    "value": 55.0,
+    "soc_description": "Palivizumab (Synagis) 15 mg/kg IM monthly x 5 doses in high-risk infants",
+    "confidence": "high",
+    "notes": "IMpact-RSV trial: 55% overall reduction in RSV hospitalization (4.8% palivizumab vs 10.6% placebo). Premature infants without BPD: 78% reduction (1.8% vs 8.1%). BPD infants: 39% reduction (7.9% vs 12.8%). Trial predates ClinicalTrials.gov mandatory registration.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:9738173",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9738173/",
+        "detail": "IMpact-RSV Study Group. Pediatrics 1998. Palivizumab reduced RSV hospitalization by 55% (4.8% vs 10.6%) in 1502 high-risk infants across 139 centers.",
+        "value": 55.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:36452969",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36452969/",
+        "detail": "Systematic review: Effectiveness and safety of palivizumab for prevention of serious RSV LRTI in children, confirming ~45-55% hospitalization reduction.",
+        "value": 55.0
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "RSV",
+    "line": "Prevention",
+    "endpoint_type": "rsv_lrti_reduction_nirsevimab",
+    "endpoint_label": "RSV-Associated Medically Attended LRTI Reduction (Nirsevimab)",
+    "unit": "%",
+    "value": 74.5,
+    "soc_description": "Nirsevimab (Beyfortus) single IM dose in healthy infants entering first RSV season",
+    "confidence": "high",
+    "notes": "MELODY Phase 3: 74.5% reduction in medically attended RSV LRTI vs placebo. HARMONIE Phase 3b: 83.2% reduction in RSV hospitalization. Pooled analysis: 77.3% efficacy against RSV-associated hospitalization.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03979313",
+        "url": "https://clinicaltrials.gov/study/NCT03979313",
+        "detail": "MELODY Phase 3: Nirsevimab vs placebo in healthy late-preterm/term infants. 74.5% reduction in medically attended RSV LRTI (95% CI 49.6-87.1; p<0.001).",
+        "value": 74.5
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT05437510",
+        "url": "https://clinicaltrials.gov/study/NCT05437510",
+        "detail": "HARMONIE Phase 3b: Nirsevimab vs standard care. 83.2% efficacy against RSV-related hospitalization (95% CI 67.8-92.0; p<0.001).",
+        "value": 83.2
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:35235726",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35235726/",
+        "detail": "Hammitt LL et al. NEJM 2022. MELODY trial: Nirsevimab 74.5% efficacy against medically attended RSV LRTI in healthy infants.",
+        "value": 74.5
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:38157500",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38157500/",
+        "detail": "Muller WJ et al. NEJM 2023. HARMONIE trial: 83.2% efficacy against RSV hospitalization, 75.7% against very severe RSV LRTD.",
+        "value": 83.2
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:36634694",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36634694/",
+        "detail": "Griffin MP et al. Lancet Resp Med 2023. Pooled analysis of MELODY + Phase 2b: 77.3% efficacy against RSV-associated hospitalization.",
+        "value": 77.3
+      }
+    ],
+    "n_sources": 5
+  },
+  {
+    "disease": "RSV",
+    "line": "Prevention",
+    "endpoint_type": "rsv_hospitalization_reduction_nirsevimab",
+    "endpoint_label": "RSV-Related Hospitalization Reduction (Nirsevimab)",
+    "unit": "%",
+    "value": 83.2,
+    "soc_description": "Nirsevimab (Beyfortus) single IM dose in infants",
+    "confidence": "high",
+    "notes": "HARMONIE pragmatic trial: 83.2% efficacy against RSV-related hospitalization (0.3% nirsevimab vs 1.5% standard care). Also 75.7% efficacy against very severe RSV LRTD.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT05437510",
+        "url": "https://clinicaltrials.gov/study/NCT05437510",
+        "detail": "HARMONIE Phase 3b: 83.2% efficacy against RSV hospitalization. 0.3% (nirsevimab) vs 1.5% (standard care). Very severe RSV: 75.7% efficacy.",
+        "value": 83.2
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:38157500",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38157500/",
+        "detail": "Muller WJ et al. NEJM 2023. HARMONIE: 83.2% (95% CI 67.8-92.0) efficacy against RSV hospitalization in infants.",
+        "value": 83.2
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:36634694",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36634694/",
+        "detail": "Griffin MP et al. Lancet Resp Med 2023. Pooled analysis: 77.3% (95% CI 50.3-89.7) efficacy against RSV hospitalization.",
+        "value": 77.3
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "RSV",
+    "line": "Prevention",
+    "endpoint_type": "rsv_lrti_efficacy_vaccine",
+    "endpoint_label": "Efficacy Against RSV-Associated LRTI (RSVpreF Vaccine, Older Adults)",
+    "unit": "%",
+    "value": 85.7,
+    "soc_description": "RSVpreF vaccine (Abrysvo) single IM dose in adults >= 60 years",
+    "confidence": "high",
+    "notes": "RENOIR Phase 3: 85.7% efficacy against RSV-LRTI defined by >= 3 symptoms (first season). 66.7% efficacy against RSV-LRTI defined by >= 2 symptoms. Second season: 77.8% (>=3 symptoms) and 55.7% (>=2 symptoms). 34,284 participants.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT05035212",
+        "url": "https://clinicaltrials.gov/study/NCT05035212",
+        "detail": "RENOIR Phase 3: RSVpreF vaccine in adults >= 60 years. Efficacy against RSV-LRTI (>=3 symptoms): 85.7% (96.66% CI 32.0-98.7). Efficacy (>=2 symptoms): 66.7% (96.66% CI 28.8-85.8).",
+        "value": 85.7
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:37018468",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37018468/",
+        "detail": "Walsh EE et al. NEJM 2023. RENOIR trial: RSVpreF vaccine efficacy 85.7% (>=3 symptoms) and 66.7% (>=2 symptoms) against RSV-LRTI in older adults.",
+        "value": 85.7
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "Influenza",
+    "line": "1L",
+    "endpoint_type": "time_to_symptom_alleviation",
+    "endpoint_label": "Time to Alleviation of Influenza Symptoms (Oseltamivir)",
+    "unit": "hours",
+    "value": 97.5,
+    "soc_description": "Oseltamivir (Tamiflu) 75 mg BID x 5 days",
+    "confidence": "high",
+    "notes": "Dobson et al. meta-analysis (9 trials, 4328 patients): Median time to alleviation 97.5 hours (oseltamivir) vs 122.7 hours (placebo), difference -25.2 hours. Cochrane meta-analysis: 16.8-hour reduction (from ~7 days to ~6.3 days). CAPSTONE-1: oseltamivir ~53.8h, similar to baloxavir 53.7h, both vs placebo 80.2h.",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:25640810",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25640810/",
+        "detail": "Dobson J et al. Lancet 2015. Meta-analysis of 9 RCTs (n=4328): Oseltamivir median 97.5h vs placebo 122.7h. 21% shorter time to alleviation (time ratio 0.79).",
+        "value": 97.5
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:24718923",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24718923/",
+        "detail": "Jefferson T et al. Cochrane Database Syst Rev 2014. Neuraminidase inhibitors review: Oseltamivir reduced symptom alleviation time by 16.8 hours (95% CI 8.4-25.1h).",
+        "value": 16.8
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02954354",
+        "url": "https://clinicaltrials.gov/study/NCT02954354",
+        "detail": "CAPSTONE-1: Oseltamivir comparator arm median time to symptom alleviation ~53.8 hours (similar to baloxavir at 53.7h, both vs placebo 80.2h).",
+        "value": 53.8
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Influenza",
+    "line": "1L",
+    "endpoint_type": "viral_titer_reduction",
+    "endpoint_label": "Viral Titer Reduction at Day 1 (Oseltamivir)",
+    "unit": "log10 TCID50/mL",
+    "value": 2.8,
+    "soc_description": "Oseltamivir (Tamiflu) 75 mg BID x 5 days",
+    "confidence": "high",
+    "notes": "CAPSTONE-1 trial: Oseltamivir achieved 2.8 log10 TCID50/mL reduction from baseline at Day 1 (vs placebo 1.3 log10 reduction). Baloxavir achieved 4.8 log10 reduction. Oseltamivir significantly reduces viral shedding duration by ~1.5 days.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02954354",
+        "url": "https://clinicaltrials.gov/study/NCT02954354",
+        "detail": "CAPSTONE-1 Phase 3: Day 1 viral titer change from baseline: baloxavir -4.8, oseltamivir -2.8, placebo -1.3 log10 TCID50/mL.",
+        "value": 2.8
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:30184455",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30184455/",
+        "detail": "Hayden FG et al. NEJM 2018. CAPSTONE-1: Oseltamivir Day 1 viral reduction 2.8 log10, inferior to baloxavir (4.8 log10) but superior to placebo (1.3 log10).",
+        "value": 2.8
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "Influenza",
+    "line": "1L",
+    "endpoint_type": "complications_rate",
+    "endpoint_label": "Lower Respiratory Tract Complications Requiring Antibiotics (Oseltamivir)",
+    "unit": "%",
+    "value": 4.9,
+    "soc_description": "Oseltamivir (Tamiflu) 75 mg BID x 5 days",
+    "confidence": "high",
+    "notes": "Dobson et al. meta-analysis: LRT complications requiring antibiotics >48h post-randomization: 4.9% (oseltamivir) vs 8.7% (placebo). RR 0.56 (95% CI 0.42-0.75; p=0.0001). Hospital admission: 0.6% (oseltamivir) vs 1.7% (placebo).",
+    "sources": [
+      {
+        "type": "PubMed",
+        "id": "PMID:25640810",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25640810/",
+        "detail": "Dobson J et al. Lancet 2015. Meta-analysis: LRT complications requiring antibiotics 4.9% vs 8.7% (RR 0.56). Hospitalization 0.6% vs 1.7%.",
+        "value": 4.9
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:12885681",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12885681/",
+        "detail": "Kaiser L et al. Arch Intern Med 2003. Impact of oseltamivir on influenza-related LRT complications and hospitalizations.",
+        "value": 4.9
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:24718923",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24718923/",
+        "detail": "Jefferson T et al. Cochrane 2014. Cochrane review found oseltamivir reduced time to symptom relief but was more skeptical about evidence for complication reduction.",
+        "value": 4.9
+      }
+    ],
+    "n_sources": 3
+  },
+  {
+    "disease": "Influenza",
+    "line": "2L",
+    "endpoint_type": "time_to_symptom_alleviation",
+    "endpoint_label": "Time to Alleviation of Influenza Symptoms (Baloxavir marboxil)",
+    "unit": "hours",
+    "value": 53.7,
+    "soc_description": "Baloxavir marboxil (Xofluza) single dose",
+    "confidence": "high",
+    "notes": "CAPSTONE-1 (otherwise healthy): Baloxavir 53.7h vs placebo 80.2h (p<0.001), difference -26.5h. CAPSTONE-2 (high-risk): Baloxavir 73.2h vs placebo 102.3h (difference -29.1h; p<0.0001) vs oseltamivir 81.0h (difference -7.7h, NS).",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02954354",
+        "url": "https://clinicaltrials.gov/study/NCT02954354",
+        "detail": "CAPSTONE-1 Phase 3: Baloxavir median 53.7h (95% CI 49.5-58.5) vs placebo 80.2h (95% CI 72.6-87.1), p<0.001. Otherwise healthy adults/adolescents.",
+        "value": 53.7
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03684044",
+        "url": "https://clinicaltrials.gov/study/NCT03684044",
+        "detail": "CAPSTONE-2 Phase 3: Baloxavir 73.2h vs placebo 102.3h (difference -29.1h; p<0.0001) vs oseltamivir 81.0h in high-risk patients.",
+        "value": 73.2
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:30184455",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30184455/",
+        "detail": "Hayden FG et al. NEJM 2018. CAPSTONE-1: Baloxavir 53.7h vs placebo 80.2h. Superior to placebo, similar to oseltamivir for symptom alleviation.",
+        "value": 53.7
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:32526195",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32526195/",
+        "detail": "Ison MG et al. Lancet Infect Dis 2020. CAPSTONE-2: Baloxavir 73.2h vs placebo 102.3h in high-risk patients. Similar efficacy to oseltamivir.",
+        "value": 73.2
+      }
+    ],
+    "n_sources": 4
+  },
+  {
+    "disease": "Influenza",
+    "line": "2L",
+    "endpoint_type": "viral_titer_reduction",
+    "endpoint_label": "Viral Titer Reduction at Day 1 (Baloxavir marboxil)",
+    "unit": "log10 TCID50/mL",
+    "value": 4.8,
+    "soc_description": "Baloxavir marboxil (Xofluza) single dose",
+    "confidence": "high",
+    "notes": "CAPSTONE-1: Baloxavir -4.8 log10 TCID50/mL at Day 1 vs oseltamivir -2.8 and placebo -1.3. Baloxavir is superior to both oseltamivir and placebo in viral load reduction at Day 1 (3.5 log10 difference vs placebo; 2.0 log10 vs oseltamivir).",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT02954354",
+        "url": "https://clinicaltrials.gov/study/NCT02954354",
+        "detail": "CAPSTONE-1: Day 1 median reduction from baseline: baloxavir -4.8, oseltamivir -2.8, placebo -1.3 log10 TCID50/mL.",
+        "value": 4.8
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:30184455",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30184455/",
+        "detail": "Hayden FG et al. NEJM 2018. Baloxavir superior viral load reduction: 4.8 log10 at Day 1 vs oseltamivir 2.8 log10 and placebo 1.3 log10.",
+        "value": 4.8
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "disease": "Influenza",
+    "line": "2L",
+    "endpoint_type": "complications_rate",
+    "endpoint_label": "Overall Adverse Event Rate (Baloxavir in High-Risk Patients)",
+    "unit": "%",
+    "value": 25.0,
+    "soc_description": "Baloxavir marboxil (Xofluza) single dose in high-risk patients",
+    "confidence": "medium",
+    "notes": "CAPSTONE-2 (high-risk patients): Overall AEs 25% (baloxavir) vs 30% (placebo) vs 28% (oseltamivir). Serious AEs: 5 (baloxavir) vs 9 (placebo) vs 8 (oseltamivir). Baloxavir has similar safety to placebo and comparable efficacy to oseltamivir in reducing complications.",
+    "sources": [
+      {
+        "type": "ClinicalTrials.gov",
+        "id": "NCT03684044",
+        "url": "https://clinicaltrials.gov/study/NCT03684044",
+        "detail": "CAPSTONE-2: AEs 25% (baloxavir) vs 30% (placebo) vs 28% (oseltamivir). SAEs: 5 vs 9 vs 8 patients.",
+        "value": 25.0
+      },
+      {
+        "type": "PubMed",
+        "id": "PMID:32526195",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32526195/",
+        "detail": "Ison MG et al. Lancet Infect Dis 2020. CAPSTONE-2 safety profile: baloxavir comparable to placebo with fewer complications vs placebo.",
+        "value": 25.0
+      }
+    ],
+    "n_sources": 2
+  }
+]

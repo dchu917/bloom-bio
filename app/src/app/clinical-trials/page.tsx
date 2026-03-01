@@ -13,6 +13,20 @@ import {
   FileText,
 } from "lucide-react";
 
+interface PatentInfo {
+  patent_no: string;
+  url: string;
+  expiry: string;
+  type: string;
+}
+
+interface DrugPatentEntry {
+  drug_name: string;
+  company: string;
+  orange_book_patents: PatentInfo[];
+  google_patents_url: string;
+}
+
 interface CatalystScenario {
   id: string;
   ticker: string;
@@ -83,7 +97,7 @@ function formatDate(iso: string): string {
   });
 }
 
-function ScenarioCard({ scenario }: { scenario: CatalystScenario }) {
+function ScenarioCard({ scenario, patents }: { scenario: CatalystScenario; patents?: DrugPatentEntry }) {
   const [expanded, setExpanded] = useState(false);
   const isBta = !!scenario.bta_type;
   const pctChange = scenario.bta_percent_change ?? 0;
@@ -268,17 +282,54 @@ function ScenarioCard({ scenario }: { scenario: CatalystScenario }) {
                 {scenario.bta_nct_id}
               </a>
             )}
-            <a
-              href={`https://patents.google.com/?q=${encodeURIComponent(scenario.drug_name)}&assignee=${encodeURIComponent(scenario.company)}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-1 text-blue-500 hover:text-blue-700"
-              onClick={(e) => e.stopPropagation()}
-            >
-              <FileText size={10} />
-              Patents
-            </a>
+            {patents?.google_patents_url && (
+              <a
+                href={patents.google_patents_url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-1 text-blue-500 hover:text-blue-700"
+                onClick={(e) => e.stopPropagation()}
+              >
+                <FileText size={10} />
+                Search Patents
+              </a>
+            )}
           </div>
+
+          {/* Orange Book Patents */}
+          {patents?.orange_book_patents && patents.orange_book_patents.length > 0 && (
+            <div className="mt-4">
+              <h4 className="text-xs font-medium text-gray-400 uppercase tracking-wider mb-2">
+                FDA Orange Book Patents ({patents.orange_book_patents.length})
+              </h4>
+              <div className="flex flex-wrap gap-2">
+                {patents.orange_book_patents.map((pat) => (
+                  <a
+                    key={pat.patent_no}
+                    href={pat.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-blue-50 hover:bg-blue-100 transition-colors text-xs"
+                    onClick={(e) => e.stopPropagation()}
+                  >
+                    <FileText size={10} className="text-blue-500" />
+                    <span className="font-mono text-blue-700">US{pat.patent_no}</span>
+                    <span className="text-blue-400">
+                      {pat.type === "substance + product" ? "S+P" :
+                       pat.type === "substance" ? "S" :
+                       pat.type === "product" ? "P" :
+                       pat.type === "method of use" ? "MoU" : ""}
+                    </span>
+                    {pat.expiry && (
+                      <span className="text-gray-400">
+                        exp {pat.expiry.replace(/\s+/g, " ")}
+                      </span>
+                    )}
+                  </a>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
       )}
     </div>
@@ -291,6 +342,10 @@ export default function ClinicalTrialsPage() {
 
   const { data: scenarios } = useSWR<CatalystScenario[]>(
     activeDataset.url,
+    fetcher
+  );
+  const { data: patentIndex } = useSWR<Record<string, DrugPatentEntry>>(
+    "/data/drug_patents.json",
     fetcher
   );
   const [search, setSearch] = useState("");
@@ -521,7 +576,7 @@ export default function ClinicalTrialsPage() {
       {/* Scenario list */}
       <div className="space-y-3">
         {filtered.map((scenario) => (
-          <ScenarioCard key={scenario.id} scenario={scenario} />
+          <ScenarioCard key={scenario.id} scenario={scenario} patents={patentIndex?.[scenario.id]} />
         ))}
         {filtered.length === 0 && scenarios && (
           <div className="bg-white rounded-2xl border border-gray-100 p-8 text-center">

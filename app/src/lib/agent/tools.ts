@@ -213,6 +213,19 @@ const DISEASE_ALIASES: Record<string, string> = {
   "breast (tnbc)": "breast",
   "tnbc": "breast",
   "triple-negative breast": "breast",
+  "colorectal": "crc",
+  "renal cell": "rcc",
+  "hepatocellular": "hcc",
+  "non-small cell lung": "nsclc",
+  "small cell lung": "sclc",
+  "diffuse large b-cell": "dlbcl",
+  "urothelial": "bladder",
+  "glioblastoma": "glioma",
+  "neuroendocrine": "net",
+  "skin cancer": "skincancer",
+  "solid tumor": "solidtumor",
+  "alzheimer's/cns": "solidtumor", // no SOC for this, fallback
+  "cardiovascular": "solidtumor",
 };
 
 function normalizeLine(line: string): string[] {
@@ -222,6 +235,10 @@ function normalizeLine(line: string): string[] {
     const num = parseInt(base);
     return [line, base, `${num + 1}L+`, `${num}L+`];
   }
+  // "3L+" should also try "2L" as fallback
+  if (line === "3L+") return ["3L+", "2L", "2L+"];
+  // "any" should match all lines
+  if (line === "any") return ["any", "1L", "2L", "3L+"];
   return [line];
 }
 

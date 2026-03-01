@@ -117,14 +117,14 @@ export async function POST(request: Request) {
   }
 
   let customStrategy: string | undefined;
+  let scenarios: CatalystScenario[];
   try {
     const body = await request.json();
     customStrategy = body.strategy_prompt || undefined;
+    scenarios = body.scenarios?.length ? body.scenarios : loadScenarios();
   } catch {
-    // no body or invalid JSON — that's fine
+    scenarios = loadScenarios();
   }
-
-  const scenarios = loadScenarios();
   const runId = `run-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
   const run = createRun(runId);
 

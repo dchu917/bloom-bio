@@ -26,19 +26,51 @@ interface DayData {
   cumulativePnl: number;
 }
 
+/** Determine which month to show based on the scenarios */
+function getCalendarMonth(scenarios: CatalystScenario[]): { year: number; month: number } {
+  if (scenarios.length === 0) return { year: 2026, month: 2 }; // default March 2026
+  // Use the most common month among scenarios
+  const monthCounts = new Map<string, number>();
+  for (const s of scenarios) {
+    const d = new Date(s.catalyst_date + "T00:00:00");
+    const key = `${d.getFullYear()}-${d.getMonth()}`;
+    monthCounts.set(key, (monthCounts.get(key) ?? 0) + 1);
+  }
+  // If scenarios span many months, just use a timeline view
+  // For now, pick the month with the most catalysts
+  let bestKey = "";
+  let bestCount = 0;
+  for (const [key, count] of monthCounts) {
+    if (count > bestCount) {
+      bestKey = key;
+      bestCount = count;
+    }
+  }
+  const [year, month] = bestKey.split("-").map(Number);
+  return { year, month };
+}
+
 function buildCalendar(
   scenarios: CatalystScenario[],
   trades: Trade[],
   positions: Position[],
   analyzedTickers: Set<string>,
   isDone: boolean
-): DayData[] {
-  const year = 2026;
-  const month = 2; // 0-indexed: March
+): { days: DayData[]; year: number; month: number; multiMonth: boolean } {
+  const { year, month } = getCalendarMonth(scenarios);
   const firstDay = new Date(year, month, 1).getDay();
   const daysInMonth = new Date(year, month + 1, 0).getDate();
 
-  // Map catalyst_date -> scenarios
+  // Check if scenarios span multiple months
+  const uniqueMonths = new Set(
+    scenarios.map((s) => {
+      const d = new Date(s.catalyst_date + "T00:00:00");
+      return `${d.getFullYear()}-${d.getMonth()}`;
+    })
+  );
+  const multiMonth = uniqueMonths.size > 1;
+
+  // Map catalyst_date -> scenarios (for multi-month, map all to their day-of-month)
   const dateMap = new Map<number, CatalystScenario[]>();
   for (const s of scenarios) {
     const d = new Date(s.catalyst_date + "T00:00:00");
@@ -87,7 +119,7 @@ function buildCalendar(
     days.push({ day: d, catalysts, dayPnl, cumulativePnl: cumPnl });
   }
 
-  return days;
+  return { days, year, month, multiMonth };
 }
 
 /** Find the day number the agent is currently on */
@@ -136,15 +168,21 @@ export function CatalystCalendar({
   isRunning: boolean;
   isDone: boolean;
 }) {
-  const days = useMemo(
+  const calendarData = useMemo(
     () => buildCalendar(scenarios, trades, positions, analyzedTickers, isDone),
     [scenarios, trades, positions, analyzedTickers, isDone]
   );
+  const { days, year, month, multiMonth } = calendarData;
 
   const currentDay = useMemo(
     () => getCurrentDay(scenarios, trades, analyzedTickers, isRunning, isDone),
     [scenarios, trades, analyzedTickers, isRunning, isDone]
   );
+
+  const monthLabel = new Date(year, month, 1).toLocaleDateString("en-US", {
+    month: "long",
+    year: "numeric",
+  });
 
   const totalCatalysts = scenarios.length;
   const revealedCount = days.reduce(
@@ -159,10 +197,25 @@ export function CatalystCalendar({
     (d) => d.catalysts.length > 0 && d.catalysts.some((c) => c.revealed)
   );
 
+  // Count catalysts outside the displayed month
+  const outsideMonthCount = multiMonth
+    ? scenarios.filter((s) => {
+        const d = new Date(s.catalyst_date + "T00:00:00");
+        return d.getMonth() !== month || d.getFullYear() !== year;
+      }).length
+    : 0;
+
   return (
     <div className="bg-white rounded-2xl border border-gray-100 p-4">
       <div className="flex items-center justify-between mb-4">
-        <h3 className="text-sm font-semibold text-gray-900">March 2026</h3>
+        <div className="flex items-center gap-2">
+          <h3 className="text-sm font-semibold text-gray-900">{monthLabel}</h3>
+          {multiMonth && (
+            <span className="text-[10px] text-gray-400">
+              +{outsideMonthCount} in other months
+            </span>
+          )}
+        </div>
         <div className="flex items-center gap-2">
           {(isRunning || isDone) && (
             <span className="text-xs text-gray-400">

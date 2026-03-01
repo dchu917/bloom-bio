@@ -8,13 +8,59 @@ import { AgentFeed } from "@/components/arena/AgentFeed";
 import { PortfolioPanel } from "@/components/arena/PortfolioPanel";
 import { TradeLog } from "@/components/arena/TradeLog";
 import { CatalystCalendar } from "@/components/arena/CatalystCalendar";
-import { BookOpen, ChevronDown } from "lucide-react";
+import { BookOpen, ChevronDown, Database } from "lucide-react";
 
 const fetcher = (url: string) => fetch(url).then((r) => r.json());
 
 const STRATEGIES_KEY = "bloom-bio-strategies";
 const LEADERBOARD_KEY = "bloom-bio-leaderboard";
 const SESSION_RUN_KEY = "bloom-arena-run";
+const DATASET_KEY = "bloom-arena-dataset";
+
+interface DatasetOption {
+  id: string;
+  label: string;
+  description: string;
+  url: string;
+  sampleSize?: number; // if set, randomly sample N from the dataset
+}
+
+const DATASETS: DatasetOption[] = [
+  {
+    id: "bta-2023",
+    label: "2023 Catalysts (10 of 125)",
+    description: "Random 10 from 125 real 2023 biotech catalysts",
+    url: "/data/bta_scenarios_2023.json",
+    sampleSize: 10,
+  },
+  {
+    id: "bta-50",
+    label: "Curated 50 (10 of 50)",
+    description: "Random 10 from 50 curated oncology catalysts",
+    url: "/data/bta_scenarios_50.json",
+    sampleSize: 10,
+  },
+  {
+    id: "bta-oncology",
+    label: "BTA Oncology (10 of 389)",
+    description: "Random 10 from 389 real oncology catalysts",
+    url: "/data/bta_scenarios_oncology.json",
+    sampleSize: 10,
+  },
+  {
+    id: "bta-full",
+    label: "BTA Full (10 of 655)",
+    description: "Random 10 from 655 real biotech catalysts",
+    url: "/data/bta_scenarios.json",
+    sampleSize: 10,
+  },
+  {
+    id: "original",
+    label: "Demo (10 stocks)",
+    description: "Original 10 fictional biotech catalysts",
+    url: "/data/catalyst_scenarios.json",
+  },
+];
 
 function loadStrategies(): Strategy[] {
   if (typeof window === "undefined") return [];
@@ -37,11 +83,43 @@ function saveToLeaderboard(entry: LeaderboardEntry) {
   }
 }
 
-export default function TradingArenaPage() {
-  const { data: scenarios } = useSWR<CatalystScenario[]>(
-    "/data/catalyst_scenarios.json",
-    fetcher
+function sampleScenarios(all: CatalystScenario[], n: number): CatalystScenario[] {
+  if (all.length <= n) return all;
+  // Fisher-Yates shuffle on a copy, take first n, sort by date
+  const shuffled = [...all];
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+  return shuffled.slice(0, n).sort(
+    (a, b) => new Date(a.catalyst_date).getTime() - new Date(b.catalyst_date).getTime()
   );
+}
+
+export default function TradingArenaPage() {
+  // Dataset selection
+  const [datasetId, setDatasetId] = useState(() => {
+    if (typeof window === "undefined") return "bta-2023";
+    return localStorage.getItem(DATASET_KEY) || "bta-2023";
+  });
+  const [showDatasetPicker, setShowDatasetPicker] = useState(false);
+  const dataset = DATASETS.find((d) => d.id === datasetId) ?? DATASETS[0];
+
+  const { data: rawScenarios } = useSWR<CatalystScenario[]>(dataset.url, fetcher);
+
+  // Sample scenarios if dataset has a sampleSize limit
+  const [sampledScenarios, setSampledScenarios] = useState<CatalystScenario[] | null>(null);
+  const scenarios = sampledScenarios ?? rawScenarios ?? null;
+
+  // Re-sample when dataset changes or raw data loads
+  useEffect(() => {
+    if (!rawScenarios) return;
+    if (dataset.sampleSize) {
+      setSampledScenarios(sampleScenarios(rawScenarios, dataset.sampleSize));
+    } else {
+      setSampledScenarios(null);
+    }
+  }, [rawScenarios, dataset.sampleSize]);
 
   const [events, setEvents] = useState<AgentEvent[]>([]);
   const [portfolio, setPortfolio] = useState<Portfolio | null>(null);
@@ -222,7 +300,10 @@ export default function TradingArenaPage() {
       const res = await fetch("/api/agent/run", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ strategy_prompt: strategyPrompt }),
+        body: JSON.stringify({
+          strategy_prompt: strategyPrompt,
+          scenarios: scenarios,
+        }),
         signal: controller.signal,
       });
 
@@ -247,7 +328,7 @@ export default function TradingArenaPage() {
     } finally {
       setIsRunning(false);
     }
-  }, [selectedStrategy, consumeStream]);
+  }, [selectedStrategy, consumeStream, scenarios]);
 
   // ── Reconnect to an existing run ───────────────────────────────────
 
@@ -353,8 +434,59 @@ export default function TradingArenaPage() {
         </p>
       </div>
 
-      {/* Strategy Selector */}
-      <div className="mb-4">
+      {/* Dataset & Strategy Selectors */}
+      <div className="mb-4 flex flex-wrap items-start gap-3">
+        {/* Dataset Selector */}
+        <div className="relative inline-block">
+          <button
+            onClick={() => setShowDatasetPicker(!showDatasetPicker)}
+            disabled={isRunning}
+            className="flex items-center gap-2 px-4 py-2 rounded-lg bg-white border border-gray-200 text-sm hover:border-gray-300 transition-colors disabled:opacity-50"
+          >
+            <Database size={14} className="text-gray-400" />
+            <span className="text-gray-700">{dataset.label}</span>
+            <ChevronDown size={14} className="text-gray-400" />
+          </button>
+
+          {showDatasetPicker && (
+            <div className="absolute top-full left-0 mt-1 w-80 bg-white rounded-xl border border-gray-200 shadow-lg z-50 overflow-hidden">
+              {DATASETS.map((ds) => (
+                <button
+                  key={ds.id}
+                  onClick={() => {
+                    setDatasetId(ds.id);
+                    localStorage.setItem(DATASET_KEY, ds.id);
+                    setShowDatasetPicker(false);
+                    // Reset sampled scenarios so next load triggers re-sample
+                    setSampledScenarios(null);
+                  }}
+                  className={`w-full text-left px-4 py-3 hover:bg-gray-50 transition-colors border-b border-gray-50 ${
+                    datasetId === ds.id ? "bg-emerald-50" : ""
+                  }`}
+                >
+                  <div className="text-sm font-medium text-gray-900">
+                    {ds.label}
+                  </div>
+                  <div className="text-xs text-gray-500">{ds.description}</div>
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
+
+        {/* Resample button for datasets with sampleSize */}
+        {dataset.sampleSize && rawScenarios && !isRunning && (
+          <button
+            onClick={() => {
+              setSampledScenarios(sampleScenarios(rawScenarios, dataset.sampleSize!));
+            }}
+            className="px-3 py-2 rounded-lg border border-gray-200 bg-white text-xs text-gray-500 hover:border-gray-300 hover:text-gray-700 transition-colors"
+          >
+            Reshuffle
+          </button>
+        )}
+
+        {/* Strategy Selector */}
         <div className="relative inline-block">
           <button
             onClick={() => setShowStrategyPicker(!showStrategyPicker)}
@@ -414,16 +546,17 @@ export default function TradingArenaPage() {
           )}
         </div>
 
-        {selectedStrategy && (
-          <div className="mt-2 bg-gray-50 rounded-lg px-3 py-2 inline-block">
-            <pre className="text-xs text-gray-500 whitespace-pre-wrap font-mono max-w-xl">
-              {selectedStrategy.prompt.length > 200
-                ? selectedStrategy.prompt.slice(0, 200) + "..."
-                : selectedStrategy.prompt}
-            </pre>
-          </div>
-        )}
       </div>
+
+      {selectedStrategy && (
+        <div className="mb-4 bg-gray-50 rounded-lg px-3 py-2 inline-block">
+          <pre className="text-xs text-gray-500 whitespace-pre-wrap font-mono max-w-xl">
+            {selectedStrategy.prompt.length > 200
+              ? selectedStrategy.prompt.slice(0, 200) + "..."
+              : selectedStrategy.prompt}
+          </pre>
+        </div>
+      )}
 
       {/* Arena Header */}
       <ArenaHeader

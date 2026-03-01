@@ -11,7 +11,9 @@ import {
   BookOpen,
   Copy,
   Check,
+  Rocket,
 } from "lucide-react";
+import { DeployModal } from "@/components/deploy/DeployModal";
 
 const STORAGE_KEY = "bloom-bio-strategies";
 
@@ -261,11 +263,13 @@ function StrategyCard({
   onEdit,
   onDelete,
   onDuplicate,
+  onDeploy,
 }: {
   strategy: Strategy;
   onEdit: () => void;
   onDelete: () => void;
   onDuplicate: () => void;
+  onDeploy: () => void;
 }) {
   const [copied, setCopied] = useState(false);
 
@@ -320,8 +324,17 @@ function StrategyCard({
           {strategy.prompt}
         </pre>
       </div>
-      <div className="mt-2 text-xs text-gray-400">
-        Updated {new Date(strategy.updated_at).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })}
+      <div className="mt-3 flex items-center justify-between">
+        <button
+          onClick={onDeploy}
+          className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-50 text-emerald-700 text-xs font-medium hover:bg-emerald-100 transition-colors"
+        >
+          <Rocket size={12} />
+          Deploy Live
+        </button>
+        <span className="text-xs text-gray-400">
+          Updated {new Date(strategy.updated_at).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })}
+        </span>
       </div>
     </div>
   );
@@ -332,6 +345,7 @@ export default function StrategiesPage() {
   const [editingId, setEditingId] = useState<string | null>(null);
   const [isCreating, setIsCreating] = useState(false);
   const [loaded, setLoaded] = useState(false);
+  const [deployingStrategy, setDeployingStrategy] = useState<Strategy | null>(null);
 
   useEffect(() => {
     setStrategies(loadStrategies());
@@ -454,6 +468,7 @@ export default function StrategiesPage() {
                 }}
                 onDelete={() => handleDelete(strategy.id)}
                 onDuplicate={() => handleDuplicate(strategy)}
+                onDeploy={() => setDeployingStrategy(strategy)}
               />
             )
           )}
@@ -501,6 +516,14 @@ export default function StrategiesPage() {
           ))}
         </div>
       </div>
+
+      {/* Deploy modal */}
+      {deployingStrategy && (
+        <DeployModal
+          strategy={deployingStrategy}
+          onClose={() => setDeployingStrategy(null)}
+        />
+      )}
     </div>
   );
 }

@@ -57,6 +57,7 @@ interface CatalystScenario {
   market_cap_mm: number;
   catalyst_date: string;
   press_release_summary: string;
+  press_release_url?: string;
   difficulty: "easy" | "medium" | "hard";
   // BTA-specific fields
   bta_type?: string;
@@ -268,9 +269,23 @@ function ScenarioCard({ scenario, patents }: { scenario: CatalystScenario; paten
       {expanded && (
         <div className="px-5 pb-5 border-t border-gray-50">
           <div className="mt-4">
-            <h4 className="text-xs font-medium text-gray-400 uppercase tracking-wider mb-2">
-              Press Release
-            </h4>
+            <div className="flex items-center justify-between mb-2">
+              <h4 className="text-xs font-medium text-gray-400 uppercase tracking-wider">
+                Press Release
+              </h4>
+              {scenario.press_release_url && (
+                <a
+                  href={scenario.press_release_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-1 text-xs text-blue-500 hover:text-blue-700 font-medium"
+                  onClick={(e) => e.stopPropagation()}
+                >
+                  <ExternalLink size={10} />
+                  View Source
+                </a>
+              )}
+            </div>
             <p className="text-sm text-gray-600 leading-relaxed">
               {scenario.press_release_summary}
             </p>

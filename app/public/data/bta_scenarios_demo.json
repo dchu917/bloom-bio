@@ -23,7 +23,8 @@
     "bta_percent_change": 50.38,
     "bta_nct_id": "NCT01865747",
     "bta_sentiment": "positive",
-    "bta_dataset": "validation"
+    "bta_dataset": "validation",
+    "press_release_url": "https://ir.exelixis.com/news-releases/news-release-details/exelixis-announces-positive-results-meteor-phase-3-pivotal-trial"
   },
   {
     "id": "MRK_2016-08-05_Keytruda__pembrolizumab_",
@@ -49,7 +50,8 @@
     "bta_percent_change": 10.41,
     "bta_nct_id": "NCT02779751",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.prnewswire.com/news-releases/interim-results-from-phase-1b2-study-evaluating-the-combination-of-mercks-keytruda-pembrolizumab-and-eisais-halaven-eribulin-mesylate-injection-in-metastatic-triple-negative-breast-cancer-presented-at-2016-san-antonio-bre-300376391.html"
   },
   {
     "id": "EXEL_2017-10-16_Cabozantinib__Cabometyx_",
@@ -75,7 +77,8 @@
     "bta_percent_change": 17.21,
     "bta_nct_id": "NCT03375320",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://ir.exelixis.com/news-releases/news-release-details/exelixis-announces-positive-results-phase-3-cabinet-pivotal"
   },
   {
     "id": "INCY_2018-04-06_epacadostat___pembrolizumab",
@@ -101,7 +104,8 @@
     "bta_percent_change": -22.93,
     "bta_nct_id": "NCT02752074",
     "bta_sentiment": "negative",
-    "bta_dataset": "validation"
+    "bta_dataset": "validation",
+    "press_release_url": "https://ascopubs.org/doi/10.1200/JCO.2018.36.15_suppl.108"
   },
   {
     "id": "CLDX_2018-04-16_glembatumumab_vedotin",
@@ -127,7 +131,8 @@
     "bta_percent_change": -64.65,
     "bta_nct_id": "NCT01997333",
     "bta_sentiment": "negative",
-    "bta_dataset": "validation"
+    "bta_dataset": "validation",
+    "press_release_url": "https://en.wikipedia.org/wiki/Glembatumumab_vedotin"
   },
   {
     "id": "HCM_2018-09-06_Fruquintinib__FRESCO_",
@@ -153,7 +158,8 @@
     "bta_percent_change": -6.65,
     "bta_nct_id": "NCT05522231",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1648257/000141057825001583/hcm-20250807xex99d1.htm"
   },
   {
     "id": "KPTI_2019-07-03_selinexor__Xpovio_",
@@ -172,14 +178,15 @@
     "post_price": 133.44,
     "market_cap_mm": 119.9,
     "catalyst_date": "2019-07-03",
-    "press_release_summary": "Karyopharm Therapeutics Inc. the FDA has approved selinexor (Xpovio) for the treatment of Heavily pretreated relapsed/refractory multiple myeloma (\u22654 prior therapies including 2 PIs, 2 IMiDs, and an anti-CD38). Trial: Bortezomib, Selinexor, and Dexamethasone in Patients With Multiple Myeloma. (NCT: NCT03110562)",
+    "press_release_summary": "Karyopharm Therapeutics Inc. the FDA has approved selinexor (Xpovio) for the treatment of Heavily pretreated relapsed/refractory multiple myeloma (≥4 prior therapies including 2 PIs, 2 IMiDs, and an anti-CD38). Trial: Bortezomib, Selinexor, and Dexamethasone in Patients With Multiple Myeloma. (NCT: NCT03110562)",
     "difficulty": "easy",
     "bta_type": "fda_approval",
-    "bta_indication_detail": "Heavily pretreated relapsed/refractory multiple myeloma (\u22654 prior therapies including 2 PIs, 2 IMiDs, and an anti-CD38)",
+    "bta_indication_detail": "Heavily pretreated relapsed/refractory multiple myeloma (≥4 prior therapies including 2 PIs, 2 IMiDs, and an anti-CD38)",
     "bta_percent_change": 36.02,
     "bta_nct_id": "NCT03110562",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.prnewswire.com/news-releases/karyopharm-announces-publication-of-health-related-quality-of-life-outcomes-from-phase-3-seal-study-of-selinexor-in-advanced-unresectable-dedifferentiated-liposarcoma-in-future-oncology-301271027.html"
   },
   {
     "id": "HCM_2022-05-02_surufatinib",
@@ -205,7 +212,8 @@
     "bta_percent_change": -18.95,
     "bta_nct_id": "NCT02589821",
     "bta_sentiment": "negative",
-    "bta_dataset": "validation"
+    "bta_dataset": "validation",
+    "press_release_url": "https://www.hutch-med.com/asco2022-a-pooled-analysis-of-surufatinib-safety-from-phase-3-trials-in-advanced-nets/"
   },
   {
     "id": "NVCR_2023-01-05_Tumor_Treating_Fields__TTField",
@@ -224,14 +232,15 @@
     "post_price": 118.81,
     "market_cap_mm": 1325.9,
     "catalyst_date": "2023-01-05",
-    "press_release_summary": "NovoCure Limited announced positive results from its Phase 3 trial of Tumor Treating Fields (TTFields) + standard of care for the treatment of Metastatic non\u2011small cell lung cancer following platinum therapy. Trial: Effect of Tumor Treating Fields (TTFields) (150 kHz) Concurrent With Standard of Care Therapies for Treatment of Stage 4 Non-small Cell Lung Cancer (NSCLC) Following Platinum Failure (LUNAR). (NCT: NCT02973789)",
+    "press_release_summary": "NovoCure Limited announced positive results from its Phase 3 trial of Tumor Treating Fields (TTFields) + standard of care for the treatment of Metastatic non‑small cell lung cancer following platinum therapy. Trial: Effect of Tumor Treating Fields (TTFields) (150 kHz) Concurrent With Standard of Care Therapies for Treatment of Stage 4 Non-small Cell Lung Cancer (NSCLC) Following Platinum Failure (LUNAR). (NCT: NCT02973789)",
     "difficulty": "easy",
     "bta_type": "topline_positive",
-    "bta_indication_detail": "Metastatic non\u2011small cell lung cancer following platinum therapy",
+    "bta_indication_detail": "Metastatic non‑small cell lung cancer following platinum therapy",
     "bta_percent_change": 68.45,
     "bta_nct_id": "NCT02973789",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.novocure.com/novocure-announces-positive-topline-results-phase-3-panova-3-clinical-trial-tumor-treating-fields"
   },
   {
     "id": "IBRX_2023-05-11_Anktiva__N_803____BCG",
@@ -250,13 +259,14 @@
     "post_price": 2.79,
     "market_cap_mm": 6234.8,
     "catalyst_date": "2023-05-11",
-    "press_release_summary": "ImmunityBio, Inc. received a Complete Response Letter (CRL) from the FDA for Anktiva (N-803) + BCG for the treatment of BCG-unresponsive non\u2013muscle invasive bladder cancer with carcinoma in situ with or without papillary tumors. Trial: QUILT-3.032: A Multicenter Clinical Trial of Intravesical Bacillus Calmette-Guerin (BCG) in Combination With ALT-803 (N-803) in Patients With BCG Unresponsive High Grade Non-Muscle Invasive Bladder Cancer. (NCT: NCT03022825)",
+    "press_release_summary": "ImmunityBio, Inc. received a Complete Response Letter (CRL) from the FDA for Anktiva (N-803) + BCG for the treatment of BCG-unresponsive non–muscle invasive bladder cancer with carcinoma in situ with or without papillary tumors. Trial: QUILT-3.032: A Multicenter Clinical Trial of Intravesical Bacillus Calmette-Guerin (BCG) in Combination With ALT-803 (N-803) in Patients With BCG Unresponsive High Grade Non-Muscle Invasive Bladder Cancer. (NCT: NCT03022825)",
     "difficulty": "easy",
     "bta_type": "fda_rejection",
-    "bta_indication_detail": "BCG-unresponsive non\u2013muscle invasive bladder cancer with carcinoma in situ with or without papillary tumors",
+    "bta_indication_detail": "BCG-unresponsive non–muscle invasive bladder cancer with carcinoma in situ with or without papillary tumors",
     "bta_percent_change": -55.14,
     "bta_nct_id": "NCT03022825",
     "bta_sentiment": "negative",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.businesswire.com/news/home/20240424428572/en/"
   }
 ]

@@ -17,7 +17,7 @@ export function buildSystemPrompt(scenarios: CatalystScenario[], customStrategy?
     .join("\n");
 
   const pressReleases = scenarios
-    .map((s) => `### ${s.ticker} — ${s.company}\n${s.press_release_summary}`)
+    .map((s) => `### ${s.ticker} — ${s.company}\n${s.press_release_summary}${s.press_release_url ? `\nSource: ${s.press_release_url}` : ""}`)
     .join("\n\n");
 
   return `You are an expert biotech portfolio manager at a quantitative hedge fund. You manage a $100M portfolio focused on biotech catalyst events.
@@ -95,7 +95,7 @@ export function buildCatalystPrompt(
 ${scenario.reported_orr ? `**Reported ORR**: ${scenario.reported_orr}%` : ""}${scenario.reported_median_pfs ? ` | **mPFS**: ${scenario.reported_median_pfs}mo` : ""}${scenario.reported_median_os ? ` | **mOS**: ${scenario.reported_median_os}mo` : ""}
 
 ### Press Release
-${scenario.press_release_summary}
+${scenario.press_release_summary}${scenario.press_release_url ? `\n**Source**: ${scenario.press_release_url}` : ""}
 
 ## Your Portfolio
 - **Cash**: $${(portfolio.cash / 1e6).toFixed(1)}M of $${(portfolio.starting_cash / 1e6).toFixed(0)}M

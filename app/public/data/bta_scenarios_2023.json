@@ -16,14 +16,15 @@
     "post_price": 118.81,
     "market_cap_mm": 1325.9,
     "catalyst_date": "2023-01-05",
-    "press_release_summary": "NovoCure Limited announced positive results from its Phase 3 trial of Tumor Treating Fields (TTFields) + standard of care for the treatment of Metastatic non\u2011small cell lung cancer following platinum therapy. Trial: Effect of Tumor Treating Fields (TTFields) (150 kHz) Concurrent With Standard of Care Therapies for Treatment of Stage 4 Non-small Cell Lung Cancer (NSCLC) Following Platinum Failure (LUNAR). (NCT: NCT02973789)",
+    "press_release_summary": "NovoCure Limited announced positive results from its Phase 3 trial of Tumor Treating Fields (TTFields) + standard of care for the treatment of Metastatic non‑small cell lung cancer following platinum therapy. Trial: Effect of Tumor Treating Fields (TTFields) (150 kHz) Concurrent With Standard of Care Therapies for Treatment of Stage 4 Non-small Cell Lung Cancer (NSCLC) Following Platinum Failure (LUNAR). (NCT: NCT02973789)",
     "difficulty": "easy",
     "bta_type": "topline_positive",
-    "bta_indication_detail": "Metastatic non\u2011small cell lung cancer following platinum therapy",
+    "bta_indication_detail": "Metastatic non‑small cell lung cancer following platinum therapy",
     "bta_percent_change": 68.45,
     "bta_nct_id": "NCT02973789",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.novocure.com/novocure-announces-positive-topline-results-phase-3-panova-3-clinical-trial-tumor-treating-fields"
   },
   {
     "id": "AZN_2023-01-09_Airsupra__albuterol_budesonide",
@@ -49,7 +50,8 @@
     "bta_percent_change": -0.01,
     "bta_nct_id": "NCT03769090",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_all_indications"
+    "bta_dataset": "expansion_all_indications",
+    "press_release_url": "https://www.astrazeneca.com/investor-relations/results-and-presentations.html"
   },
   {
     "id": "ZYME_2023-01-12_Zanidatamab__HER2_bispecific_",
@@ -75,7 +77,8 @@
     "bta_percent_change": 5.22,
     "bta_nct_id": "NCT04224272",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://investor.jazzpharma.com/news-releases/news-release-details/jazz-pharmaceuticals-presents-updated-phase-2-data-zanidatamab/"
   },
   {
     "id": "LLY_2023-01-19_Donanemab",
@@ -94,14 +97,15 @@
     "post_price": 342.84,
     "market_cap_mm": 992485.2,
     "catalyst_date": "2023-01-19",
-    "press_release_summary": "Eli Lilly and Company received a Complete Response Letter (CRL) from the FDA for Donanemab for the treatment of Early symptomatic Alzheimer\u2019s disease (accelerated approval filing). Trial: A Study of LY3002813 in Participants With Early Symptomatic Alzheimer's Disease (TRAILBLAZER-ALZ). (NCT: NCT03367403)",
+    "press_release_summary": "Eli Lilly and Company received a Complete Response Letter (CRL) from the FDA for Donanemab for the treatment of Early symptomatic Alzheimer’s disease (accelerated approval filing). Trial: A Study of LY3002813 in Participants With Early Symptomatic Alzheimer's Disease (TRAILBLAZER-ALZ). (NCT: NCT03367403)",
     "difficulty": "hard",
     "bta_type": "fda_rejection",
-    "bta_indication_detail": "Early symptomatic Alzheimer\u2019s disease (accelerated approval filing)",
+    "bta_indication_detail": "Early symptomatic Alzheimer’s disease (accelerated approval filing)",
     "bta_percent_change": -0.26,
     "bta_nct_id": "NCT03367403",
     "bta_sentiment": "negative",
-    "bta_dataset": "expansion_indications_v1_alzheimers_cns"
+    "bta_dataset": "expansion_indications_v1_alzheimers_cns",
+    "press_release_url": "https://investor.lilly.com/news-releases/news-release-details/results-lillys-landmark-phase-3-trial-donanemab-presented"
   },
   {
     "id": "GSK_2023-02-01_Jesduvroq__daprodustat_",
@@ -127,7 +131,8 @@
     "bta_percent_change": 0.65,
     "bta_nct_id": "NCT02879305",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_all_indications"
+    "bta_dataset": "expansion_all_indications",
+    "press_release_url": "https://www.gsk.com/en-gb/media/press-releases/jesduvroq-daprodustat-approved-by-us-fda-for-anaemia-of-chronic-kidney-disease-in-adults-on-dialysis/"
   },
   {
     "id": "GILD_2023-02-03_Trodelvy",
@@ -153,7 +158,8 @@
     "bta_percent_change": -0.18,
     "bta_nct_id": "NCT03901339",
     "bta_sentiment": "positive",
-    "bta_dataset": "training"
+    "bta_dataset": "training",
+    "press_release_url": "https://www.bing.com/aclick?ld=e8AnvaDl_VfFg9_9HYpnEhqTVUCUwenh5zCUFhnmmd0_niYV2uEpZY1JDRxb1I5gFPrt0XLvIB49Rb43x4w3sVIIIyc3soZVh3Tyk7gOsZLbDjM2X5tuozWO5UOaMOFnc57iIf9kdHrHUtX--WdibAKixVE3t0zhhFeksBUTIQy6k6KvE42IQSO-omb-ZVp9_NdGgm24Uui-OwOpOguIA6giKlbq8&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4MDk5NDMzMDc1MiUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwNzc5NjkxODA3OCUyNmRzX2FfY2lkJTNkODQ5ODM0NjMxJTI2ZHNfYV9jYWlkJTNkMTcwNzkwMTY3OTYlMjZkc19hX2FnaWQlM2QxMzY2Mjc3NjQ5MTIlMjZkc19hX2xpZCUzZGt3ZC0xNjUzNDE1MTE1MTYwJTI2JTI2ZHNfZV9hZGlkJTNkNzY2OTExMzYzMzI0MDQlMjZkc19lX3RhcmdldF9pZCUzZGt3ZC03NjY5MTM0NjM4NjUxMiUzYWxvYy0xOTAlMjYlMjZkc19lX25ldHdvcmslM2RvJTI2ZHNfdXJsX3YlM2QyJTI2ZHNfZGVzdF91cmwlM2RodHRwcyUzYSUyZiUyZnd3dy50cm9kZWx2eWhjcC5jb20lM2Z1dG1fc291cmNlJTNkNjIxNTYyNCUyNnV0bV9tZWRpdW0lM2RzZWFyY2glMjZ1dG1fY29udGVudCUzZDQyNTgxNjQwMCUyNTNCMTIyNzA1NTIzMjYyMjAwMiUyNTNCa3dkLTc2NjkxMzQ2Mzg2NTEyJTNhbG9jLTE5MCUyNmdjbGlkJTNkM2NiMzIwNGQ4YTI2MWExOWJlMzg0OWVlNmI3OGEzNDklMjZnY2xzcmMlM2QzcC5kcyUyNiUyNm1zY2xraWQlM2QzY2IzMjA0ZDhhMjYxYTE5YmUzODQ5ZWU2Yjc4YTM0OQ&rlid=3cb3204d8a261a19be3849ee6b78a349"
   },
   {
     "id": "AKRO_2023-02-06_Efruxifermin_FH",
@@ -179,7 +185,8 @@
     "bta_percent_change": -2.48,
     "bta_nct_id": "NCT04767529",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://en.wikipedia.org/wiki/Efruxifermin"
   },
   {
     "id": "PHVS_2023-02-13_PHVS-416",
@@ -205,7 +212,8 @@
     "bta_percent_change": -5.06,
     "bta_nct_id": "NCT04618211",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://ir.pharvaris.com/news-releases/news-release-details/pharvaris-announces-positive-top-line-phase-2-data-rapide-1"
   },
   {
     "id": "APLS_2023-02-17_Syfovre",
@@ -231,7 +239,8 @@
     "bta_percent_change": 5.94,
     "bta_nct_id": "NCT03525600",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://investors.apellis.com/news-releases/news-release-details/apellis-pharmaceuticals-reports-fourth-quarter-and-full-year-7"
   },
   {
     "id": "TVTX_2023-02-17_Sparsentan_kidney",
@@ -257,7 +266,8 @@
     "bta_percent_change": -13.95,
     "bta_nct_id": "NCT03762850",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://ir.travere.com/press-releases/news-details/2023/Travere-Therapeutics-Announces-Topline-Results-from-Two-Year-Primary-Efficacy-Endpoint-in-Pivotal-Phase-3-DUPLEX-Study-of-Sparsentan-in-Focal-Segmental-Glomerulosclerosis-05-01-2023/default.aspx"
   },
   {
     "id": "NVCR_2023-02-23_Tumor_Treating_Fields__TTField",
@@ -283,7 +293,8 @@
     "bta_percent_change": -4.54,
     "bta_nct_id": "NCT02973789",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.novocure.com/novocure-announces-positive-topline-results-phase-3-panova-3-clinical-trial-tumor-treating-fields"
   },
   {
     "id": "VIRX_2023-02-28_Nanatinostat___valganciclovir",
@@ -309,7 +320,8 @@
     "bta_percent_change": 1.8,
     "bta_nct_id": "NCT05166577",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://finance.yahoo.com/news/viracta-therapeutics-reports-second-quarter-120000098.html"
   },
   {
     "id": "ACAD_2023-03-10_Daybue__trofinetide_",
@@ -318,7 +330,7 @@
     "disease": "Alzheimer's/CNS",
     "line": "any",
     "phase": "Phase 3",
-    "trial_name": "Study of Trofinetide for the Treatment of Girls and Women With Rett Syndrome (LAVENDER\u2122)",
+    "trial_name": "Study of Trofinetide for the Treatment of Girls and Women With Rett Syndrome (LAVENDER™)",
     "drug_name": "Daybue (trofinetide)",
     "mechanism": "",
     "reported_orr": 0,
@@ -328,14 +340,15 @@
     "post_price": 20.37,
     "market_cap_mm": 4099.3,
     "catalyst_date": "2023-03-10",
-    "press_release_summary": "Acadia Pharmaceuticals the FDA has approved Daybue (trofinetide) for the treatment of Rett syndrome. Trial: Study of Trofinetide for the Treatment of Girls and Women With Rett Syndrome (LAVENDER\u2122). (NCT: NCT04181723)",
+    "press_release_summary": "Acadia Pharmaceuticals the FDA has approved Daybue (trofinetide) for the treatment of Rett syndrome. Trial: Study of Trofinetide for the Treatment of Girls and Women With Rett Syndrome (LAVENDER™). (NCT: NCT04181723)",
     "difficulty": "hard",
     "bta_type": "fda_approval",
     "bta_indication_detail": "Rett syndrome",
     "bta_percent_change": -0.68,
     "bta_nct_id": "NCT04181723",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_indications_v1_alzheimers_cns"
+    "bta_dataset": "expansion_indications_v1_alzheimers_cns",
+    "press_release_url": "https://acadia.com/en-us/media/news-releases/nature-medicine-publishes-results-pivotal-phase-3-lavendertm"
   },
   {
     "id": "ACAD_2023-03-13_DAYBUE",
@@ -344,7 +357,7 @@
     "disease": "Neurology",
     "line": "any",
     "phase": "Phase 3",
-    "trial_name": "Study of Trofinetide for the Treatment of Girls and Women With Rett Syndrome (LAVENDER\u2122)",
+    "trial_name": "Study of Trofinetide for the Treatment of Girls and Women With Rett Syndrome (LAVENDER™)",
     "drug_name": "DAYBUE (trofinetide)",
     "mechanism": "",
     "reported_orr": 0,
@@ -354,14 +367,15 @@
     "post_price": 19.41,
     "market_cap_mm": 3283.8,
     "catalyst_date": "2023-03-13",
-    "press_release_summary": "Acadia Pharmaceuticals Inc. the FDA has approved DAYBUE (trofinetide) for the treatment of Rett Syndrome. Trial: Study of Trofinetide for the Treatment of Girls and Women With Rett Syndrome (LAVENDER\u2122). (NCT: NCT04181723)",
+    "press_release_summary": "Acadia Pharmaceuticals Inc. the FDA has approved DAYBUE (trofinetide) for the treatment of Rett Syndrome. Trial: Study of Trofinetide for the Treatment of Girls and Women With Rett Syndrome (LAVENDER™). (NCT: NCT04181723)",
     "difficulty": "hard",
     "bta_type": "fda_approval",
     "bta_indication_detail": "Rett Syndrome",
     "bta_percent_change": -3.29,
     "bta_nct_id": "NCT04181723",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://www.businesswire.com/news/home/20251211720018/en/Acadia-Pharmaceuticals-Announces-FDA-Approval-of-DAYBUE-STIX-trofinetide-for-Oral-Solution-a-New-Powder-Formulation-of-Trofinetide-for-the-Treatment-of-Rett-Syndrome"
   },
   {
     "id": "CABA_2023-03-13_Cabaletta",
@@ -387,7 +401,8 @@
     "bta_percent_change": 5.9,
     "bta_nct_id": "NCT06154252",
     "bta_sentiment": "negative",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://www.cabalettabio.com/investors/news-events/press-releases/detail/108/cabaletta-bio-reports-fourth-quarter-and-full-year-2023"
   },
   {
     "id": "CABA_2023-03-13_Cabaletta_hold",
@@ -413,7 +428,8 @@
     "bta_percent_change": 5.9,
     "bta_nct_id": "NCT06154252",
     "bta_sentiment": "negative",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://www.cabalettabio.com/investors/news-events/press-releases/detail/108/cabaletta-bio-reports-fourth-quarter-and-full-year-2023"
   },
   {
     "id": "ATNM_2023-03-13_Iomab_B",
@@ -439,7 +455,8 @@
     "bta_percent_change": 4.82,
     "bta_nct_id": "NCT02665065",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.prnewswire.com/news-releases/actinium-announces-iomab-b-produces-high-response-rates-and-significant-improvement-in-overall-survival-in-relapsed-refractory-aml-patients-with-active-disease-overcoming-tp53-mutation-302011016.html"
   },
   {
     "id": "ATNM_2023-03-15_Iomab_B__I_131_apamistamab_",
@@ -465,7 +482,8 @@
     "bta_percent_change": -2.61,
     "bta_nct_id": "NCT02665065",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.actiniumpharma.com/product-pipeline/iomab-b"
   },
   {
     "id": "TAK_2023-03-24_mobocertinib__Exkivity_",
@@ -484,14 +502,15 @@
     "post_price": 15.32,
     "market_cap_mm": 55143.7,
     "catalyst_date": "2023-03-24",
-    "press_release_summary": "Takeda Pharmaceutical Company Limited announced that its Phase 3 trial of mobocertinib (Exkivity) did not meet its primary endpoint for the treatment of First-line EGFR exon 20 insertion\u2013positive metastatic NSCLC (EXCLAIM-2). Trial: TAK-788 as First-Line Treatment Versus Platinum-Based Chemotherapy for Non-Small Cell Lung Cancer (NSCLC) With EGFR Exon 20 Insertion Mutations. (NCT: NCT04129502)",
+    "press_release_summary": "Takeda Pharmaceutical Company Limited announced that its Phase 3 trial of mobocertinib (Exkivity) did not meet its primary endpoint for the treatment of First-line EGFR exon 20 insertion–positive metastatic NSCLC (EXCLAIM-2). Trial: TAK-788 as First-Line Treatment Versus Platinum-Based Chemotherapy for Non-Small Cell Lung Cancer (NSCLC) With EGFR Exon 20 Insertion Mutations. (NCT: NCT04129502)",
     "difficulty": "hard",
     "bta_type": "phase3_negative",
-    "bta_indication_detail": "First-line EGFR exon 20 insertion\u2013positive metastatic NSCLC (EXCLAIM-2)",
+    "bta_indication_detail": "First-line EGFR exon 20 insertion–positive metastatic NSCLC (EXCLAIM-2)",
     "bta_percent_change": 0.86,
     "bta_nct_id": "NCT04129502",
     "bta_sentiment": "negative",
-    "bta_dataset": "validation"
+    "bta_dataset": "validation",
+    "press_release_url": "https://www.takeda.com/newsroom/newsreleases/2023/takeda-provides-update-on-exkivity-mobocertinib/"
   },
   {
     "id": "ABOS_2023-03-29_ACU193__anti_A__oligomer_mAb_",
@@ -501,7 +520,7 @@
     "line": "any",
     "phase": "Phase 1",
     "trial_name": "A Study to Evaluate the Safety, Tolerability, and Blood Levels of ACU193 in Participants With MCI or Mild AD",
-    "drug_name": "ACU193 (anti-A\u03b2 oligomer mAb)",
+    "drug_name": "ACU193 (anti-Aβ oligomer mAb)",
     "mechanism": "",
     "reported_orr": 0,
     "reported_median_pfs": null,
@@ -510,14 +529,15 @@
     "post_price": 4.07,
     "market_cap_mm": 148.4,
     "catalyst_date": "2023-03-29",
-    "press_release_summary": "Acumen Pharmaceuticals, Inc. announced positive results from its Phase 1 trial of ACU193 (anti-A\u03b2 oligomer mAb) for the treatment of Early Alzheimer\u2019s disease. Trial: A Study to Evaluate the Safety, Tolerability, and Blood Levels of ACU193 in Participants With MCI or Mild AD. (NCT: NCT04931459)",
+    "press_release_summary": "Acumen Pharmaceuticals, Inc. announced positive results from its Phase 1 trial of ACU193 (anti-Aβ oligomer mAb) for the treatment of Early Alzheimer’s disease. Trial: A Study to Evaluate the Safety, Tolerability, and Blood Levels of ACU193 in Participants With MCI or Mild AD. (NCT: NCT04931459)",
     "difficulty": "hard",
     "bta_type": "topline_positive",
-    "bta_indication_detail": "Early Alzheimer\u2019s disease",
+    "bta_indication_detail": "Early Alzheimer’s disease",
     "bta_percent_change": 1.5,
     "bta_nct_id": "NCT04931459",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_indications_v1_alzheimers_cns"
+    "bta_dataset": "expansion_indications_v1_alzheimers_cns",
+    "press_release_url": "https://investors.acumenpharm.com/news-releases/news-release-details/acumen-pharmaceuticals-reports-second-quarter-2023-financial/"
   },
   {
     "id": "PFE_2023-04-03_BRAFTOVI__encorafenib____Erbit",
@@ -536,14 +556,15 @@
     "post_price": 34.5,
     "market_cap_mm": 146520.7,
     "catalyst_date": "2023-04-03",
-    "press_release_summary": "Pfizer Inc. the FDA has approved BRAFTOVI (encorafenib) + Erbitux (cetuximab) for the treatment of BRAF V600E\u2013mutated metastatic colorectal cancer. Trial: A Study of Encorafenib Plus Cetuximab With or Without Chemotherapy in People With Previously Untreated Metastatic Colorectal Cancer. (NCT: NCT04607421)",
+    "press_release_summary": "Pfizer Inc. the FDA has approved BRAFTOVI (encorafenib) + Erbitux (cetuximab) for the treatment of BRAF V600E–mutated metastatic colorectal cancer. Trial: A Study of Encorafenib Plus Cetuximab With or Without Chemotherapy in People With Previously Untreated Metastatic Colorectal Cancer. (NCT: NCT04607421)",
     "difficulty": "hard",
     "bta_type": "fda_approval",
-    "bta_indication_detail": "BRAF V600E\u2013mutated metastatic colorectal cancer",
+    "bta_indication_detail": "BRAF V600E–mutated metastatic colorectal cancer",
     "bta_percent_change": 1.35,
     "bta_nct_id": "NCT04607421",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.barchart.com/story/news/251301/pfizers-braftovi-regimen-improves-progression-free-survival-in-metastatic-colorectal-cancer"
   },
   {
     "id": "RGEN_2023-04-19_Polivy",
@@ -569,7 +590,8 @@
     "bta_percent_change": 1.24,
     "bta_nct_id": "NCT03274492",
     "bta_sentiment": "positive",
-    "bta_dataset": "training"
+    "bta_dataset": "training",
+    "press_release_url": "https://www.bing.com/aclick?ld=e8255ZMm-g8d7fblg7SawmjDVUCUzMnPoMx3S-V_uRi_Jto4E6UXYRvjJur3MVGrUrQJtKTPH9Ag1A1dn6P5M0CF4-M14GeSDWh9TmXwgLWSV1trnY4CrXK17jO5w8BuIZS-pYohRZBmK1CmoGe9_ySdft2Iv0Noea6HyY48dcJ7GMLiMLfefd-Ta3yha6p3pH7vJ8JS655rXLzAymzw3Y2V_r5qc&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4MjA3NTk0NTA1NiUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwODkwMTEzMzE0OSUyNmRzX2FfY2lkJTNkNjY0NzUwMTIzNyUyNmRzX2FfY2FpZCUzZDIyNjA3ODMzNDM3JTI2ZHNfYV9hZ2lkJTNkMTc4OTIyNzU2NTgzJTI2ZHNfYV9saWQlM2Rrd2QtNzY0Mzg3ODc0NjUyJTI2JTI2ZHNfZV9hZGlkJTNkNzcxMDM0NjE1MzIzNDglMjZkc19lX3RhcmdldF9pZCUzZGt3ZC03NzEwMzcxNzA2NjYwNCUzYWxvYy0xOTAlMjYlMjZkc19lX25ldHdvcmslM2RvJTI2ZHNfdXJsX3YlM2QyJTI2ZHNfZGVzdF91cmwlM2RodHRwcyUzYSUyZiUyZnd3dy5wb2xpdnktaGNwLmNvbSUyZm5ld2x5LWRpYWdub3NlZCUyZnJjaHAlMmZlZmZpY2FjeSUyZnBvbGFyaXgtdHJpYWwuaHRtbCUzZmMlM2Rwb2wtMTg3MDkzZTUzZTAlMjZnY2xpZCUzZDliNTE3M2RhYjAzODE2N2UwNzZhMWE3OTUxYjZlMDgzJTI2Z2Nsc3JjJTNkM3AuZHMlMjYlMjZtc2Nsa2lkJTNkOWI1MTczZGFiMDM4MTY3ZTA3NmExYTc5NTFiNmUwODM&rlid=9b5173dab038167e076a1a7951b6e083"
   },
   {
     "id": "PRAX_2023-04-24_PRAX-114",
@@ -595,7 +617,8 @@
     "bta_percent_change": -4.5,
     "bta_nct_id": "NCT04969510",
     "bta_sentiment": "negative",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(22)00710-7/fulltext"
   },
   {
     "id": "ENLV_2023-04-24_Enlivex_cell",
@@ -621,12 +644,13 @@
     "bta_percent_change": -2.41,
     "bta_nct_id": "NCT04612413",
     "bta_sentiment": "negative",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://www.biospace.com/enlivex-announces-topline-results-of-its-phase-ii-trial-evaluating-allocetra-in-patients-with-sepsis"
   },
   {
     "id": "MCRB_2023-04-26_Vowst",
     "ticker": "MCRB",
-    "company": "Seres Therapeutics and Nestl\u00e9 Health Science",
+    "company": "Seres Therapeutics and Nestlé Health Science",
     "disease": "Gastroenterology",
     "line": "any",
     "phase": "Phase 3",
@@ -640,14 +664,15 @@
     "post_price": 128,
     "market_cap_mm": 1158.0,
     "catalyst_date": "2023-04-26",
-    "press_release_summary": "Seres Therapeutics and Nestl\u00e9 Health Science the FDA has approved VOWST (fecal microbiota spores, live-brpk) for the treatment of Clostridium Difficile Infection. Trial: ECOSPOR III - SER-109 Versus Placebo in the Treatment of Adults With Recurrent Clostridium Difficile Infection. (NCT: NCT03183128)",
+    "press_release_summary": "Seres Therapeutics and Nestlé Health Science the FDA has approved VOWST (fecal microbiota spores, live-brpk) for the treatment of Clostridium Difficile Infection. Trial: ECOSPOR III - SER-109 Versus Placebo in the Treatment of Adults With Recurrent Clostridium Difficile Infection. (NCT: NCT03183128)",
     "difficulty": "hard",
     "bta_type": "fda_approval",
     "bta_indication_detail": "Clostridium Difficile Infection",
     "bta_percent_change": 2.56,
     "bta_nct_id": "NCT03183128",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://www.businesswire.com/news/home/20230508005165/en/Seres-Therapeutics-and-Nestlé-Health-Science-Present-Results-from-ECOSPOR-IV-Phase-3-Study-of-VOWST™-a-Microbiota-Based-Oral-Therapeutic-for-Prevention-of-Recurrence-of-C.-Difficile-Infection-at-the-Digestive-Disease-Week-DDW-Annual-Meeting"
   },
   {
     "id": "NRSN_2023-05-01_PrimeC__fixed_dose_combination",
@@ -673,7 +698,8 @@
     "bta_percent_change": 3.47,
     "bta_nct_id": "NCT05357950",
     "bta_sentiment": "negative",
-    "bta_dataset": "expansion_indications_v1_alzheimers_cns"
+    "bta_dataset": "expansion_indications_v1_alzheimers_cns",
+    "press_release_url": "https://neurosense.investorroom.com/2023-12-05-NeuroSenses-Phase-2b-ALS-Trial-Achieves-Primary-Safety-and-Tolerability-Secondary-Clinical-Efficacy-Endpoints"
   },
   {
     "id": "VRTX_2023-05-03_KALYDECO",
@@ -699,7 +725,8 @@
     "bta_percent_change": -0.84,
     "bta_nct_id": "NCT03277196",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://investors.vrtx.com/news-releases/news-release-details/vertex-reports-fourth-quarter-and-full-year-2024-financial"
   },
   {
     "id": "GSK_2023-05-03_Arexvy_RSV",
@@ -725,7 +752,8 @@
     "bta_percent_change": 0.12,
     "bta_nct_id": "NCT05590403",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://www.biospace.com/press-releases/gsk-presents-positive-data-for-arexvy-its-respiratory-syncytial-virus-rsv-vaccine-indicating-protection-over-three-rsv-seasons"
   },
   {
     "id": "LLY_2023-05-03_donanemab__LY3002813__Kisunla_",
@@ -751,7 +779,8 @@
     "bta_percent_change": 6.68,
     "bta_nct_id": "NCT05738486",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_indications_v1_alzheimers_cns"
+    "bta_dataset": "expansion_indications_v1_alzheimers_cns",
+    "press_release_url": "https://investor.lilly.com/news-releases/news-release-details/results-lillys-landmark-phase-3-trial-donanemab-presented"
   },
   {
     "id": "IBRX_2023-05-09_n_803__Anktiva__for_NMIBC",
@@ -770,14 +799,15 @@
     "post_price": 5.92,
     "market_cap_mm": 5993.5,
     "catalyst_date": "2023-05-09",
-    "press_release_summary": "ImmunityBio, Inc. received a Complete Response Letter (CRL) from the FDA for n-803 (Anktiva) for NMIBC for the treatment of BCG-unresponsive non\u2013muscle invasive bladder cancer (CIS). Trial: QUILT-3.032: A Multicenter Clinical Trial of Intravesical Bacillus Calmette-Guerin (BCG) in Combination With ALT-803 (N-803) in Patients With BCG Unresponsive High Grade Non-Muscle Invasive Bladder Cancer. (NCT: NCT03022825)",
+    "press_release_summary": "ImmunityBio, Inc. received a Complete Response Letter (CRL) from the FDA for n-803 (Anktiva) for NMIBC for the treatment of BCG-unresponsive non–muscle invasive bladder cancer (CIS). Trial: QUILT-3.032: A Multicenter Clinical Trial of Intravesical Bacillus Calmette-Guerin (BCG) in Combination With ALT-803 (N-803) in Patients With BCG Unresponsive High Grade Non-Muscle Invasive Bladder Cancer. (NCT: NCT03022825)",
     "difficulty": "hard",
     "bta_type": "fda_rejection",
-    "bta_indication_detail": "BCG-unresponsive non\u2013muscle invasive bladder cancer (CIS)",
+    "bta_indication_detail": "BCG-unresponsive non–muscle invasive bladder cancer (CIS)",
     "bta_percent_change": -7.64,
     "bta_nct_id": "NCT03022825",
     "bta_sentiment": "negative",
-    "bta_dataset": "validation"
+    "bta_dataset": "validation",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611023000063/ibrx-20230509.htm"
   },
   {
     "id": "PLX_2023-05-09_Elfabrio__pegunigalsidase_alfa",
@@ -803,7 +833,8 @@
     "bta_percent_change": -3.95,
     "bta_nct_id": "NCT02795676",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_all_indications"
+    "bta_dataset": "expansion_all_indications",
+    "press_release_url": "https://www.prnewswire.com/news-releases/protalix-biotherapeutics-reports-third-quarter-2023-financial-and-business-results-301978381.html"
   },
   {
     "id": "VKTX_2023-05-10_VK2809",
@@ -829,7 +860,8 @@
     "bta_percent_change": 1.07,
     "bta_nct_id": "NCT04173065",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_all_indications"
+    "bta_dataset": "expansion_all_indications",
+    "press_release_url": "https://ir.vikingtherapeutics.com/2023-05-16-Viking-Therapeutics-Announces-Positive-Top-Line-Results-from-Phase-2b-VOYAGE-Study-of-VK2809-in-Patients-with-Biopsy-Confirmed-Non-Alcoholic-Steatohepatitis-NASH"
   },
   {
     "id": "NXTC_2023-05-11_NC318__anti_Siglec_15_",
@@ -839,7 +871,7 @@
     "line": "any",
     "phase": "Phase 2",
     "trial_name": "A Safety and Tolerability Study of NC318 in Subjects With Advanced or Metastatic Solid Tumors",
-    "drug_name": "NC318 (anti\u2013Siglec-15)",
+    "drug_name": "NC318 (anti–Siglec-15)",
     "mechanism": "",
     "reported_orr": 0,
     "reported_median_pfs": null,
@@ -848,14 +880,15 @@
     "post_price": 21.36,
     "market_cap_mm": 39.2,
     "catalyst_date": "2023-05-11",
-    "press_release_summary": "NextCure, Inc. announced that its Phase 2 trial of NC318 (anti\u2013Siglec-15) did not meet its primary endpoint for the treatment of Advanced solid tumors including NSCLC (Phase 1/2 expansion). Trial: A Safety and Tolerability Study of NC318 in Subjects With Advanced or Metastatic Solid Tumors. (NCT: NCT03665285)",
+    "press_release_summary": "NextCure, Inc. announced that its Phase 2 trial of NC318 (anti–Siglec-15) did not meet its primary endpoint for the treatment of Advanced solid tumors including NSCLC (Phase 1/2 expansion). Trial: A Safety and Tolerability Study of NC318 in Subjects With Advanced or Metastatic Solid Tumors. (NCT: NCT03665285)",
     "difficulty": "hard",
     "bta_type": "phase2_negative",
     "bta_indication_detail": "Advanced solid tumors including NSCLC (Phase 1/2 expansion)",
     "bta_percent_change": 1.71,
     "bta_nct_id": "NCT03665285",
     "bta_sentiment": "negative",
-    "bta_dataset": "validation"
+    "bta_dataset": "validation",
+    "press_release_url": "https://www.globenewswire.com/news-release/2023/09/12/2741628/0/en/A-Phase-2-Study-of-Anti-Siglec-15-Antibody-NC318-in-Combination-with-Pembrolizumab-NCT04699123-Demonstrates-Clinical-Activity-in-Patients-with-Advanced-PD-1-Axis-Inhibitor-Refracto.html"
   },
   {
     "id": "IBRX_2023-05-11_Anktiva__N_803____BCG",
@@ -874,14 +907,15 @@
     "post_price": 2.79,
     "market_cap_mm": 6234.8,
     "catalyst_date": "2023-05-11",
-    "press_release_summary": "ImmunityBio, Inc. received a Complete Response Letter (CRL) from the FDA for Anktiva (N-803) + BCG for the treatment of BCG-unresponsive non\u2013muscle invasive bladder cancer with carcinoma in situ with or without papillary tumors. Trial: QUILT-3.032: A Multicenter Clinical Trial of Intravesical Bacillus Calmette-Guerin (BCG) in Combination With ALT-803 (N-803) in Patients With BCG Unresponsive High Grade Non-Muscle Invasive Bladder Cancer. (NCT: NCT03022825)",
+    "press_release_summary": "ImmunityBio, Inc. received a Complete Response Letter (CRL) from the FDA for Anktiva (N-803) + BCG for the treatment of BCG-unresponsive non–muscle invasive bladder cancer with carcinoma in situ with or without papillary tumors. Trial: QUILT-3.032: A Multicenter Clinical Trial of Intravesical Bacillus Calmette-Guerin (BCG) in Combination With ALT-803 (N-803) in Patients With BCG Unresponsive High Grade Non-Muscle Invasive Bladder Cancer. (NCT: NCT03022825)",
     "difficulty": "easy",
     "bta_type": "fda_rejection",
-    "bta_indication_detail": "BCG-unresponsive non\u2013muscle invasive bladder cancer with carcinoma in situ with or without papillary tumors",
+    "bta_indication_detail": "BCG-unresponsive non–muscle invasive bladder cancer with carcinoma in situ with or without papillary tumors",
     "bta_percent_change": -55.14,
     "bta_nct_id": "NCT03022825",
     "bta_sentiment": "negative",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.businesswire.com/news/home/20240424428572/en/"
   },
   {
     "id": "KRYS_2023-05-19_Vyjuvek__beremagene_geperpavec",
@@ -907,7 +941,8 @@
     "bta_percent_change": 9.85,
     "bta_nct_id": "NCT04491604",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_all_indications"
+    "bta_dataset": "expansion_all_indications",
+    "press_release_url": "https://ir.krystalbio.com/news-releases/news-release-details/krystal-biotech-announces-fda-approval-updated-vyjuvekr-label"
   },
   {
     "id": "NVS_2023-05-22_RYDAPT_(MIDOSTAURIN)",
@@ -933,7 +968,8 @@
     "bta_percent_change": -0.49,
     "bta_nct_id": "NCT03379727",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion"
+    "bta_dataset": "expansion",
+    "press_release_url": "https://www.novartis.com/news/media-releases/novartis-drug-rydapt-midostaurin-receives-eu-approval-newly-diagnosed-flt3-mutated-acute-myeloid-leukemia-aml-and-three-types-advanced-systemic-mastocytosis-sm"
   },
   {
     "id": "NRSN_2023-05-22_PrimeC__fixed_dose_combination",
@@ -959,7 +995,8 @@
     "bta_percent_change": -1.73,
     "bta_nct_id": "NCT05357950",
     "bta_sentiment": "negative",
-    "bta_dataset": "expansion_indications_v1_alzheimers_cns"
+    "bta_dataset": "expansion_indications_v1_alzheimers_cns",
+    "press_release_url": "https://neurosense.investorroom.com/2023-12-05-NeuroSenses-Phase-2b-ALS-Trial-Achieves-Primary-Safety-and-Tolerability-Secondary-Clinical-Efficacy-Endpoints"
   },
   {
     "id": "NVS_2023-05-24_Kisqali__ribociclib_",
@@ -985,7 +1022,8 @@
     "bta_percent_change": -0.22,
     "bta_nct_id": "NCT03701334",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.prnewswire.com/news-releases/novartis-kisqali-phase-iii-natalee-trial-meets-primary-endpoint-at-interim-analysis-demonstrating-clinically-meaningful-benefit-in-broad-population-of-patients-with-early-breast-cancer-301781616.html"
   },
   {
     "id": "BOLT_2023-05-25_BDC-1001",
@@ -1011,7 +1049,8 @@
     "bta_percent_change": -1.07,
     "bta_nct_id": "NCT04278144",
     "bta_sentiment": "positive",
-    "bta_dataset": "training"
+    "bta_dataset": "training",
+    "press_release_url": "https://www.biospace.com/bolt-biotherapeutics-enrolls-first-patient-in-phase-2-clinical-study-evaluating-bdc-1001-in-patients-with-her2-positive-breast-cancer-previously-treated-with-enhertu"
   },
   {
     "id": "PFE_2023-05-25_Paxlovid",
@@ -1037,7 +1076,8 @@
     "bta_percent_change": -1.75,
     "bta_nct_id": "NCT04960202",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://en.wikipedia.org/wiki/Pfizer"
   },
   {
     "id": "SNDX_2023-05-25_revumenib__SNDX_5613_",
@@ -1063,7 +1103,8 @@
     "bta_percent_change": -4.96,
     "bta_nct_id": "NCT04065399",
     "bta_sentiment": "positive",
-    "bta_dataset": "validation"
+    "bta_dataset": "validation",
+    "press_release_url": "https://ir.syndax.com/news-releases/news-release-details/syndax-announce-topline-results-pivotal-augment-101-trial"
   },
   {
     "id": "BDTX_2023-05-25_BDTX_1535",
@@ -1089,7 +1130,8 @@
     "bta_percent_change": -0.57,
     "bta_nct_id": "NCT05256290",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://investors.blackdiamondtherapeutics.com/news-releases/news-release-details/black-diamond-therapeutics-announces-initial-phase-2-data"
   },
   {
     "id": "BMY_2023-05-25_Reblozyl__luspatercept_",
@@ -1098,7 +1140,7 @@
     "disease": "Leukemia",
     "line": "1L",
     "phase": "Phase 3",
-    "trial_name": "A Study to Compare the Efficacy and Safety of Luspatercept (ACE-536) Versus Epoetin Alfa for the Treatment of Anemia Due to IPSS-R Very Low, Low, or Intermediate Risk Myelodysplastic Syndromes (MDS) Participants Who Require Red Blood Cell Transfusions and Are ESA Na\u00efve",
+    "trial_name": "A Study to Compare the Efficacy and Safety of Luspatercept (ACE-536) Versus Epoetin Alfa for the Treatment of Anemia Due to IPSS-R Very Low, Low, or Intermediate Risk Myelodysplastic Syndromes (MDS) Participants Who Require Red Blood Cell Transfusions and Are ESA Naïve",
     "drug_name": "Reblozyl (luspatercept)",
     "mechanism": "",
     "reported_orr": 0,
@@ -1108,14 +1150,15 @@
     "post_price": 56.77,
     "market_cap_mm": 117300.1,
     "catalyst_date": "2023-05-25",
-    "press_release_summary": "Bristol Myers Squibb Company announced positive results from its Phase 3 trial of Reblozyl (luspatercept) for the treatment of Lower-risk MDS, ESA-na\u00efve patients (COMMANDS). Trial: A Study to Compare the Efficacy and Safety of Luspatercept (ACE-536) Versus Epoetin Alfa for the Treatment of Anemia Due to IPSS-R Very Low, Low, or Intermediate Risk Myelodysplastic Syndromes (MDS) Participants Who Require Red Blood Cell Transfusions and Are ESA Na\u00efve. (NCT: NCT03682536)",
+    "press_release_summary": "Bristol Myers Squibb Company announced positive results from its Phase 3 trial of Reblozyl (luspatercept) for the treatment of Lower-risk MDS, ESA-naïve patients (COMMANDS). Trial: A Study to Compare the Efficacy and Safety of Luspatercept (ACE-536) Versus Epoetin Alfa for the Treatment of Anemia Due to IPSS-R Very Low, Low, or Intermediate Risk Myelodysplastic Syndromes (MDS) Participants Who Require Red Blood Cell Transfusions and Are ESA Naïve. (NCT: NCT03682536)",
     "difficulty": "hard",
     "bta_type": "topline_positive",
-    "bta_indication_detail": "Lower-risk MDS, ESA-na\u00efve patients (COMMANDS)",
+    "bta_indication_detail": "Lower-risk MDS, ESA-naïve patients (COMMANDS)",
     "bta_percent_change": -1.39,
     "bta_nct_id": "NCT03682536",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.fiercepharma.com/pharma/bristol-myers-squibbs-reblozyl-scores-top-line-treat-positive-results-phase-3-trial"
   },
   {
     "id": "INSM_2023-05-31_Amikacin_liposome_inhalation_s",
@@ -1141,7 +1184,8 @@
     "bta_percent_change": 1.82,
     "bta_nct_id": "NCT04677569",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_all_indications"
+    "bta_dataset": "expansion_all_indications",
+    "press_release_url": "https://investor.insmed.com/2023-09-05-INSMED-ANNOUNCES-POSITIVE-TOPLINE-RESULTS-FROM-PHASE-3-ARISE-STUDY-OF-ARIKAYCE-R-AMIKACIN-LIPOSOME-INHALATION-SUSPENSION-IN-PATIENTS-WITH-NTM-LUNG-DISEASE-CAUSED-BY-MAC"
   },
   {
     "id": "REPL_2023-06-01_RP1__oncolytic_HSV____nivoluma",
@@ -1167,7 +1211,8 @@
     "bta_percent_change": -2.69,
     "bta_nct_id": "NCT03767348",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://ir.replimune.com/news-releases/news-release-details/replimune-shares-initial-primary-analysis-results-cerpass"
   },
   {
     "id": "INAB_2023-06-02_INB_200__autologous_gamma_delt",
@@ -1176,7 +1221,7 @@
     "disease": "Glioma",
     "line": "1L",
     "phase": "Phase 2",
-    "trial_name": "A Phase 1b / 2 Drug Resistant Immunotherapy With Activated, Gene Modified Allogeneic or Autologous \u03b3\u03b4 T Cells (DeltEx) in Combination With Maintenance Temozolomide in Subjects With Recurrent or Newly Diagnosed Glioblastoma",
+    "trial_name": "A Phase 1b / 2 Drug Resistant Immunotherapy With Activated, Gene Modified Allogeneic or Autologous γδ T Cells (DeltEx) in Combination With Maintenance Temozolomide in Subjects With Recurrent or Newly Diagnosed Glioblastoma",
     "drug_name": "INB-200 (autologous gamma-delta T cells)",
     "mechanism": "",
     "reported_orr": 0,
@@ -1186,14 +1231,15 @@
     "post_price": 94.5,
     "market_cap_mm": 19.4,
     "catalyst_date": "2023-06-02",
-    "press_release_summary": "IN8bio, Inc. announced positive results from its Phase 2 trial of INB-200 (autologous gamma-delta T cells) for the treatment of Newly diagnosed glioblastoma in combination with temozolomide. Trial: A Phase 1b / 2 Drug Resistant Immunotherapy With Activated, Gene Modified Allogeneic or Autologous \u03b3\u03b4 T Cells (DeltEx) in Combination With Maintenance Temozolomide in Subjects With Recurrent or Newly Diagnosed Glioblastoma. (NCT: NCT05664243)",
+    "press_release_summary": "IN8bio, Inc. announced positive results from its Phase 2 trial of INB-200 (autologous gamma-delta T cells) for the treatment of Newly diagnosed glioblastoma in combination with temozolomide. Trial: A Phase 1b / 2 Drug Resistant Immunotherapy With Activated, Gene Modified Allogeneic or Autologous γδ T Cells (DeltEx) in Combination With Maintenance Temozolomide in Subjects With Recurrent or Newly Diagnosed Glioblastoma. (NCT: NCT05664243)",
     "difficulty": "hard",
     "bta_type": "topline_positive",
     "bta_indication_detail": "Newly diagnosed glioblastoma in combination with temozolomide",
     "bta_percent_change": 2.94,
     "bta_nct_id": "NCT05664243",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.globenewswire.com/pr/news-release/2023/01/05/2583522/0/en/IN8bio-Provides-INB-200-Clinical-Update-and-Outlines-2023-Pipeline-Goals.html"
   },
   {
     "id": "BCAB_2023-06-02_BA3011__CAB_AXL_ADC_",
@@ -1219,7 +1265,8 @@
     "bta_percent_change": 4.52,
     "bta_nct_id": "NCT04681131",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://finance.yahoo.com/news/bioatla-presented-phase-2-clinical-130000287.html?fr=sycsrp_catchall"
   },
   {
     "id": "AMGN_2023-06-03_Tarlatamab__AMG_757__DLL3_x_CD",
@@ -1245,7 +1292,8 @@
     "bta_percent_change": 1.75,
     "bta_nct_id": "NCT05060016",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.prnewswire.com/news-releases/amgen-presents-new-tarlatamab-data-in-small-cell-lung-cancer-301963139.html"
   },
   {
     "id": "IDYA_2023-06-03_Darovasertib__IDE196____crizot",
@@ -1264,14 +1312,15 @@
     "post_price": 24.39,
     "market_cap_mm": 3000.8,
     "catalyst_date": "2023-06-03",
-    "press_release_summary": "IDEAYA Biosciences, Inc. announced positive results from its Phase 3 trial of Darovasertib (IDE196) + crizotinib for the treatment of Metastatic uveal melanoma (GNAQ/GNA11\u2011mutant). Trial: IDE196 (Darovasertib) in Combination With Crizotinib as First-line Therapy in Metastatic Uveal Melanoma. (NCT: NCT05987332)",
+    "press_release_summary": "IDEAYA Biosciences, Inc. announced positive results from its Phase 3 trial of Darovasertib (IDE196) + crizotinib for the treatment of Metastatic uveal melanoma (GNAQ/GNA11‑mutant). Trial: IDE196 (Darovasertib) in Combination With Crizotinib as First-line Therapy in Metastatic Uveal Melanoma. (NCT: NCT05987332)",
     "difficulty": "hard",
     "bta_type": "phase2_positive",
-    "bta_indication_detail": "Metastatic uveal melanoma (GNAQ/GNA11\u2011mutant)",
+    "bta_indication_detail": "Metastatic uveal melanoma (GNAQ/GNA11‑mutant)",
     "bta_percent_change": -1.93,
     "bta_nct_id": "NCT05987332",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://ir.ideayabio.com/2025-12-11-IDEAYA-Biosciences-Completes-Targeted-Full-Enrollment-in-Randomized-Pivotal-Phase-2-3-Trial-OptimUM-02-of-Darovasertib-in-Combination-with-Crizotinib-in-First-line-HLA-A2-Negative-Metastatic-Uveal-Melanoma"
   },
   {
     "id": "GSK_2023-06-04_Blenrep_DREAMM-7",
@@ -1297,7 +1346,8 @@
     "bta_percent_change": 0.29,
     "bta_nct_id": "NCT04246047",
     "bta_sentiment": "positive",
-    "bta_dataset": "training"
+    "bta_dataset": "training",
+    "press_release_url": "https://www.gsk.com/en-gb/media/press-releases/dreamm-7-phase-iii-trial-shows-pfs-improvement-and-strong-os-trend-for-blenrep-combo-versus-soc-combo-in-multiple-myeloma/"
   },
   {
     "id": "ZYME_2023-06-04_Zanidatamab__ZW25_",
@@ -1323,7 +1373,8 @@
     "bta_percent_change": 3.11,
     "bta_nct_id": "NCT04466891",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://investor.jazzpharma.com/news-releases/news-release-details/jazz-pharmaceuticals-presents-updated-phase-2-data-zanidatamab/"
   },
   {
     "id": "IDYA_2023-06-05_Darovasertib__IDE196____crizot",
@@ -1349,7 +1400,8 @@
     "bta_percent_change": -1.93,
     "bta_nct_id": "NCT05987332",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.stocktitan.net/news/IDYA/ideaya-biosciences-inc-reports-third-quarter-2023-financial-results-9ndb73axldqd.html"
   },
   {
     "id": "STRO_2023-06-05_STRO_002__luveltamab_tazevibul",
@@ -1358,7 +1410,7 @@
     "disease": "Ovarian",
     "line": "any",
     "phase": "Phase 1",
-    "trial_name": "Study of STRO-002, an Anti-Folate Receptor Alpha (FolR\u03b1) Antibody Drug Conjugate in Ovarian & Endometrial Cancers",
+    "trial_name": "Study of STRO-002, an Anti-Folate Receptor Alpha (FolRα) Antibody Drug Conjugate in Ovarian & Endometrial Cancers",
     "drug_name": "STRO-002 (luveltamab tazevibulin)",
     "mechanism": "",
     "reported_orr": 0,
@@ -1368,14 +1420,15 @@
     "post_price": 49.9,
     "market_cap_mm": 126.3,
     "catalyst_date": "2023-06-05",
-    "press_release_summary": "Sutro Biopharma, Inc. announced positive results from its Phase 1 trial of STRO-002 (luveltamab tazevibulin) for the treatment of Platinum-resistant epithelial ovarian cancer. Trial: Study of STRO-002, an Anti-Folate Receptor Alpha (FolR\u03b1) Antibody Drug Conjugate in Ovarian & Endometrial Cancers. (NCT: NCT03748186)",
+    "press_release_summary": "Sutro Biopharma, Inc. announced positive results from its Phase 1 trial of STRO-002 (luveltamab tazevibulin) for the treatment of Platinum-resistant epithelial ovarian cancer. Trial: Study of STRO-002, an Anti-Folate Receptor Alpha (FolRα) Antibody Drug Conjugate in Ovarian & Endometrial Cancers. (NCT: NCT03748186)",
     "difficulty": "hard",
     "bta_type": "topline_positive",
     "bta_indication_detail": "Platinum-resistant epithelial ovarian cancer",
     "bta_percent_change": 5.72,
     "bta_nct_id": "NCT03748186",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.prnewswire.com/news-releases/sutro-biopharma-announces-encouraging-interim-data-on-stro-002-phase-1-dose-escalation-study-for-patients-with-ovarian-cancer-301186160.html"
   },
   {
     "id": "PMVP_2023-06-05_PC14586__rezatapopt_",
@@ -1401,7 +1454,8 @@
     "bta_percent_change": -1.22,
     "bta_nct_id": "NCT04585750",
     "bta_sentiment": "negative",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://ir.pmvpharma.com/news-releases/news-release-details/pmv-pharmaceuticals-updated-pc14586-phase-1-data-demonstrated"
   },
   {
     "id": "JNJ_2023-06-05_Carvykti__ciltacabtagene_autol",
@@ -1427,7 +1481,8 @@
     "bta_percent_change": 0.86,
     "bta_nct_id": "NCT04181827",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.prnewswire.com/news-releases/treatment-with-carvykti-ciltacabtagene-autoleucel-resulted-in-clinically-meaningful-improvements-in-health-related-quality-of-life-and-reductions-in-disease-specific-symptoms-in-patients-with-earlier-line-multiple-myeloma-302011900.html"
   },
   {
     "id": "NVS_2023-06-08_Asciminib__SCEMBLIX_",
@@ -1446,14 +1501,15 @@
     "post_price": 93.5,
     "market_cap_mm": 287550.2,
     "catalyst_date": "2023-06-08",
-    "press_release_summary": "Novartis AG announced positive results from its Phase 3 trial of Asciminib (SCEMBLIX) for the treatment of Newly diagnosed Philadelphia chromosome\u2013positive chronic myeloid leukemia (Ph+ CML). Trial: A Study of Oral Asciminib Versus Other TKIs in Adult Patients With Newly Diagnosed Ph+ CML-CP. (NCT: NCT04971226)",
+    "press_release_summary": "Novartis AG announced positive results from its Phase 3 trial of Asciminib (SCEMBLIX) for the treatment of Newly diagnosed Philadelphia chromosome–positive chronic myeloid leukemia (Ph+ CML). Trial: A Study of Oral Asciminib Versus Other TKIs in Adult Patients With Newly Diagnosed Ph+ CML-CP. (NCT: NCT04971226)",
     "difficulty": "hard",
     "bta_type": "phase3_positive",
-    "bta_indication_detail": "Newly diagnosed Philadelphia chromosome\u2013positive chronic myeloid leukemia (Ph+ CML)",
+    "bta_indication_detail": "Newly diagnosed Philadelphia chromosome–positive chronic myeloid leukemia (Ph+ CML)",
     "bta_percent_change": 2.18,
     "bta_nct_id": "NCT04971226",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.bing.com/aclick?ld=e8agzI0HfFQoqDzmShXydzxTVUCUyr4aS0cuVq7XvlCYSU0ViSAj0DkBnlIEsbe92b_wnQb_QTm8119C4nDKHotA8DiQFnwe4tAwckUO6lPVWHqrqST__3ugWFW2AAM4h5ztmapdEdiEudB-a3ZBepGJgtMUX8GQZ-tmC0-UWc_qTz4VsgDed_Sz0kuw7lVoDWKDGMwDCfKl6fZRW_De5kYVUBeVA&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4MDc1NjUyODAwOSUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwODc3MzM3MjIzNyUyNmRzX2FfY2lkJTNkODAyMjM2NjA0JTI2ZHNfYV9jYWlkJTNkMjE3MTI0MjA1MzAlMjZkc19hX2FnaWQlM2QxNjg2NTgzMDgxMzglMjZkc19hX2xpZCUzZGt3ZC03NjM3NzkwNjI1MjYlMjYlMjZkc19lX2FkaWQlM2Q4MTIyNjU1ODQxMjMxMiUyNmRzX2VfdGFyZ2V0X2lkJTNka3dkLTgxMjI2NzU2MTI0NDM3JTNhbG9jLTE5MCUyNiUyNmRzX2VfbmV0d29yayUzZG8lMjZkc191cmxfdiUzZDIlMjZkc19kZXN0X3VybCUzZGh0dHBzJTNhJTJmJTJmdXMuc2NlbWJsaXguY29tJTJmYWJvdXQtc2NlbWJsaXglMmZzdGFydGluZy1vbi1zY2VtYmxpeCUzZnNpdGUlM2RGQS0xMTQ5NDE3Ny1GQS0xMTIxMDUwMEJLMTAxNDMxJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWxyJTNkRkEtMTE0OTQxNzctRkEtMTEyMTA1MDAlMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkYmluZ19icmFuZGVkX3NjZW1ibGl4LWR0Yy1icmFuZGVkLXBocmFzZS1mYS0xMTQ5NDE3Ny1mYS0xMTIxMDUwMCUyNTNCcyUyNTNCcGglMjUzQmJyJTI1M0JvbmMlMjUzQmR0YyUyNTNCYnJfc2VwLTIwMjUlMjZ1dG1fY29udGVudCUzZHNieF9jaHJvbmljLW15ZWxvaWQtbGV1a2VtaWFfZGVmYXVsdF9uMl9lZmZpY2FjeSUyNnV0bV90ZXJtJTNkYXNjaW1pbmliJTI1MjBjbGluaWNhbCUyNTIwdHJpYWxzJTI2Z2NsaWQlM2RkODQ3OTJhNjA0NTMxZTIwNzgzN2ZiMDVlNWJjMmEyYyUyNmdjbHNyYyUzZDNwLmRzJTI2JTI2bXNjbGtpZCUzZGQ4NDc5MmE2MDQ1MzFlMjA3ODM3ZmIwNWU1YmMyYTJj&rlid=d84792a604531e207837fb05e5bc2a2c"
   },
   {
     "id": "RHHBY_2023-06-15_Columvi__glofitamab_gxbm__CD20",
@@ -1472,14 +1528,15 @@
     "post_price": 35.86,
     "market_cap_mm": 364425.5,
     "catalyst_date": "2023-06-15",
-    "press_release_summary": "Roche Holding AG the FDA has approved Columvi (glofitamab-gxbm; CD20 x CD3 bispecific) for the treatment of Relapsed/refractory diffuse large B-cell lymphoma after \u22652 prior lines. Trial: A Dose Escalation Study of Glofitamab (RO7082859) as a Single Agent and in Combination With Obinutuzumab, Administered After a Fixed, Single Pre-treatment Dose of Obinutuzumab in Participants With Relapsed/Refractory B-cell Non-hodgkin's Lymphoma. (NCT: NCT03075696)",
+    "press_release_summary": "Roche Holding AG the FDA has approved Columvi (glofitamab-gxbm; CD20 x CD3 bispecific) for the treatment of Relapsed/refractory diffuse large B-cell lymphoma after ≥2 prior lines. Trial: A Dose Escalation Study of Glofitamab (RO7082859) as a Single Agent and in Combination With Obinutuzumab, Administered After a Fixed, Single Pre-treatment Dose of Obinutuzumab in Participants With Relapsed/Refractory B-cell Non-hodgkin's Lymphoma. (NCT: NCT03075696)",
     "difficulty": "hard",
     "bta_type": "fda_approval",
-    "bta_indication_detail": "Relapsed/refractory diffuse large B-cell lymphoma after \u22652 prior lines",
+    "bta_indication_detail": "Relapsed/refractory diffuse large B-cell lymphoma after ≥2 prior lines",
     "bta_percent_change": 1.42,
     "bta_nct_id": "NCT03075696",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.roche.com/media/releases/med-cor-2023-12-11"
   },
   {
     "id": "SRPT_2023-06-22_Elevidys",
@@ -1505,7 +1562,8 @@
     "bta_percent_change": -2.39,
     "bta_nct_id": "NCT05096221",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://www.parentprojectmd.org/sarepta-therapeutics-announces-topline-results-from-phase-3-embark-study-of-elevidys-gene-therapy/"
   },
   {
     "id": "ACIU_2023-06-27_ACI-24.060",
@@ -1531,7 +1589,8 @@
     "bta_percent_change": 53.85,
     "bta_nct_id": "NCT05462106",
     "bta_sentiment": "negative",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://www.biospace.com/ac-immune-progress-update-on-phase-2-active-immunotherapy-clinical-pipeline-for-alzheimer-s-and-parkinson-diseases"
   },
   {
     "id": "BTAI_2023-06-29_BXCL501__dexmedetomidine_subli",
@@ -1550,14 +1609,15 @@
     "post_price": 102.24,
     "market_cap_mm": 32.6,
     "catalyst_date": "2023-06-29",
-    "press_release_summary": "BioXcel Therapeutics, Inc. announced that its Phase 3 trial of BXCL501 (dexmedetomidine sublingual film) did not meet its primary endpoint for the treatment of Agitation associated with Alzheimer\u2019s disease dementia. Trial: Dexmedetomidine in the Treatment of Agitation Associated With Dementia (TRANQUILITY II). (NCT: NCT05271552)",
+    "press_release_summary": "BioXcel Therapeutics, Inc. announced that its Phase 3 trial of BXCL501 (dexmedetomidine sublingual film) did not meet its primary endpoint for the treatment of Agitation associated with Alzheimer’s disease dementia. Trial: Dexmedetomidine in the Treatment of Agitation Associated With Dementia (TRANQUILITY II). (NCT: NCT05271552)",
     "difficulty": "easy",
     "bta_type": "phase3_negative",
-    "bta_indication_detail": "Agitation associated with Alzheimer\u2019s disease dementia",
+    "bta_indication_detail": "Agitation associated with Alzheimer’s disease dementia",
     "bta_percent_change": -63.84,
     "bta_nct_id": "NCT05271552",
     "bta_sentiment": "negative",
-    "bta_dataset": "expansion_indications_v1_alzheimers_cns"
+    "bta_dataset": "expansion_indications_v1_alzheimers_cns",
+    "press_release_url": "https://ir.bioxceltherapeutics.com/news-releases/news-release-details/bioxcel-therapeutics-announces-serenity-home-pivotal-phase-3"
   },
   {
     "id": "BMRN_2023-06-29_Roctavian__valoctocogene_roxap",
@@ -1583,7 +1643,8 @@
     "bta_percent_change": -3.57,
     "bta_nct_id": "NCT03370913",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_all_indications"
+    "bta_dataset": "expansion_all_indications",
+    "press_release_url": "https://www.biospace.com/activist-investor-takes-1b-stake-in-biomarin-amid-ceo-change-disappointing-roctavian-sales"
   },
   {
     "id": "RIGL_2023-06-30_GAVRETO_(PRALSETINIB)",
@@ -1609,7 +1670,8 @@
     "bta_percent_change": 1.55,
     "bta_nct_id": "NCT03037385",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion"
+    "bta_dataset": "expansion",
+    "press_release_url": "https://finance.yahoo.com/news/iova-vs-rigl-small-cap-140200918.html"
   },
   {
     "id": "ALZN_2023-07-10_ALZ-801",
@@ -1635,7 +1697,8 @@
     "bta_percent_change": -2.7,
     "bta_nct_id": "NCT04770220",
     "bta_sentiment": "negative",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://www.businesswire.com/news/home/20260203941149/en/Alzheon-Reports-Plasma-Biomarker-Results-from-Phase-3-and-2-Studies-of-ValiltramiprosateALZ-801-Validating-Its-First-in-Class-Mechanism-of-Action-and-Underscoring-Benefits-in-Cognition-Function-and-Brain-Volume-Protection-in-Alzheimers-Patients"
   },
   {
     "id": "AGIO_2023-07-10_Pyrukynd_GI",
@@ -1661,7 +1724,8 @@
     "bta_percent_change": 0.34,
     "bta_nct_id": "NCT05031780",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://www.fiercepharma.com/pharma/agios-fda-its-pyrukynd-sickle-cell-disease-despite-mixed-phase-3-win-sending-shares-plunging"
   },
   {
     "id": "LLY_2023-07-17_Donanemab",
@@ -1687,7 +1751,8 @@
     "bta_percent_change": -0.51,
     "bta_nct_id": "NCT04437511",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://investor.lilly.com/news-releases/news-release-details/results-lillys-landmark-phase-3-trial-donanemab-presented"
   },
   {
     "id": "PLRX_2023-07-17_Plozasiran",
@@ -1713,7 +1778,8 @@
     "bta_percent_change": -1.44,
     "bta_nct_id": "NCT05089084",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://clinicaltrials.gov/study/NCT06347133"
   },
   {
     "id": "RIGL_2023-07-20_GAVRETO_(PRALSETINIB)",
@@ -1739,7 +1805,8 @@
     "bta_percent_change": 0,
     "bta_nct_id": "NCT03037385",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion"
+    "bta_dataset": "expansion",
+    "press_release_url": "https://www.bing.com/aclick?ld=e8AmrWsTGBdb29_9-WW7KDdDVUCUzSdN6vPnfRH68EFztor05t-j2ZpCGAcO8WGYbWEIZnuS9wuiOKLp6ts_Rn_5Hyob9aT1z1-8hVjVKZGAt_2g4HTH_b49HVcWIRM1vyxYQ8ZcrXaP7Nsb5zNcJww_lJfkD_GMXfI0FfPZ5SNl7AkpT8YJJAYt96k5c1h3e5emq_m_8UmfrrQOhfZ6H6RUMVVTw&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4MzA5MzI5OTA3MCUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwODk5MzA3MDY2MiUyNmRzX2FfY2lkJTNkNzkxNDI0NzA4MyUyNmRzX2FfY2FpZCUzZDIzNDEyMDk4NTk1JTI2ZHNfYV9hZ2lkJTNkMTk5NDkzMDQxMzg4JTI2ZHNfYV9saWQlM2Rrd2QtOTYxNTA4Njg1NTUzJTI2JTI2ZHNfZV9hZGlkJTNkODQwNDQzNjQ3MjcyMTIlMjZkc19lX3RhcmdldF9pZCUzZGt3ZC04NDA0NTI5MzU5NTU3NyUzYWxvYy0xOTAlMjYlMjZkc19lX25ldHdvcmslM2RvJTI2ZHNfdXJsX3YlM2QyJTI2ZHNfZGVzdF91cmwlM2RodHRwcyUzYSUyZiUyZmdhdnJldG8taGNwLmNvbSUzZnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV90ZXJtJTNkZ2F2cmV0byUyNTIwcHJhbHNldGluaWIlMjZ1dG1fY2FtcGFpZ24lM2RicmFuZGVkJTI2ZGV0YWlscm93aWQlM2RkMTY0MjMwJTI2Z2NsaWQlM2Q4YTY1NjVmNTU2NmUxOTgwMjgyMjBjNTZiNDYyNmM3ZSUyNmdjbHNyYyUzZDNwLmRzJTI2JTI2bXNjbGtpZCUzZDhhNjU2NWY1NTY2ZTE5ODAyODIyMGM1NmI0NjI2Yzdl&rlid=8a6565f5566e198028220c56b4626c7e"
   },
   {
     "id": "LLY_2023-07-27_tirzepatide",
@@ -1765,7 +1832,8 @@
     "bta_percent_change": 0.31,
     "bta_nct_id": "NCT04657016",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_all_indications"
+    "bta_dataset": "expansion_all_indications",
+    "press_release_url": "https://investor.lilly.com/news-releases/news-release-details/tirzepatide-demonstrated-significant-and-superior-weight-loss"
   },
   {
     "id": "JNJ_2023-08-02_Akeega__niraparib___abirateron",
@@ -1791,7 +1859,8 @@
     "bta_percent_change": 0.6,
     "bta_nct_id": "NCT03748641",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://chemanager-online.com/en/news/johnson-johnson-receives-two-cancer-drug-approvals"
   },
   {
     "id": "ACRS_2023-08-07_ATI-450",
@@ -1817,7 +1886,8 @@
     "bta_percent_change": -8.14,
     "bta_nct_id": "NCT05279417",
     "bta_sentiment": "negative",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://www.biospace.com/aclaris-therapeutics-announces-preliminary-topline-data-from-12-week-phase-2a-study-of-oral-zunsemetinib-ati-450-for-moderate-to-severe-hidradenitis-suppurativa"
   },
   {
     "id": "RIGL_2023-08-09_GAVRETO_(PRALSETINIB)",
@@ -1843,7 +1913,8 @@
     "bta_percent_change": 6.36,
     "bta_nct_id": "NCT03037385",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion"
+    "bta_dataset": "expansion",
+    "press_release_url": "https://www.bing.com/aclick?ld=e8uiN-8oiXNRsvo0R9XrglqTVUCUxoTYJwGKkM1BmSwumLMDTjFx1eGqURP5eIvfop28VVRE9YQkqiJ1pxyBI82APa4HIRtOJp2LR2Ybiq-838wm0mxm0EjfJBdh1sOG9BFz74z24dHuYvvRzpd8cPO0hCB2lXSPGBZ4mE_ca7V8FKxeQz6ALNKnKxBSmQQw5YpDw8jtuk7stTr9gqQOUphnrHjzg&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4MzA4MjU2MjQwNyUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwODk5MTQwMzY0MiUyNmRzX2FfY2lkJTNkNzkxNDQxOTc0MyUyNmRzX2FfY2FpZCUzZDIzNDEyMDQyNDIzJTI2ZHNfYV9hZ2lkJTNkMTkzNTQwNTI4NjgwJTI2ZHNfYV9saWQlM2Rrd2QtOTYxNTA4Njg1NTUzJTI2JTI2ZHNfZV9hZGlkJTNkODM2MzIwNDgwNDk5OTYlMjZkc19lX3RhcmdldF9pZCUzZGt3ZC04MzYzMjk3NDg4NzQxMyUzYWxvYy0xOTAlMjYlMjZkc19lX25ldHdvcmslM2RvJTI2ZHNfdXJsX3YlM2QyJTI2ZHNfZGVzdF91cmwlM2RodHRwcyUzYSUyZiUyZmdhdnJldG8uY29tJTNmZ2NsaWQlM2QxM2VjMTFlNjAxMmQxMTg5YmU1MDc4NDVlMzNhZThhYyUyNmdjbHNyYyUzZDNwLmRzJTI2JTI2bXNjbGtpZCUzZDEzZWMxMWU2MDEyZDExODliZTUwNzg0NWUzM2FlOGFjJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkR2F2cmV0b19EVENfQnJhbmRlZCUyNnV0bV90ZXJtJTNkZ2F2cmV0byUyNTIwcHJhbHNldGluaWIlMjZ1dG1fY29udGVudCUzZEJyYW5kZWQlMjUyMC0lMjUyMEdlbmVyYWw&rlid=13ec11e6012d1189be507845e33ae8ac"
   },
   {
     "id": "GRTX_2023-08-09_Avasopasem_manganese__GC4419_",
@@ -1869,7 +1940,8 @@
     "bta_percent_change": 6.16,
     "bta_nct_id": "NCT03689712",
     "bta_sentiment": "negative",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.biospace.com/galera-announces-results-of-phase-3-roman-trial-of-avasopasem-for-radiotherapy-induced-severe-oral-mucositis"
   },
   {
     "id": "DCTH_2023-08-14_melphalan_for_Hepzato_Kit__hep",
@@ -1895,7 +1967,8 @@
     "bta_percent_change": -1.27,
     "bta_nct_id": "NCT02678572",
     "bta_sentiment": "positive",
-    "bta_dataset": "validation"
+    "bta_dataset": "validation",
+    "press_release_url": "https://au.finance.yahoo.com/news/delcath-systems-provides-business-reports-120000526.html"
   },
   {
     "id": "FOLD_2023-08-17_ELFABRIO",
@@ -1921,7 +1994,8 @@
     "bta_percent_change": -1.08,
     "bta_nct_id": "NCT02795676",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://www.prnewswire.com/news-releases/chiesi-global-rare-diseases-announces-publication-of-results-from-phase-3-bright-study-of-elfabrio-pegunigalsidase-alfa-iwxj-in-fabry-disease-302287880.html"
   },
   {
     "id": "NBIX_2023-08-18_INGREZZA",
@@ -1947,7 +2021,8 @@
     "bta_percent_change": 2.66,
     "bta_nct_id": "NCT04102579",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://www.prnewswire.com/news-releases/neurocrine-biosciences-reports-third-quarter-2023-financial-results-and-raises-2023-ingrezza-sales-guidance-301972169.html"
   },
   {
     "id": "ABBV_2023-08-18_Skyrizi",
@@ -1973,7 +2048,8 @@
     "bta_percent_change": -0.1,
     "bta_nct_id": "NCT03398135",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://www.skyrizi.com/"
   },
   {
     "id": "AZN_2023-08-24_Datopotamab_deruxtecan__Dato_D",
@@ -1999,7 +2075,8 @@
     "bta_percent_change": -2.4,
     "bta_nct_id": "NCT04656652",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.bing.com/aclick?ld=e819b9Mprqag_vGuzmxBVDkjVUCUx5165WQTBv_OupA5BZj8_v01gpWrYIkJUajfzYVEFHJh39eoOjV8xVTvBVLSoBs6W8YFLzGzeY66UMmEHomhDJ31NVfKcZtwdu46ZGiD_ApkbrS4vLQU1wSSywaerfHOXjrre187lG8vpY-uvgdmtu3Jf2w9SntON---QLTIe4COoKBt-2uHRvdnSnWWXXtgA&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4MTgxNTMyMjk1MCUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwODg3Njk2MTMxNyUyNmRzX2FfY2lkJTNkNjg1MDI3NTQ4MCUyNmRzX2FfY2FpZCUzZDIyNDEzNzEzMjc3JTI2ZHNfYV9hZ2lkJTNkMTc4NzA2NDM0Mjk4JTI2ZHNfYV9saWQlM2Rrd2QtMTYzOTYzNjg3MzU5NSUyNiUyNmRzX2VfYWRpZCUzZDc3MTcyMTc2Njk4OTUwJTI2ZHNfZV90YXJnZXRfaWQlM2Rrd2QtNzcxNzI0MjM2MzI4MjYlM2Fsb2MtMTkwJTI2JTI2ZHNfZV9uZXR3b3JrJTNkbyUyNmRzX3VybF92JTNkMiUyNmRzX2Rlc3RfdXJsJTNkaHR0cHMlM2ElMmYlMmZkYXRyb3dheS5jb20lMmYlM2ZnY2xpZCUzZDJkNzhhMjg0ZTlmOTExYWZiNDdlY2IyNzBiZGU0MmRiJTI2Z2Nsc3JjJTNkM3AuZHMlMjYlMjZtc2Nsa2lkJTNkMmQ3OGEyODRlOWY5MTFhZmI0N2VjYjI3MGJkZTQyZGIlMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RjcGMlMjZ1dG1fY2FtcGFpZ24lM2QlMjU3Q0NOJTI1N0NEVENCJTI1N0NCUiUyNTdDQnJlYXN0JTI1N0NEQVQlMjU3Q0RTSUElMjU3Q0NvcmUlMjU3Q0JyYW5kZWQlMjUyMENvcmUlMjZ1dG1fdGVybSUzZGRhdG9wb3RhbWFiJTI1MjBkZXJ1eHRlY2FuJTI2dXRtX2NvbnRlbnQlM2RHZW5lcmljJTI1MjBBbG9uZSUyNTdDVFhUJTI1N0NOYXRpb25hbCUyNTdDQSUyNTNBQSUyNTdDMSUyNTdDUEg&rlid=2d78a284e9f911afb47ecb270bde42db"
   },
   {
     "id": "NVS_2023-09-09_Pluvicto__177Lu_PSMA_617_",
@@ -2025,7 +2102,8 @@
     "bta_percent_change": 0.92,
     "bta_nct_id": "NCT04689828",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.prnewswire.com/news-releases/novartis-pluvicto-shows-clinically-meaningful-and-highly-statistically-significant-rpfs-benefit-in-patients-with-psma-positive-metastatic-castration-resistant-prostate-cancer-in-the-pre-taxane-setting-301964619.html"
   },
   {
     "id": "BAYRY_2023-09-10_Nubeqa__darolutamide____ADT",
@@ -2051,7 +2129,8 @@
     "bta_percent_change": 2.45,
     "bta_nct_id": "NCT04736199",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.businesswire.com/news/home/20240716341886/en/Bayer-announces-positive-topline-results-for-NUBEQA®-darolutamide-from-Phase-III-trial-in-men-with-metastatic-hormone-sensitive-prostate-cancer-mHSPC"
   },
   {
     "id": "NUVL_2023-09-10_NVL_655",
@@ -2077,7 +2156,8 @@
     "bta_percent_change": 1.18,
     "bta_nct_id": "NCT05384626",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://alkpositive.org/blog/phase-ii-clinical-trial-nct05384626-by-nuvalent-inc-a-study-of-nvl-655-in-patients-with-advanced-nsclc-and-other-solid-tumors-harboring-alk-rearrangement-or-activating-alk-mutation-alkove-1/"
   },
   {
     "id": "MIRM_2023-09-11_Volixibat",
@@ -2103,7 +2183,8 @@
     "bta_percent_change": 2.29,
     "bta_nct_id": "NCT05050136",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://mirumpharma.com/our-science/pipeline/"
   },
   {
     "id": "MAPS_2023-09-14_MDMA_therapy",
@@ -2129,7 +2210,8 @@
     "bta_percent_change": 8.05,
     "bta_nct_id": "NCT04077437",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://www.prnewswire.com/news-releases/maps-pbc-announces-publication-of-results-from-confirmatory-phase-3-mapp2-trial-of-mdma-assisted-therapy-for-ptsd-in-nature-medicine-301927107.html"
   },
   {
     "id": "IPHA_2023-09-22_Monalizumab__IPH2201____cetuxi",
@@ -2155,7 +2237,8 @@
     "bta_percent_change": -0.37,
     "bta_nct_id": "NCT04590963",
     "bta_sentiment": "negative",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.innate-pharma.com/media/all-press-releases/first-patient-dosed-monalizumab-phase-3-lung-cancer-clinical-trial-triggers-50m-payment-astrazeneca"
   },
   {
     "id": "AGIO_2023-10-02_Mitapivat_beta-thal",
@@ -2181,7 +2264,8 @@
     "bta_percent_change": -2.1,
     "bta_nct_id": "NCT05031780",
     "bta_sentiment": "negative",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://investor.agios.com/news-releases/news-release-details/agios-announces-topline-results-rise-phase-3-trial-mitapivat"
   },
   {
     "id": "NVCR_2023-10-05_Tumor_Treating_Fields__TTField",
@@ -2207,7 +2291,8 @@
     "bta_percent_change": -2.57,
     "bta_nct_id": "NCT02973789",
     "bta_sentiment": "negative",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.bing.com/aclick?ld=e8ZHCuH-8NEQ8nfS5umZ5PEjVUCUykTNT5lQofGH8i3g5NS5bNaURMPGc4wkXKS0ZA9DtxMW_Zo6rpsl_2nLJfNxCHY3w7gxwXByfJINZXZa34jBg1BCPdRnUmuKQAmlv2oyaXS19r1Hzd7y3R2SEaJjXkktzLGSdQCmWQx_4iAIC0G8q6ZdcpPcJvPtW1s3UmkTv6Bcn9bPyAIlp-STwaFlnA9Ho&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4Mjc2MDkxNzc3MyUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwODk2MzgwMTkyMyUyNmRzX2FfY2lkJTNkNzcyMTM1MDIxOCUyNmRzX2FfY2FpZCUzZDIzMTQ3NTQ5MjQ2JTI2ZHNfYV9hZ2lkJTNkMTg5NjE3NzEyMTIwJTI2ZHNfYV9saWQlM2Rrd2QtOTQ2MzQ1MDE4NTM0JTI2JTI2ZHNfZV9hZGlkJTNkODQ1MjU1MDU3ODIzOTAlMjZkc19lX3RhcmdldF9pZCUzZGt3ZC04NDUyNjIyMTc5MzM1NyUzYWxvYy0xOTAlMjYlMjZkc19lX25ldHdvcmslM2RvJTI2ZHNfdXJsX3YlM2QyJTI2ZHNfZGVzdF91cmwlM2RodHRwcyUzYSUyZiUyZnd3dy5qZW1wZXJsaWhjcC5jb20lMmZyZWN1cnJlbnQtYWR2YW5jZWQtZG1tci1zb2xpZC10dW1vcnMlM2ZjYyUzZHBzX05WUkQ3UTJFMkoyMTM3NDE4JTI2bWNtJTNkMjQwMDE1JTI2Z2NsaWQlM2RiYjBkN2M3ZDZmYjcxODdhMmMyNTE1ZGU4ZGY2OTQ4OSUyNmdjbHNyYyUzZDNwLmRzJTI2JTI2bXNjbGtpZCUzZGJiMGQ3YzdkNmZiNzE4N2EyYzI1MTVkZThkZjY5NDg5&rlid=bb0d7c7d6fb7187a2c2515de8df69489"
   },
   {
     "id": "NVS_2023-10-11_Kesimpta__ofatumumab_",
@@ -2233,7 +2318,8 @@
     "bta_percent_change": 0.95,
     "bta_nct_id": "NCT03650114",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_indications_v1_alzheimers_cns"
+    "bta_dataset": "expansion_indications_v1_alzheimers_cns",
+    "press_release_url": "https://en.wikipedia.org/wiki/Novartis"
   },
   {
     "id": "SAVA_2023-10-12_Simufilam",
@@ -2259,7 +2345,8 @@
     "bta_percent_change": -4.83,
     "bta_nct_id": "NCT04388254",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_indications_v1_alzheimers_cns"
+    "bta_dataset": "expansion_indications_v1_alzheimers_cns",
+    "press_release_url": "https://en.wikipedia.org/wiki/Simufilam"
   },
   {
     "id": "NVCR_2023-10-16_Tumor_Treating_Fields__TTField",
@@ -2285,7 +2372,8 @@
     "bta_percent_change": 7.25,
     "bta_nct_id": "NCT03377491",
     "bta_sentiment": "negative",
-    "bta_dataset": "validation"
+    "bta_dataset": "validation",
+    "press_release_url": "https://www.biospace.com/novocure-s-tumor-treating-fields-therapy-fails-phase-iii-ovarian-cancer-trial"
   },
   {
     "id": "MRK_2023-10-16_Pembrolizumab__Keytruda____che",
@@ -2311,7 +2399,8 @@
     "bta_percent_change": 0.12,
     "bta_nct_id": "NCT03924895",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://en.wikipedia.org/wiki/Merck_&_Co."
   },
   {
     "id": "BMRN_2023-10-20_VOXZOGO",
@@ -2337,7 +2426,8 @@
     "bta_percent_change": -1.17,
     "bta_nct_id": "NCT03583697",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://readmagazine.com/industries/biotechnology/biomarin-announces-favorable-results-from-global-phase-2-study-of-voxzogo/"
   },
   {
     "id": "PMVP_2023-10-21_PC14586__rezatapopt__p53_Y220C",
@@ -2363,7 +2453,8 @@
     "bta_percent_change": -3.36,
     "bta_nct_id": "NCT04585750",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://ir.pmvpharma.com/news-releases/news-release-details/pmv-pharmaceuticals-updated-pc14586-phase-1-data-demonstrated"
   },
   {
     "id": "MRNA_2023-10-21_mRNA_4157__V940__individualize",
@@ -2373,7 +2464,7 @@
     "line": "1L",
     "phase": "Phase 2",
     "trial_name": "An Efficacy Study of Adjuvant Treatment With the Personalized Cancer Vaccine mRNA-4157 and Pembrolizumab in Participants With High-Risk Melanoma (KEYNOTE-942)",
-    "drug_name": "mRNA\u20114157 (V940) individualized neoantigen vaccine + pembrolizumab",
+    "drug_name": "mRNA‑4157 (V940) individualized neoantigen vaccine + pembrolizumab",
     "mechanism": "",
     "reported_orr": 0,
     "reported_median_pfs": null,
@@ -2382,14 +2473,15 @@
     "post_price": 78.64,
     "market_cap_mm": 16489.0,
     "catalyst_date": "2023-10-21",
-    "press_release_summary": "Moderna, Inc. announced positive results from its Phase 2 trial of mRNA\u20114157 (V940) individualized neoantigen vaccine + pembrolizumab for the treatment of Adjuvant treatment of resected high\u2011risk melanoma (stage III/IV). Trial: An Efficacy Study of Adjuvant Treatment With the Personalized Cancer Vaccine mRNA-4157 and Pembrolizumab in Participants With High-Risk Melanoma (KEYNOTE-942). (NCT: NCT03897881)",
+    "press_release_summary": "Moderna, Inc. announced positive results from its Phase 2 trial of mRNA‑4157 (V940) individualized neoantigen vaccine + pembrolizumab for the treatment of Adjuvant treatment of resected high‑risk melanoma (stage III/IV). Trial: An Efficacy Study of Adjuvant Treatment With the Personalized Cancer Vaccine mRNA-4157 and Pembrolizumab in Participants With High-Risk Melanoma (KEYNOTE-942). (NCT: NCT03897881)",
     "difficulty": "hard",
     "bta_type": "phase2_positive",
-    "bta_indication_detail": "Adjuvant treatment of resected high\u2011risk melanoma (stage III/IV)",
+    "bta_indication_detail": "Adjuvant treatment of resected high‑risk melanoma (stage III/IV)",
     "bta_percent_change": -2.19,
     "bta_nct_id": "NCT03897881",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://feeds.issuerdirect.com/news-release.html?newsid=8160528677912886&symbol=MRNA"
   },
   {
     "id": "ARVN_2023-10-22_bavdegalutamide",
@@ -2415,7 +2507,8 @@
     "bta_percent_change": -7.44,
     "bta_nct_id": "NCT03888612",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://ir.arvinas.com/news-releases/news-release-details/arvinas-reports-third-quarter-2023-financial-results-and/"
   },
   {
     "id": "RHHBY_2023-10-22_Inavolisib__GDC_0077____palboc",
@@ -2441,7 +2534,8 @@
     "bta_percent_change": -0.78,
     "bta_nct_id": "NCT04191499",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.roche.com/media/releases/med-cor-2023-12-05"
   },
   {
     "id": "TNXP_2023-10-23_TNX_102_SL__cyclobenzaprine_su",
@@ -2467,7 +2561,8 @@
     "bta_percent_change": 0,
     "bta_nct_id": "NCT05273749",
     "bta_sentiment": "negative",
-    "bta_dataset": "expansion_indications_v1_alzheimers_cns"
+    "bta_dataset": "expansion_indications_v1_alzheimers_cns",
+    "press_release_url": "https://www.biospace.com/tonix-pharmaceuticals-announces-highly-statistically-significant-and-clinically-meaningful-topline-results-in-second-positive-phase-3-clinical-trial-of-tnx-102-sl-for-the-management-of-fibromyalgia"
   },
   {
     "id": "LLY_2023-10-25_donanemab__Kisunla_",
@@ -2493,7 +2588,8 @@
     "bta_percent_change": -1.01,
     "bta_nct_id": "NCT05738486",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_indications_v1_alzheimers_cns"
+    "bta_dataset": "expansion_indications_v1_alzheimers_cns",
+    "press_release_url": "https://investor.lilly.com/news-releases/news-release-details/results-lillys-landmark-phase-3-trial-donanemab-presented"
   },
   {
     "id": "CHRS_2023-10-27_LOQTORZI__toripalimab_tpzi_",
@@ -2519,7 +2615,8 @@
     "bta_percent_change": -3.65,
     "bta_nct_id": "NCT03581786",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://investors.coherus.com/news-releases/news-release-details/coherus-announces-six-year-jupiter-02-follow-results-showing"
   },
   {
     "id": "NERV_2023-10-31_Roluperidone__MIN_101_",
@@ -2545,7 +2642,8 @@
     "bta_percent_change": 19.6,
     "bta_nct_id": "NCT03397134",
     "bta_sentiment": "negative",
-    "bta_dataset": "expansion_indications_v1_alzheimers_cns"
+    "bta_dataset": "expansion_indications_v1_alzheimers_cns",
+    "press_release_url": "https://ir.minervaneurosciences.com/news-releases/news-release-details/minerva-neurosciences-announces-results-phase-3-trial"
   },
   {
     "id": "APGE_2023-11-02_lisaftoclax",
@@ -2571,7 +2669,8 @@
     "bta_percent_change": 1.86,
     "bta_nct_id": "NCT06104566",
     "bta_sentiment": "positive",
-    "bta_dataset": "training"
+    "bta_dataset": "training",
+    "press_release_url": "https://www.prnewswire.com/news-releases/ash-2023--ascentage-pharma-to-present-results-from-three-clinical-studies-of-bcl-2-inhibitor-lisaftoclax-apg-2575-including-the-first-data-in-aml-and-mm-301976616.html"
   },
   {
     "id": "BAYRY_2023-11-03_VITRAKVI_(LAROTRECTINIB_SULFAT",
@@ -2597,7 +2696,8 @@
     "bta_percent_change": -0.27,
     "bta_nct_id": "NCT02576431",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion"
+    "bta_dataset": "expansion",
+    "press_release_url": "https://www.biospace.com/latest-vitrakvi-larotrectinib-subgroup-analyses-at-asco-2023-showcase-long-term-efficacy-and-safety-profile-in-adult-and-pediatric-patients-with-ntrk-gene-fusion-cancer-across-solid-tumors"
   },
   {
     "id": "ONCY_2023-11-03_Pelareorep___atezolizumab___ge",
@@ -2623,7 +2723,8 @@
     "bta_percent_change": -3.91,
     "bta_nct_id": "NCT07280377",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.prnewswire.com/news-releases/oncolytics-biotech-reports-updated-anal-cancer-data-showing-objective-response-rate-more-than-double-the-current-standard-of-care-302596260.html"
   },
   {
     "id": "LLY_2023-11-08_Zepbound",
@@ -2649,7 +2750,8 @@
     "bta_percent_change": 1.89,
     "bta_nct_id": "NCT04184622",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://investor.lilly.com/news-releases/news-release-details/treatment-tirzepatide-adults-pre-diabetes-and-obesity-or"
   },
   {
     "id": "VRTX_2023-11-08_Exagamglogene",
@@ -2658,7 +2760,7 @@
     "disease": "Rare Disease",
     "line": "any",
     "phase": "Phase 3",
-    "trial_name": "Evaluation of Efficacy and Safety of a Single Dose of CTX001 in Participants With Transfusion-Dependent \u03b2-Thalassemia and Severe Sickle Cell Disease",
+    "trial_name": "Evaluation of Efficacy and Safety of a Single Dose of CTX001 in Participants With Transfusion-Dependent β-Thalassemia and Severe Sickle Cell Disease",
     "drug_name": "Exagamglogene",
     "mechanism": "",
     "reported_orr": 0,
@@ -2668,14 +2770,15 @@
     "post_price": 376.96,
     "market_cap_mm": 95641.9,
     "catalyst_date": "2023-11-08",
-    "press_release_summary": "Vertex Pharmaceuticals Incorporated announced positive results from its Phase 3 trial of Exagamglogene for the treatment of Sickle Cell Disease (SCD). Trial: Evaluation of Efficacy and Safety of a Single Dose of CTX001 in Participants With Transfusion-Dependent \u03b2-Thalassemia and Severe Sickle Cell Disease. (NCT: NCT05477563)",
+    "press_release_summary": "Vertex Pharmaceuticals Incorporated announced positive results from its Phase 3 trial of Exagamglogene for the treatment of Sickle Cell Disease (SCD). Trial: Evaluation of Efficacy and Safety of a Single Dose of CTX001 in Participants With Transfusion-Dependent β-Thalassemia and Severe Sickle Cell Disease. (NCT: NCT05477563)",
     "difficulty": "hard",
     "bta_type": "phase3_positive",
     "bta_indication_detail": "Sickle Cell Disease (SCD)",
     "bta_percent_change": -1,
     "bta_nct_id": "NCT05477563",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://en.wikipedia.org/wiki/Exagamglogene_autotemcel"
   },
   {
     "id": "HCM_2023-11-08_fruquintinib__Fruzaqla_",
@@ -2701,7 +2804,8 @@
     "bta_percent_change": -1.22,
     "bta_nct_id": "NCT04322539",
     "bta_sentiment": "positive",
-    "bta_dataset": "validation"
+    "bta_dataset": "validation",
+    "press_release_url": "https://www.businesswire.com/news/home/20230615930410/en/"
   },
   {
     "id": "SLS_2023-11-08_Galinpepimut_S__GPS_",
@@ -2727,7 +2831,8 @@
     "bta_percent_change": -3.09,
     "bta_nct_id": "NCT04229979",
     "bta_sentiment": "negative",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://ir.sellaslifesciences.com/news/News-Details/2025/SELLAS-Life-Sciences-Provides-Update-on-Pivotal-Phase-3-REGAL-Trial-of-Galinpepimut-S-GPS-in-Acute-Myeloid-Leukemia-AML/default.aspx"
   },
   {
     "id": "TAK_2023-11-08_Fruzaqla__fruquintinib_",
@@ -2753,7 +2858,8 @@
     "bta_percent_change": -0.07,
     "bta_nct_id": "NCT04322539",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://secure.businesswire.com/news/home/20240918509211/en/Takeda-Receives-Approval-for-FRUZAQLA-fruquintinib-in-Japan-for-the-Treatment-of-Unresectable-Advanced-or-Recurrent-Colorectal-Cancer"
   },
   {
     "id": "SANA_2023-11-09_SC291",
@@ -2779,7 +2885,8 @@
     "bta_percent_change": -3.78,
     "bta_nct_id": "NCT06294236",
     "bta_sentiment": "negative",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://ir.sana.com/news-releases/news-release-details/sana-biotechnology-announces-increased-focus-hypoimmune-related/"
   },
   {
     "id": "PCRX_2023-11-10_EXPAREL",
@@ -2805,7 +2912,8 @@
     "bta_percent_change": -0.9,
     "bta_nct_id": "NCT04518462",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://investor.pacira.com/news-releases/news-release-details/pacira-announces-publication-pivotal-study-exparel-sciatic-nerve"
   },
   {
     "id": "ARWR_2023-11-20_ARO-HBV",
@@ -2831,7 +2939,8 @@
     "bta_percent_change": 2.99,
     "bta_nct_id": "NCT03365947",
     "bta_sentiment": "negative",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/879407/000162828024003492/arwr-20231231.htm"
   },
   {
     "id": "DYN_2023-11-28_DYNE_251",
@@ -2857,7 +2966,8 @@
     "bta_percent_change": -2.44,
     "bta_nct_id": "NCT05524883",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_all_indications"
+    "bta_dataset": "expansion_all_indications",
+    "press_release_url": "https://www.dyne-tx.com/pipeline/"
   },
   {
     "id": "AVXL_2023-12-02_Blarcamesine__ANAVEX2_73_",
@@ -2876,14 +2986,15 @@
     "post_price": 8.2,
     "market_cap_mm": 369.0,
     "catalyst_date": "2023-12-02",
-    "press_release_summary": "Anavex Life Sciences Corp. announced positive results from its Phase 3 trial of Blarcamesine (ANAVEX2-73) for the treatment of Parkinson\u2019s disease dementia (PDD). Trial: ANAVEX2-73 Study in Pediatric Patients With Rett Syndrome. (NCT: NCT04304482)",
+    "press_release_summary": "Anavex Life Sciences Corp. announced positive results from its Phase 3 trial of Blarcamesine (ANAVEX2-73) for the treatment of Parkinson’s disease dementia (PDD). Trial: ANAVEX2-73 Study in Pediatric Patients With Rett Syndrome. (NCT: NCT04304482)",
     "difficulty": "hard",
     "bta_type": "topline_positive",
-    "bta_indication_detail": "Parkinson\u2019s disease dementia (PDD)",
+    "bta_indication_detail": "Parkinson’s disease dementia (PDD)",
     "bta_percent_change": 8.32,
     "bta_nct_id": "NCT04304482",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_indications_v1_alzheimers_cns"
+    "bta_dataset": "expansion_indications_v1_alzheimers_cns",
+    "press_release_url": "https://anavex.com/news/results-from-anavex-life-sciences-landmark-phase-iib-iii-trial-of-blarcamesine-presented-at-alzheimers-association-conference/"
   },
   {
     "id": "ONCY_2023-12-06_Pelareorep___paclitaxel___avel",
@@ -2893,7 +3004,7 @@
     "line": "any",
     "phase": "Phase 2",
     "trial_name": "A Study to Assess Overall Response Rate by Inducing an Inflammatory Phenotype in Metastatic BReast cAnCEr With the Oncolytic Reovirus PeLareorEp in CombinaTion With Anti-PD-L1 Avelumab and Paclitaxel - BRACELET-1 Study",
-    "drug_name": "Pelareorep + paclitaxel \u00b1 avelumab",
+    "drug_name": "Pelareorep + paclitaxel ± avelumab",
     "mechanism": "",
     "reported_orr": 0,
     "reported_median_pfs": null,
@@ -2902,14 +3013,15 @@
     "post_price": 1.37,
     "market_cap_mm": 94.5,
     "catalyst_date": "2023-12-06",
-    "press_release_summary": "Oncolytics Biotech Inc. announced positive results from its Phase 2 trial of Pelareorep + paclitaxel \u00b1 avelumab for the treatment of HR+/HER2- metastatic breast cancer. Trial: A Study to Assess Overall Response Rate by Inducing an Inflammatory Phenotype in Metastatic BReast cAnCEr With the Oncolytic Reovirus PeLareorEp in CombinaTion With Anti-PD-L1 Avelumab and Paclitaxel - BRACELET-1 Study. (NCT: NCT04215146)",
+    "press_release_summary": "Oncolytics Biotech Inc. announced positive results from its Phase 2 trial of Pelareorep + paclitaxel ± avelumab for the treatment of HR+/HER2- metastatic breast cancer. Trial: A Study to Assess Overall Response Rate by Inducing an Inflammatory Phenotype in Metastatic BReast cAnCEr With the Oncolytic Reovirus PeLareorEp in CombinaTion With Anti-PD-L1 Avelumab and Paclitaxel - BRACELET-1 Study. (NCT: NCT04215146)",
     "difficulty": "hard",
     "bta_type": "phase2_positive",
     "bta_indication_detail": "HR+/HER2- metastatic breast cancer",
     "bta_percent_change": -2.14,
     "bta_nct_id": "NCT04215146",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.prnewswire.com/news-releases/oncolytics-biotech-announces-updated-randomized-phase-2-data-from-bracelet-1-metastatic-breast-cancer-trial-that-show-pelareorep-driving-robust-increases-in-progression-free-survival-and-confirmed-overall-response-rate-301842058.html"
   },
   {
     "id": "VRTX_2023-12-08_Casgevy",
@@ -2935,7 +3047,8 @@
     "bta_percent_change": -1.09,
     "bta_nct_id": "NCT03745287",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://investors.vrtx.com/news-releases/news-release-details/vertex-and-crispr-therapeutics-announce-us-fda-approval"
   },
   {
     "id": "CRSP_2023-12-08_Casgevy",
@@ -2961,7 +3074,8 @@
     "bta_percent_change": -9.19,
     "bta_nct_id": "NCT03745287",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://www.biospace.com/analysts-predict-slower-rollout-but-ultimate-victory-for-casgevy-in-race-with-lyfgenia"
   },
   {
     "id": "NVS_2023-12-08_Ribociclib__Kisqali____endocri",
@@ -2980,14 +3094,15 @@
     "post_price": 89.46,
     "market_cap_mm": 287550.2,
     "catalyst_date": "2023-12-08",
-    "press_release_summary": "Novartis AG announced positive results from its Phase 3 trial of Ribociclib (Kisqali) + endocrine therapy for the treatment of Stage II\u2013III HR+/HER2- early breast cancer (adjuvant). Trial: A Trial to Evaluate Efficacy and Safety of Ribociclib With Endocrine Therapy as Adjuvant Treatment in Patients With HR+/HER2- Early Breast Cancer. (NCT: NCT03701334)",
+    "press_release_summary": "Novartis AG announced positive results from its Phase 3 trial of Ribociclib (Kisqali) + endocrine therapy for the treatment of Stage II–III HR+/HER2- early breast cancer (adjuvant). Trial: A Trial to Evaluate Efficacy and Safety of Ribociclib With Endocrine Therapy as Adjuvant Treatment in Patients With HR+/HER2- Early Breast Cancer. (NCT: NCT03701334)",
     "difficulty": "hard",
     "bta_type": "phase3_positive",
-    "bta_indication_detail": "Stage II\u2013III HR+/HER2- early breast cancer (adjuvant)",
+    "bta_indication_detail": "Stage II–III HR+/HER2- early breast cancer (adjuvant)",
     "bta_percent_change": 0.39,
     "bta_nct_id": "NCT03701334",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.prnewswire.com/news-releases/novartis-kisqali-phase-iii-natalee-trial-meets-primary-endpoint-at-interim-analysis-demonstrating-clinically-meaningful-benefit-in-broad-population-of-patients-with-early-breast-cancer-301781616.html"
   },
   {
     "id": "REGN_2023-12-09_Odronextamab__CD20_x_CD3_bispe",
@@ -3006,14 +3121,15 @@
     "post_price": 843.74,
     "market_cap_mm": 80463.5,
     "catalyst_date": "2023-12-09",
-    "press_release_summary": "Regeneron Pharmaceuticals, Inc. announced positive results from its Phase 2 trial of Odronextamab (CD20 x CD3 bispecific) for the treatment of Relapsed/refractory follicular lymphoma and diffuse large B\u2011cell lymphoma. Trial: A Study to Assess the Anti-Tumor Activity and Safety of Odronextamab in Adult Patients With B-cell Non-Hodgkin Lymphoma Who Have Been Previously Treated With Other Cancer Therapies. (NCT: NCT03888105)",
+    "press_release_summary": "Regeneron Pharmaceuticals, Inc. announced positive results from its Phase 2 trial of Odronextamab (CD20 x CD3 bispecific) for the treatment of Relapsed/refractory follicular lymphoma and diffuse large B‑cell lymphoma. Trial: A Study to Assess the Anti-Tumor Activity and Safety of Odronextamab in Adult Patients With B-cell Non-Hodgkin Lymphoma Who Have Been Previously Treated With Other Cancer Therapies. (NCT: NCT03888105)",
     "difficulty": "hard",
     "bta_type": "phase2_positive",
-    "bta_indication_detail": "Relapsed/refractory follicular lymphoma and diffuse large B\u2011cell lymphoma",
+    "bta_indication_detail": "Relapsed/refractory follicular lymphoma and diffuse large B‑cell lymphoma",
     "bta_percent_change": 0.99,
     "bta_nct_id": "NCT03888105",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://investor.regeneron.com/news-releases/news-release-details/odronextamab-bla-treatment-relapsedrefractory-follicular"
   },
   {
     "id": "KURA_2023-12-09_Ziftomenib__KO_539__menin_inhi",
@@ -3032,14 +3148,15 @@
     "post_price": 10.72,
     "market_cap_mm": 716.2,
     "catalyst_date": "2023-12-09",
-    "press_release_summary": "Kura Oncology, Inc. announced positive results from its Phase 2 trial of Ziftomenib (KO-539; menin inhibitor) for the treatment of Relapsed/refractory NPM1\u2011mutated acute myeloid leukemia. Trial: A Study to Investigate the Safety and Tolerability of Ziftomenib in Combination With Venetoclax/Azacitidine, Venetoclax, 7+3, or 7+3+Quizartinib in Patients With AML. (NCT: NCT05735184)",
+    "press_release_summary": "Kura Oncology, Inc. announced positive results from its Phase 2 trial of Ziftomenib (KO-539; menin inhibitor) for the treatment of Relapsed/refractory NPM1‑mutated acute myeloid leukemia. Trial: A Study to Investigate the Safety and Tolerability of Ziftomenib in Combination With Venetoclax/Azacitidine, Venetoclax, 7+3, or 7+3+Quizartinib in Patients With AML. (NCT: NCT05735184)",
     "difficulty": "hard",
     "bta_type": "phase2_positive",
-    "bta_indication_detail": "Relapsed/refractory NPM1\u2011mutated acute myeloid leukemia",
+    "bta_indication_detail": "Relapsed/refractory NPM1‑mutated acute myeloid leukemia",
     "bta_percent_change": -0.83,
     "bta_nct_id": "NCT05735184",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://ir.kuraoncology.com/news-releases/news-release-details/kura-oncology-and-kyowa-kirin-report-positive-pivotal-ziftomenib"
   },
   {
     "id": "SNDX_2023-12-09_Revumenib__menin_inhibitor_",
@@ -3065,7 +3182,8 @@
     "bta_percent_change": 7.75,
     "bta_nct_id": "NCT04065399",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://ir.syndax.com/news-releases/news-release-details/syndax-announce-topline-results-pivotal-augment-101-trial"
   },
   {
     "id": "ACLX_2023-12-10_CART_ddBCMA__BCMA_directed_CAR",
@@ -3084,14 +3202,15 @@
     "post_price": 52.36,
     "market_cap_mm": 4016.4,
     "catalyst_date": "2023-12-10",
-    "press_release_summary": "Arcellx, Inc. announced positive results from its Phase 2 trial of CART-ddBCMA (BCMA-directed CAR-T) for the treatment of Relapsed/refractory multiple myeloma after \u22653 prior lines. Trial: Study of Anitocabtagene-autoleucel in Relapsed or Refractory Multiple Myeloma (iMMagine-1). (NCT: NCT05396885)",
+    "press_release_summary": "Arcellx, Inc. announced positive results from its Phase 2 trial of CART-ddBCMA (BCMA-directed CAR-T) for the treatment of Relapsed/refractory multiple myeloma after ≥3 prior lines. Trial: Study of Anitocabtagene-autoleucel in Relapsed or Refractory Multiple Myeloma (iMMagine-1). (NCT: NCT05396885)",
     "difficulty": "hard",
     "bta_type": "phase2_positive",
-    "bta_indication_detail": "Relapsed/refractory multiple myeloma after \u22653 prior lines",
+    "bta_indication_detail": "Relapsed/refractory multiple myeloma after ≥3 prior lines",
     "bta_percent_change": -6.87,
     "bta_nct_id": "NCT05396885",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_v2"
+    "bta_dataset": "expansion_v2",
+    "press_release_url": "https://www.biospace.com/arcellx-announces-partial-clinical-hold-lifted-on-immagine-1-phase-2-clinical-program-and-reports-second-quarter-financial-results"
   },
   {
     "id": "MRNA_2023-12-14_mRNA-4157",
@@ -3117,7 +3236,8 @@
     "bta_percent_change": -2.94,
     "bta_nct_id": "NCT03897881",
     "bta_sentiment": "positive",
-    "bta_dataset": "training"
+    "bta_dataset": "training",
+    "press_release_url": "https://www.merck.com/news/moderna-merck-announce-5-year-data-for-intismeran-autogene-in-combination-with-keytruda-pembrolizumab-demonstrated-sustained-improvement-in-the-primary-endpoint-of-recurrence-free-survival-i/"
   },
   {
     "id": "MDGL_2023-12-14_Resmetirom_NASH",
@@ -3143,7 +3263,8 @@
     "bta_percent_change": 0.86,
     "bta_nct_id": "NCT03900429",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://ir.madrigalpharma.com/news-releases/news-release-details/madrigal-pharmaceuticals-presents-phase-3-maestro-nash-data"
   },
   {
     "id": "NRSN_2023-12-18_PrimeC",
@@ -3169,7 +3290,8 @@
     "bta_percent_change": -1.07,
     "bta_nct_id": "NCT05357950",
     "bta_sentiment": "negative",
-    "bta_dataset": "expansion_indications_v1_alzheimers_cns"
+    "bta_dataset": "expansion_indications_v1_alzheimers_cns",
+    "press_release_url": "https://neurosense.investorroom.com/2023-12-05-NeuroSenses-Phase-2b-ALS-Trial-Achieves-Primary-Safety-and-Tolerability-Secondary-Clinical-Efficacy-Endpoints"
   },
   {
     "id": "RGNX_2023-12-20_RGX_121__AAV9_gene_therapy_",
@@ -3178,7 +3300,7 @@
     "disease": "Alzheimer's/CNS",
     "line": "any",
     "phase": "Phase 3",
-    "trial_name": "CAMPSIITE\u2122 RGX-121 Gene Therapy in Subjects With MPS II (Hunter Syndrome)",
+    "trial_name": "CAMPSIITE™ RGX-121 Gene Therapy in Subjects With MPS II (Hunter Syndrome)",
     "drug_name": "RGX-121 (AAV9 gene therapy)",
     "mechanism": "",
     "reported_orr": 0,
@@ -3188,14 +3310,15 @@
     "post_price": 18.3,
     "market_cap_mm": 544.2,
     "catalyst_date": "2023-12-20",
-    "press_release_summary": "REGENXBIO Inc. announced positive results from its Phase 3 trial of RGX-121 (AAV9 gene therapy) for the treatment of Mucopolysaccharidosis II (Hunter syndrome) with neurocognitive involvement. Trial: CAMPSIITE\u2122 RGX-121 Gene Therapy in Subjects With MPS II (Hunter Syndrome). (NCT: NCT03566043)",
+    "press_release_summary": "REGENXBIO Inc. announced positive results from its Phase 3 trial of RGX-121 (AAV9 gene therapy) for the treatment of Mucopolysaccharidosis II (Hunter syndrome) with neurocognitive involvement. Trial: CAMPSIITE™ RGX-121 Gene Therapy in Subjects With MPS II (Hunter Syndrome). (NCT: NCT03566043)",
     "difficulty": "hard",
     "bta_type": "topline_positive",
     "bta_indication_detail": "Mucopolysaccharidosis II (Hunter syndrome) with neurocognitive involvement",
     "bta_percent_change": -6.68,
     "bta_nct_id": "NCT03566043",
     "bta_sentiment": "positive",
-    "bta_dataset": "expansion_indications_v1_alzheimers_cns"
+    "bta_dataset": "expansion_indications_v1_alzheimers_cns",
+    "press_release_url": "https://ir.regenxbio.com/news-releases/news-release-details/regenxbio-announces-positive-data-pivotal-dose-level-rgx-121"
   },
   {
     "id": "IONS_2023-12-21_Wainua",
@@ -3221,7 +3344,8 @@
     "bta_percent_change": 0.57,
     "bta_nct_id": "NCT04136184",
     "bta_sentiment": "positive",
-    "bta_dataset": "original"
+    "bta_dataset": "original",
+    "press_release_url": "https://www.prnewswire.com/news-releases/wainua-eplontersen-granted-regulatory-approval-in-the-us-for-the-treatment-of-adults-with-polyneuropathy-of-hereditary-transthyretin-mediated-amyloidosis-302021385.html"
   },
   {
     "id": "ALXO_2023-12-21_evorpacept__ALX148____trastuzu",
@@ -3247,6 +3371,7 @@
     "bta_percent_change": -0.99,
     "bta_nct_id": "NCT05002127",
     "bta_sentiment": "positive",
-    "bta_dataset": "validation"
+    "bta_dataset": "validation",
+    "press_release_url": "https://finance.yahoo.com/news/alx-oncology-reports-third-quarter-210500945.html"
   }
 ]

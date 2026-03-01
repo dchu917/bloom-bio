@@ -572,6 +572,7 @@ function handleGetStockInfo(
     disease: scenario.disease,
     line: scenario.line,
     mechanism: scenario.mechanism,
+    ...(scenario.press_release_url ? { press_release_url: scenario.press_release_url } : {}),
   };
 }
 

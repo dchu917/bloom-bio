@@ -10,6 +10,7 @@ import {
   Trophy,
   FlaskConical,
   Wrench,
+  Database,
 } from "lucide-react";
 import "./globals.css";
 
@@ -20,6 +21,7 @@ type NavItem =
 const NAV_ITEMS: NavItem[] = [
   { type: "link", href: "/trading-arena", label: "Trading Arena", icon: TrendingUp },
   { type: "link", href: "/strategies", label: "Strategies", icon: BookOpen },
+  { type: "link", href: "/datasets", label: "Datasets", icon: Database },
   { type: "link", href: "/leaderboard", label: "Leaderboard", icon: Trophy },
   { type: "group", label: "Data" },
   { type: "link", href: "/clinical-trials", label: "Clinical Trials", icon: FlaskConical },

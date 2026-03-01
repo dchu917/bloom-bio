@@ -177,23 +177,7 @@ export default function TradingArenaPage() {
   // ── Event handler (stable — no deps) ─────────────────────────────
 
   const handleEvent = useCallback((event: AgentEvent) => {
-    setEvents((prev) => {
-      const next = [...prev, event];
-      // Persist to sessionStorage for refresh resilience
-      try {
-        sessionStorage.setItem(
-          SESSION_RUN_KEY,
-          JSON.stringify({
-            runId: runIdRef.current,
-            events: next,
-            running: event.type !== "done" && event.type !== "error",
-          })
-        );
-      } catch {
-        /* quota exceeded — ignore */
-      }
-      return next;
-    });
+    setEvents((prev) => [...prev, event]);
 
     switch (event.type) {
       case "portfolio_update":
@@ -229,48 +213,69 @@ export default function TradingArenaPage() {
     }
   }, []);
 
-  // ── SSE stream consumer (shared by start + reconnect) ─────────────
+  // ── Debounced sessionStorage persistence ───────────────────────────
 
-  const consumeStream = useCallback(
-    async (response: Response) => {
-      const reader = response.body?.getReader();
-      if (!reader) return;
+  const sessionSaveTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
 
-      const decoder = new TextDecoder();
-      let buffer = "";
-
+  useEffect(() => {
+    if (events.length === 0) return;
+    clearTimeout(sessionSaveTimer.current);
+    sessionSaveTimer.current = setTimeout(() => {
       try {
-        while (true) {
-          const { done, value } = await reader.read();
-          if (done) break;
-
-          buffer += decoder.decode(value, { stream: true });
-          const lines = buffer.split("\n");
-          buffer = lines.pop() || "";
-
-          for (const line of lines) {
-            if (!line.startsWith("data: ")) continue;
-            const json = line.slice(6).trim();
-            if (!json) continue;
-
-            try {
-              const parsed = JSON.parse(json);
-              // run_id is a transport-level event, not a domain event
-              if (parsed.type === "run_id") {
-                runIdRef.current = parsed.id;
-                continue;
-              }
-              handleEvent(parsed as AgentEvent);
-            } catch {
-              /* malformed event */
-            }
-          }
-        }
-      } catch (err) {
-        if (err instanceof DOMException && err.name === "AbortError") return;
-        const message = err instanceof Error ? err.message : "Connection error";
-        setEvents((prev) => [...prev, { type: "error", message }]);
+        sessionStorage.setItem(
+          SESSION_RUN_KEY,
+          JSON.stringify({
+            runId: runIdRef.current,
+            events,
+            running: isRunning,
+          })
+        );
+      } catch {
+        /* quota exceeded */
       }
+    }, 2000);
+  }, [events, isRunning]);
+
+  // ── Polling loop (shared by start + reconnect) ─────────────────────
+
+  const pollRun = useCallback(
+    async (runId: string, fromIndex = 0) => {
+      const controller = new AbortController();
+      abortRef.current = controller;
+
+      let cursor = fromIndex;
+      while (!controller.signal.aborted) {
+        try {
+          const res = await fetch(
+            `/api/agent/run?id=${encodeURIComponent(runId)}&from=${cursor}`,
+            { signal: controller.signal }
+          );
+          if (!res.ok) {
+            // Run expired or server restarted
+            setIsRunning(false);
+            return;
+          }
+          const { events: newEvents, done, total } = await res.json();
+
+          if (newEvents.length > 0) {
+            for (const event of newEvents) {
+              handleEvent(event as AgentEvent);
+            }
+            cursor = total;
+          }
+
+          if (done) {
+            setIsRunning(false);
+            return;
+          }
+          await new Promise((r) => setTimeout(r, 300));
+        } catch (err) {
+          if (err instanceof DOMException && err.name === "AbortError") return;
+          // Retry after backoff
+          await new Promise((r) => setTimeout(r, 2000));
+        }
+      }
+      setIsRunning(false);
     },
     [handleEvent]
   );
@@ -291,9 +296,6 @@ export default function TradingArenaPage() {
     runIdRef.current = null;
     sessionStorage.removeItem(SESSION_RUN_KEY);
 
-    const controller = new AbortController();
-    abortRef.current = controller;
-
     const strategyPrompt = selectedStrategy?.prompt || undefined;
 
     try {
@@ -304,7 +306,6 @@ export default function TradingArenaPage() {
           strategy_prompt: strategyPrompt,
           scenarios: scenarios,
         }),
-        signal: controller.signal,
       });
 
       if (!res.ok) {
@@ -317,7 +318,9 @@ export default function TradingArenaPage() {
         return;
       }
 
-      await consumeStream(res);
+      const { run_id } = await res.json();
+      runIdRef.current = run_id;
+      pollRun(run_id);
     } catch (err: unknown) {
       if (err instanceof DOMException && err.name === "AbortError") {
         // User stopped or navigated away — don't show error
@@ -325,40 +328,17 @@ export default function TradingArenaPage() {
         const message = err instanceof Error ? err.message : "Connection error";
         setEvents((prev) => [...prev, { type: "error", message }]);
       }
-    } finally {
       setIsRunning(false);
     }
-  }, [selectedStrategy, consumeStream, scenarios]);
+  }, [selectedStrategy, pollRun, scenarios]);
 
   // ── Reconnect to an existing run ───────────────────────────────────
 
   const reconnect = useCallback(
-    async (runId: string, fromIndex: number) => {
-      const controller = new AbortController();
-      abortRef.current = controller;
-
-      try {
-        const res = await fetch(
-          `/api/agent/run?id=${encodeURIComponent(runId)}&from=${fromIndex}`,
-          { signal: controller.signal }
-        );
-
-        if (!res.ok) {
-          // Run expired or server restarted — show what we have
-          setIsRunning(false);
-          return;
-        }
-
-        await consumeStream(res);
-      } catch (err: unknown) {
-        if (!(err instanceof DOMException && err.name === "AbortError")) {
-          setIsRunning(false);
-        }
-      } finally {
-        setIsRunning(false);
-      }
+    (runId: string, fromIndex: number) => {
+      pollRun(runId, fromIndex);
     },
-    [consumeStream]
+    [pollRun]
   );
 
   // ── Stop the current run ───────────────────────────────────────────
@@ -571,11 +551,15 @@ export default function TradingArenaPage() {
       {/* Main content: Agent Feed + Sidebar */}
       <div className="mt-4 grid grid-cols-1 lg:grid-cols-3 gap-4">
         {/* Agent feed - 2/3 */}
-        <div className="lg:col-span-2 bg-white rounded-2xl border border-gray-100 p-4 max-h-[600px] overflow-auto">
-          <h3 className="text-sm font-semibold text-gray-900 mb-3 sticky top-0 bg-white pb-2 border-b border-gray-50 z-10">
-            Agent Reasoning
-          </h3>
+        <div className="lg:col-span-2 bg-white rounded-2xl border border-gray-100 max-h-[600px] overflow-auto">
+          <div className="sticky top-0 z-10 bg-white rounded-t-2xl px-4 py-3 border-b border-gray-100">
+            <h3 className="text-sm font-semibold text-gray-900">
+              Agent Reasoning
+            </h3>
+          </div>
+          <div className="p-4">
           <AgentFeed events={events} isRunning={isRunning} scenarios={scenarios} />
+          </div>
         </div>
 
         {/* Sidebar - 1/3 */}

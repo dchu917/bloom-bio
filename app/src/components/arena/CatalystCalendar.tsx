@@ -1,7 +1,8 @@
 "use client";
 
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 import { CatalystScenario, Trade, Position } from "@/lib/agent/types";
+import { ChevronLeft, ChevronRight, X } from "lucide-react";
 
 // ── Helpers ────────────────────────────────────────────────────────────
 
@@ -26,51 +27,33 @@ interface DayData {
   cumulativePnl: number;
 }
 
-/** Determine which month to show based on the scenarios */
-function getCalendarMonth(scenarios: CatalystScenario[]): { year: number; month: number } {
-  if (scenarios.length === 0) return { year: 2026, month: 2 }; // default March 2026
-  // Use the most common month among scenarios
-  const monthCounts = new Map<string, number>();
+/** Get the range of months that scenarios span */
+function getMonthRange(scenarios: CatalystScenario[]): { year: number; month: number }[] {
+  if (scenarios.length === 0) return [{ year: 2026, month: 2 }];
+  const months = new Map<string, { year: number; month: number }>();
   for (const s of scenarios) {
     const d = new Date(s.catalyst_date + "T00:00:00");
     const key = `${d.getFullYear()}-${d.getMonth()}`;
-    monthCounts.set(key, (monthCounts.get(key) ?? 0) + 1);
+    if (!months.has(key)) months.set(key, { year: d.getFullYear(), month: d.getMonth() });
   }
-  // If scenarios span many months, just use a timeline view
-  // For now, pick the month with the most catalysts
-  let bestKey = "";
-  let bestCount = 0;
-  for (const [key, count] of monthCounts) {
-    if (count > bestCount) {
-      bestKey = key;
-      bestCount = count;
-    }
-  }
-  const [year, month] = bestKey.split("-").map(Number);
-  return { year, month };
+  return [...months.values()].sort(
+    (a, b) => a.year * 12 + a.month - (b.year * 12 + b.month)
+  );
 }
 
-function buildCalendar(
+function buildCalendarForMonth(
+  year: number,
+  month: number,
   scenarios: CatalystScenario[],
   trades: Trade[],
   positions: Position[],
   analyzedTickers: Set<string>,
   isDone: boolean
-): { days: DayData[]; year: number; month: number; multiMonth: boolean } {
-  const { year, month } = getCalendarMonth(scenarios);
+): DayData[] {
   const firstDay = new Date(year, month, 1).getDay();
   const daysInMonth = new Date(year, month + 1, 0).getDate();
 
-  // Check if scenarios span multiple months
-  const uniqueMonths = new Set(
-    scenarios.map((s) => {
-      const d = new Date(s.catalyst_date + "T00:00:00");
-      return `${d.getFullYear()}-${d.getMonth()}`;
-    })
-  );
-  const multiMonth = uniqueMonths.size > 1;
-
-  // Map catalyst_date -> scenarios (for multi-month, map all to their day-of-month)
+  // Map catalyst_date -> scenarios for this month
   const dateMap = new Map<number, CatalystScenario[]>();
   for (const s of scenarios) {
     const d = new Date(s.catalyst_date + "T00:00:00");
@@ -119,7 +102,7 @@ function buildCalendar(
     days.push({ day: d, catalysts, dayPnl, cumulativePnl: cumPnl });
   }
 
-  return { days, year, month, multiMonth };
+  return days;
 }
 
 /** Find the day number the agent is currently on */
@@ -128,27 +111,147 @@ function getCurrentDay(
   trades: Trade[],
   analyzedTickers: Set<string>,
   isRunning: boolean,
-  isDone: boolean
+  isDone: boolean,
+  year: number,
+  month: number
 ): number | null {
   if (isDone) {
-    // Return the last catalyst day
-    const last = scenarios[scenarios.length - 1];
+    // Return the last catalyst day in this month
+    const inMonth = scenarios.filter((s) => {
+      const d = new Date(s.catalyst_date + "T00:00:00");
+      return d.getMonth() === month && d.getFullYear() === year;
+    });
+    const last = inMonth[inMonth.length - 1];
     if (!last) return null;
     return new Date(last.catalyst_date + "T00:00:00").getDate();
   }
   if (!isRunning) return null;
 
-  // Find latest touched scenario's day
+  // Find latest touched scenario's day in this month
   const sorted = [...scenarios].sort(
     (a, b) => new Date(a.catalyst_date).getTime() - new Date(b.catalyst_date).getTime()
   );
   for (let i = sorted.length - 1; i >= 0; i--) {
     const s = sorted[i];
+    const d = new Date(s.catalyst_date + "T00:00:00");
+    if (d.getMonth() !== month || d.getFullYear() !== year) continue;
     if (analyzedTickers.has(s.ticker) || trades.some((t) => t.ticker === s.ticker)) {
-      return new Date(s.catalyst_date + "T00:00:00").getDate();
+      return d.getDate();
     }
   }
   return null;
+}
+
+// ── Trade Detail Panel ─────────────────────────────────────────────────
+
+function DayDetailPanel({
+  dayData,
+  year,
+  month,
+  onClose,
+}: {
+  dayData: DayData;
+  year: number;
+  month: number;
+  onClose: () => void;
+}) {
+  const dateStr = new Date(year, month, dayData.day).toLocaleDateString("en-US", {
+    weekday: "long",
+    month: "long",
+    day: "numeric",
+    year: "numeric",
+  });
+
+  return (
+    <div className="mt-3 bg-gray-50 rounded-xl border border-gray-200 p-4 relative">
+      <button
+        onClick={onClose}
+        className="absolute top-3 right-3 text-gray-400 hover:text-gray-600 transition-colors"
+      >
+        <X size={16} />
+      </button>
+
+      <div className="text-sm font-semibold text-gray-900 mb-3">{dateStr}</div>
+
+      {dayData.catalysts.length === 0 ? (
+        <div className="text-xs text-gray-400">No catalysts on this date.</div>
+      ) : (
+        <div className="space-y-3">
+          {dayData.catalysts.map((c) => {
+            const isBullish =
+              c.trade &&
+              (c.trade.direction === "long" || c.trade.direction === "call");
+            const isBearish =
+              c.trade &&
+              (c.trade.direction === "short" || c.trade.direction === "put");
+
+            return (
+              <div
+                key={c.scenario.ticker}
+                className="bg-white rounded-lg border border-gray-100 p-3"
+              >
+                <div className="flex items-center gap-2 mb-1">
+                  <span className="text-sm font-bold text-gray-900 font-mono">
+                    {c.scenario.ticker}
+                  </span>
+                  <span className="text-xs text-gray-500 truncate">
+                    {c.scenario.company}
+                  </span>
+                  {c.trade && (
+                    <span
+                      className={`text-[10px] font-bold px-1.5 py-0.5 rounded ml-auto shrink-0 ${
+                        isBullish
+                          ? "bg-emerald-100 text-emerald-700"
+                          : isBearish
+                          ? "bg-red-100 text-red-700"
+                          : "bg-gray-100 text-gray-500"
+                      }`}
+                    >
+                      {c.trade.direction.toUpperCase()}
+                    </span>
+                  )}
+                </div>
+
+                <div className="text-[10px] text-gray-400 mb-2">
+                  {c.scenario.phase} &middot; {c.scenario.disease} {c.scenario.line} &middot; {c.scenario.drug_name}
+                </div>
+
+                {!c.revealed ? (
+                  <div className="text-xs text-gray-300 italic">Not yet analyzed</div>
+                ) : c.trade ? (
+                  <div className="space-y-1">
+                    <div className="flex items-center gap-3 text-xs">
+                      <span className="text-gray-500">
+                        {c.trade.shares.toLocaleString()} shares @ ${c.trade.price.toFixed(2)}
+                      </span>
+                      <span className="text-gray-500">
+                        Notional: {formatMoney(c.trade.notional)}
+                      </span>
+                    </div>
+                    <div className="text-xs text-gray-600 leading-relaxed">
+                      {c.trade.reasoning}
+                    </div>
+                  </div>
+                ) : (
+                  <div className="text-xs text-gray-400 italic">Analyzed &mdash; no trade placed</div>
+                )}
+              </div>
+            );
+          })}
+        </div>
+      )}
+
+      {dayData.dayPnl !== 0 && (
+        <div
+          className={`mt-3 pt-2 border-t border-gray-200 text-xs font-bold ${
+            dayData.dayPnl > 0 ? "text-emerald-600" : "text-red-600"
+          }`}
+        >
+          Day P&L: {dayData.dayPnl > 0 ? "+" : ""}{formatMoney(dayData.dayPnl)}
+        </div>
+      )}
+    </div>
+  );
 }
 
 // ── Component ──────────────────────────────────────────────────────────
@@ -168,15 +271,22 @@ export function CatalystCalendar({
   isRunning: boolean;
   isDone: boolean;
 }) {
-  const calendarData = useMemo(
-    () => buildCalendar(scenarios, trades, positions, analyzedTickers, isDone),
-    [scenarios, trades, positions, analyzedTickers, isDone]
+  const monthRange = useMemo(() => getMonthRange(scenarios), [scenarios]);
+
+  // Start on the first month that has catalysts
+  const [monthIndex, setMonthIndex] = useState(0);
+  const { year, month } = monthRange[monthIndex] ?? monthRange[0] ?? { year: 2026, month: 2 };
+
+  const [selectedDay, setSelectedDay] = useState<number | null>(null);
+
+  const days = useMemo(
+    () => buildCalendarForMonth(year, month, scenarios, trades, positions, analyzedTickers, isDone),
+    [year, month, scenarios, trades, positions, analyzedTickers, isDone]
   );
-  const { days, year, month, multiMonth } = calendarData;
 
   const currentDay = useMemo(
-    () => getCurrentDay(scenarios, trades, analyzedTickers, isRunning, isDone),
-    [scenarios, trades, analyzedTickers, isRunning, isDone]
+    () => getCurrentDay(scenarios, trades, analyzedTickers, isRunning, isDone, year, month),
+    [scenarios, trades, analyzedTickers, isRunning, isDone, year, month]
   );
 
   const monthLabel = new Date(year, month, 1).toLocaleDateString("en-US", {
@@ -192,27 +302,49 @@ export function CatalystCalendar({
   const tradesPlaced = trades.length;
   const totalPnl = isDone ? days[days.length - 1]?.cumulativePnl ?? 0 : 0;
 
+  // Catalysts in this month for the summary
+  const catalystsThisMonth = scenarios.filter((s) => {
+    const d = new Date(s.catalyst_date + "T00:00:00");
+    return d.getMonth() === month && d.getFullYear() === year;
+  }).length;
+
+  const canGoPrev = monthIndex > 0;
+  const canGoNext = monthIndex < monthRange.length - 1;
+
+  const selectedDayData = selectedDay != null
+    ? days.find((d) => d.day === selectedDay) ?? null
+    : null;
+
   // For cumulative P&L chart - only catalyst days with revealed entries
   const catalystDaysWithPnl = days.filter(
     (d) => d.catalysts.length > 0 && d.catalysts.some((c) => c.revealed)
   );
 
-  // Count catalysts outside the displayed month
-  const outsideMonthCount = multiMonth
-    ? scenarios.filter((s) => {
-        const d = new Date(s.catalyst_date + "T00:00:00");
-        return d.getMonth() !== month || d.getFullYear() !== year;
-      }).length
-    : 0;
-
   return (
     <div className="bg-white rounded-2xl border border-gray-100 p-4">
       <div className="flex items-center justify-between mb-4">
         <div className="flex items-center gap-2">
-          <h3 className="text-sm font-semibold text-gray-900">{monthLabel}</h3>
-          {multiMonth && (
-            <span className="text-[10px] text-gray-400">
-              +{outsideMonthCount} in other months
+          {/* Navigation arrows */}
+          <button
+            onClick={() => { setMonthIndex((i) => Math.max(0, i - 1)); setSelectedDay(null); }}
+            disabled={!canGoPrev}
+            className="p-1 rounded hover:bg-gray-100 disabled:opacity-20 disabled:cursor-not-allowed transition-colors"
+          >
+            <ChevronLeft size={16} className="text-gray-500" />
+          </button>
+          <h3 className="text-sm font-semibold text-gray-900 min-w-[140px] text-center">
+            {monthLabel}
+          </h3>
+          <button
+            onClick={() => { setMonthIndex((i) => Math.min(monthRange.length - 1, i + 1)); setSelectedDay(null); }}
+            disabled={!canGoNext}
+            className="p-1 rounded hover:bg-gray-100 disabled:opacity-20 disabled:cursor-not-allowed transition-colors"
+          >
+            <ChevronRight size={16} className="text-gray-500" />
+          </button>
+          {monthRange.length > 1 && (
+            <span className="text-[10px] text-gray-400 ml-1">
+              {catalystsThisMonth} catalysts this month &middot; {monthIndex + 1}/{monthRange.length}
             </span>
           )}
         </div>
@@ -261,25 +393,31 @@ export function CatalystCalendar({
           const isCurrentDay = currentDay === d.day;
           const isPast = currentDay != null && d.day < currentDay;
           const hasPnl = isDone && d.dayPnl !== 0;
+          const isSelected = selectedDay === d.day;
 
           return (
-            <div
+            <button
               key={d.day}
-              className={`min-h-[72px] p-1.5 relative transition-colors ${
-                isCurrentDay && isRunning
+              onClick={() => setSelectedDay(isSelected ? null : d.day)}
+              className={`min-h-[72px] p-1.5 relative transition-colors text-left ${
+                isSelected
+                  ? "bg-blue-50 ring-2 ring-inset ring-blue-500"
+                  : isCurrentDay && isRunning
                   ? "bg-blue-50 ring-2 ring-inset ring-blue-400"
                   : isCurrentDay && isDone
                   ? "bg-blue-50/50 ring-2 ring-inset ring-blue-300"
                   : isPast && hasRevealed
                   ? "bg-gray-50/50"
                   : "bg-white"
-              }`}
+              } ${hasCatalyst ? "hover:bg-blue-50/30 cursor-pointer" : ""}`}
             >
               {/* Day number */}
               <div className="flex items-center gap-1 mb-1">
                 <span
                   className={`text-xs font-medium ${
-                    isCurrentDay
+                    isSelected
+                      ? "text-blue-700 font-bold"
+                      : isCurrentDay
                       ? "text-blue-700 font-bold"
                       : hasCatalyst
                       ? "text-gray-900"
@@ -317,7 +455,6 @@ export function CatalystCalendar({
                 <div className="space-y-0.5">
                   {d.catalysts.map((c) => {
                     if (!c.revealed) {
-                      // Show dim placeholder for upcoming catalysts
                       return (
                         <div
                           key={c.scenario.ticker}
@@ -365,10 +502,20 @@ export function CatalystCalendar({
                   {formatMoney(d.dayPnl)}
                 </div>
               )}
-            </div>
+            </button>
           );
         })}
       </div>
+
+      {/* Day detail panel (when a date is clicked) */}
+      {selectedDayData && (
+        <DayDetailPanel
+          dayData={selectedDayData}
+          year={year}
+          month={month}
+          onClose={() => setSelectedDay(null)}
+        />
+      )}
 
       {/* Cumulative P&L bar (only when done) */}
       {isDone && catalystDaysWithPnl.length > 0 && (
@@ -398,7 +545,7 @@ export function CatalystCalendar({
                       isPositive ? "bg-emerald-400" : "bg-red-400"
                     }`}
                     style={{ height: `${height}%` }}
-                    title={`Mar ${d.day}: ${formatMoney(d.cumulativePnl)} cumulative`}
+                    title={`Day ${d.day}: ${formatMoney(d.cumulativePnl)} cumulative`}
                   />
                   <span className="text-[8px] text-gray-400">{d.day}</span>
                 </div>

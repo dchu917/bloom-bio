@@ -19,6 +19,7 @@ import {
 type FeedItem =
   | { kind: "thinking"; content: string }
   | { kind: "message"; content: string }
+  | { kind: "status"; content: string }
   | {
       kind: "tool";
       tool: string;
@@ -58,6 +59,16 @@ function buildFeedItems(events: AgentEvent[]): FeedItem[] {
       case "message":
         items.push({ kind: "message", content: ev.content });
         break;
+      case "message_delta": {
+        // Merge consecutive deltas into a single growing message
+        const last = items[items.length - 1];
+        if (last && last.kind === "message") {
+          last.content += ev.content;
+        } else {
+          items.push({ kind: "message", content: ev.content });
+        }
+        break;
+      }
       case "tool_call": {
         const idx = items.length;
         items.push({
@@ -88,6 +99,9 @@ function buildFeedItems(events: AgentEvent[]): FeedItem[] {
           notional: ev.trade.notional,
           reasoning: ev.trade.reasoning,
         });
+        break;
+      case "status":
+        items.push({ kind: "status", content: ev.message });
         break;
     }
   }
@@ -241,9 +255,11 @@ function TradeDecision({ item }: { item: FeedItem & { kind: "trade" } }) {
 function ReasoningBlock({
   item,
   dataSources,
+  isStreaming = false,
 }: {
   item: FeedItem & { kind: "thinking" | "message" };
   dataSources: FeedItem[];
+  isStreaming?: boolean;
 }) {
   const [showSources, setShowSources] = useState(false);
   const hasData = dataSources.length > 0;
@@ -265,11 +281,14 @@ function ReasoningBlock({
         <div
           className={`flex-1 text-sm whitespace-pre-wrap leading-relaxed ${
             isThinking
-              ? "text-gray-600 bg-gray-50 rounded-lg px-3 py-2"
+              ? "text-gray-700 bg-gray-100 rounded-lg px-3 py-2"
               : "text-gray-700"
-          } ${hasData ? "group-hover:bg-gray-100 rounded-lg transition-colors" : ""}`}
+          } ${hasData ? "group-hover:bg-gray-200 rounded-lg transition-colors" : ""}`}
         >
           {item.content}
+          {isStreaming && (
+            <span className="inline-block w-1.5 h-4 ml-0.5 bg-gray-400 animate-pulse align-text-bottom" />
+          )}
         </div>
         {hasData && (
           <div className="flex items-center gap-1 shrink-0 mt-0.5">
@@ -300,13 +319,41 @@ function ReasoningBlock({
 
 // ── Single feed item renderer ────────────────────────────────────────
 
-function FeedItemView({ item }: { item: FeedItem }) {
+function StatusLine({ content, isLatest }: { content: string; isLatest: boolean }) {
+  const [elapsed, setElapsed] = useState(0);
+  const startTime = useRef(Date.now());
+
+  useEffect(() => {
+    if (!isLatest) return;
+    startTime.current = Date.now();
+    const interval = setInterval(() => {
+      setElapsed(Math.floor((Date.now() - startTime.current) / 1000));
+    }, 1000);
+    return () => clearInterval(interval);
+  }, [isLatest]);
+
+  return (
+    <div className="flex items-center gap-2 py-1">
+      <span className="w-1.5 h-1.5 bg-emerald-400 rounded-full animate-pulse" />
+      <span className="text-xs italic text-gray-400">
+        {content}
+        {isLatest && elapsed > 2 && (
+          <span className="ml-1 text-gray-300">({elapsed}s)</span>
+        )}
+      </span>
+    </div>
+  );
+}
+
+function FeedItemView({ item, isLatest = false }: { item: FeedItem; isLatest?: boolean }) {
   switch (item.kind) {
     case "thinking":
     case "message":
       return (
         <ReasoningBlock item={item} dataSources={[]} />
       );
+    case "status":
+      return <StatusLine content={item.content} isLatest={isLatest} />;
     case "tool":
       return (
         <ToolCallCard
@@ -326,9 +373,13 @@ function FeedItemView({ item }: { item: FeedItem }) {
 function CatalystGroupCard({
   group,
   defaultExpanded,
+  isStreamingText = false,
+  isLastGroup = false,
 }: {
   group: CatalystGroup;
   defaultExpanded: boolean;
+  isStreamingText?: boolean;
+  isLastGroup?: boolean;
 }) {
   const [expanded, setExpanded] = useState(defaultExpanded);
 
@@ -344,11 +395,20 @@ function CatalystGroupCard({
       <div className="space-y-3">
         {group.items.map((item, i) => {
           if (item.kind === "message" || item.kind === "thinking") {
-            return <ReasoningBlock key={i} item={item} dataSources={toolItems} />;
+            const isLast = i === group.items.length - 1;
+            return (
+              <ReasoningBlock
+                key={i}
+                item={item}
+                dataSources={toolItems}
+                isStreaming={isStreamingText && isLast}
+              />
+            );
           }
           // Don't render tool calls standalone in overview — they appear as data sources
           if (item.kind === "tool") return null;
-          return <FeedItemView key={i} item={item} />;
+          const isLast = i === group.items.length - 1;
+          return <FeedItemView key={i} item={item} isLatest={isLastGroup && isLast} />;
         })}
       </div>
     );
@@ -405,17 +465,20 @@ function CatalystGroupCard({
           {/* Render reasoning blocks with tool data sources attached */}
           {group.items
             .filter((item) => item.kind !== "trade" && item.kind !== "tool")
-            .map((item, i) => {
+            .map((item, i, arr) => {
               if (item.kind === "message" || item.kind === "thinking") {
+                const isLast = i === arr.length - 1;
                 return (
                   <ReasoningBlock
                     key={i}
                     item={item}
                     dataSources={toolItems}
+                    isStreaming={isStreamingText && isLast}
                   />
                 );
               }
-              return <FeedItemView key={i} item={item} />;
+              const isLast2 = i === arr.length - 1;
+              return <FeedItemView key={i} item={item} isLatest={isLastGroup && isLast2} />;
             })}
 
           {/* If there are only tool calls and no reasoning text, show them directly */}
@@ -457,8 +520,26 @@ export function AgentFeed({
     [items, scenarios]
   );
 
+  // Check if the last event is a message_delta (agent is actively streaming text)
+  const lastEvent = events[events.length - 1];
+  const isStreamingText = isRunning && lastEvent?.type === "message_delta";
+
+  // Auto-scroll only within the nearest scrollable ancestor, not the whole page
   useEffect(() => {
-    bottomRef.current?.scrollIntoView({ behavior: "smooth" });
+    const el = bottomRef.current;
+    if (!el) return;
+    let parent = el.parentElement;
+    while (parent) {
+      const style = getComputedStyle(parent);
+      if (
+        (style.overflowY === "auto" || style.overflowY === "scroll") &&
+        parent.scrollHeight > parent.clientHeight
+      ) {
+        parent.scrollTop = parent.scrollHeight;
+        return;
+      }
+      parent = parent.parentElement;
+    }
   }, [events.length]);
 
   if (events.length === 0 && !isRunning) {
@@ -476,9 +557,11 @@ export function AgentFeed({
           key={`${group.ticker ?? "overview"}-${i}`}
           group={group}
           defaultExpanded={!group.ticker || i === groups.length - 1}
+          isStreamingText={isStreamingText && i === groups.length - 1}
+          isLastGroup={i === groups.length - 1}
         />
       ))}
-      {isRunning && (
+      {isRunning && !isStreamingText && lastEvent?.type !== "status" && (
         <div className="flex items-center gap-2 text-sm text-gray-400">
           <div className="flex gap-1">
             <span
@@ -494,7 +577,7 @@ export function AgentFeed({
               style={{ animationDelay: "300ms" }}
             />
           </div>
-          Agent is thinking...
+          Agent is analyzing...
         </div>
       )}
       <div ref={bottomRef} />

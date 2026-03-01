@@ -94,5 +94,7 @@ export type AgentEvent =
   | { type: "portfolio_update"; portfolio: Portfolio }
   | { type: "scenario_loaded"; scenario: CatalystScenario }
   | { type: "message"; content: string }
+  | { type: "message_delta"; content: string }
+  | { type: "status"; message: string; turn?: number }
   | { type: "error"; message: string }
   | { type: "done"; final_portfolio: Portfolio; reward: number };

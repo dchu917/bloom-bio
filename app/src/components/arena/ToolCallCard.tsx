@@ -93,25 +93,29 @@ function PubMedArticleCard({ article }: { article: PubMedArticle }) {
       {showFull && (
         <div className="px-3 pb-3 space-y-2 border-t border-blue-50">
           {/* Relevance tag */}
-          <div className="mt-2 flex items-center gap-1.5">
-            <span className="text-xs px-1.5 py-0.5 rounded bg-blue-100 text-blue-700 font-medium">
-              Relevance
-            </span>
-            <span className="text-xs text-gray-600">{article.relevance}</span>
-          </div>
+          {article.relevance && (
+            <div className="mt-2 flex items-center gap-1.5">
+              <span className="text-xs px-1.5 py-0.5 rounded bg-blue-100 text-blue-700 font-medium">
+                Relevance
+              </span>
+              <span className="text-xs text-gray-600">{article.relevance}</span>
+            </div>
+          )}
 
           {/* Key Findings */}
-          <div>
-            <div className="text-xs font-medium text-gray-700 mb-1">Key Findings</div>
-            <ul className="space-y-0.5">
-              {article.key_findings.map((f, i) => (
-                <li key={i} className="text-xs text-gray-600 flex items-start gap-1.5">
-                  <span className="text-emerald-500 mt-px shrink-0">&#8226;</span>
-                  {f}
-                </li>
-              ))}
-            </ul>
-          </div>
+          {article.key_findings?.length > 0 && (
+            <div>
+              <div className="text-xs font-medium text-gray-700 mb-1">Key Findings</div>
+              <ul className="space-y-0.5">
+                {article.key_findings.map((f: string, i: number) => (
+                  <li key={i} className="text-xs text-gray-600 flex items-start gap-1.5">
+                    <span className="text-emerald-500 mt-px shrink-0">&#8226;</span>
+                    {f}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
 
           {/* Abstract */}
           <div>

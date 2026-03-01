@@ -1,0 +1,13 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bloom-bio-arena"
+version = "0.1.0"
+description = "Bloom Bio Trading Arena – HUD RL environment for biotech catalyst trading"
+requires-python = ">=3.12"
+dependencies = ["hud-python"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]

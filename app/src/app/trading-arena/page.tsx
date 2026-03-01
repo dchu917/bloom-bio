@@ -7,13 +7,60 @@ import { ArenaHeader } from "@/components/arena/ArenaHeader";
 import { AgentFeed } from "@/components/arena/AgentFeed";
 import { PortfolioPanel } from "@/components/arena/PortfolioPanel";
 import { TradeLog } from "@/components/arena/TradeLog";
-import { CatalystTimeline } from "@/components/arena/CatalystTimeline";
-import { BookOpen, ChevronDown } from "lucide-react";
+import { CatalystCalendar } from "@/components/arena/CatalystCalendar";
+import { BookOpen, ChevronDown, Database } from "lucide-react";
 
 const fetcher = (url: string) => fetch(url).then((r) => r.json());
 
 const STRATEGIES_KEY = "bloom-bio-strategies";
 const LEADERBOARD_KEY = "bloom-bio-leaderboard";
+const SESSION_RUN_KEY = "bloom-arena-run";
+const DATASET_KEY = "bloom-arena-dataset";
+
+interface DatasetOption {
+  id: string;
+  label: string;
+  description: string;
+  url: string;
+  sampleSize?: number; // if set, randomly sample N from the dataset
+}
+
+const DATASETS: DatasetOption[] = [
+  {
+    id: "bta-2023",
+    label: "2023 Catalysts (10 of 125)",
+    description: "Random 10 from 125 real 2023 biotech catalysts",
+    url: "/data/bta_scenarios_2023.json",
+    sampleSize: 10,
+  },
+  {
+    id: "bta-50",
+    label: "Curated 50 (10 of 50)",
+    description: "Random 10 from 50 curated oncology catalysts",
+    url: "/data/bta_scenarios_50.json",
+    sampleSize: 10,
+  },
+  {
+    id: "bta-oncology",
+    label: "BTA Oncology (10 of 389)",
+    description: "Random 10 from 389 real oncology catalysts",
+    url: "/data/bta_scenarios_oncology.json",
+    sampleSize: 10,
+  },
+  {
+    id: "bta-full",
+    label: "BTA Full (10 of 655)",
+    description: "Random 10 from 655 real biotech catalysts",
+    url: "/data/bta_scenarios.json",
+    sampleSize: 10,
+  },
+  {
+    id: "original",
+    label: "Demo (10 stocks)",
+    description: "Original 10 fictional biotech catalysts",
+    url: "/data/catalyst_scenarios.json",
+  },
+];
 
 function loadStrategies(): Strategy[] {
   if (typeof window === "undefined") return [];
@@ -36,11 +83,43 @@ function saveToLeaderboard(entry: LeaderboardEntry) {
   }
 }
 
-export default function TradingArenaPage() {
-  const { data: scenarios } = useSWR<CatalystScenario[]>(
-    "/data/catalyst_scenarios.json",
-    fetcher
+function sampleScenarios(all: CatalystScenario[], n: number): CatalystScenario[] {
+  if (all.length <= n) return all;
+  // Fisher-Yates shuffle on a copy, take first n, sort by date
+  const shuffled = [...all];
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+  return shuffled.slice(0, n).sort(
+    (a, b) => new Date(a.catalyst_date).getTime() - new Date(b.catalyst_date).getTime()
   );
+}
+
+export default function TradingArenaPage() {
+  // Dataset selection
+  const [datasetId, setDatasetId] = useState(() => {
+    if (typeof window === "undefined") return "bta-2023";
+    return localStorage.getItem(DATASET_KEY) || "bta-2023";
+  });
+  const [showDatasetPicker, setShowDatasetPicker] = useState(false);
+  const dataset = DATASETS.find((d) => d.id === datasetId) ?? DATASETS[0];
+
+  const { data: rawScenarios } = useSWR<CatalystScenario[]>(dataset.url, fetcher);
+
+  // Sample scenarios if dataset has a sampleSize limit
+  const [sampledScenarios, setSampledScenarios] = useState<CatalystScenario[] | null>(null);
+  const scenarios = sampledScenarios ?? rawScenarios ?? null;
+
+  // Re-sample when dataset changes or raw data loads
+  useEffect(() => {
+    if (!rawScenarios) return;
+    if (dataset.sampleSize) {
+      setSampledScenarios(sampleScenarios(rawScenarios, dataset.sampleSize));
+    } else {
+      setSampledScenarios(null);
+    }
+  }, [rawScenarios, dataset.sampleSize]);
 
   const [events, setEvents] = useState<AgentEvent[]>([]);
   const [portfolio, setPortfolio] = useState<Portfolio | null>(null);
@@ -64,14 +143,13 @@ export default function TradingArenaPage() {
     [strategies, selectedStrategyId]
   );
 
-  // Track which tickers the agent has looked at via tool calls
+  // Track which tickers the agent has looked at via tool calls or trades
   const analyzedTickers = useMemo(() => {
     const tickers = new Set<string>();
     for (const ev of events) {
       if (ev.type === "tool_call") {
         const input = ev.input as Record<string, unknown>;
         if (typeof input.ticker === "string") tickers.add(input.ticker);
-        // compare_to_soc uses disease/line — match back to scenarios
         if (ev.tool === "compare_to_soc" && scenarios) {
           const d = (input.disease as string)?.toLowerCase();
           const l = input.line as string;
@@ -80,22 +158,138 @@ export default function TradingArenaPage() {
           }
         }
       }
+      if (ev.type === "trade") tickers.add(ev.trade.ticker);
+    }
+    // Also include tickers from portfolio trades (backup)
+    if (portfolio?.trades) {
+      for (const t of portfolio.trades) tickers.add(t.ticker);
     }
     return tickers;
-  }, [events, scenarios]);
+  }, [events, scenarios, portfolio]);
 
-  // Ref to capture trades for leaderboard saving (avoids stale closure)
+  // Stable refs for use inside callbacks (avoid stale closures)
+  const runIdRef = useRef<string | null>(null);
   const tradesRef = useRef<Trade[]>([]);
   tradesRef.current = trades;
+  const selectedStrategyRef = useRef(selectedStrategy);
+  selectedStrategyRef.current = selectedStrategy;
+
+  // ── Event handler (stable — no deps) ─────────────────────────────
+
+  const handleEvent = useCallback((event: AgentEvent) => {
+    setEvents((prev) => {
+      const next = [...prev, event];
+      // Persist to sessionStorage for refresh resilience
+      try {
+        sessionStorage.setItem(
+          SESSION_RUN_KEY,
+          JSON.stringify({
+            runId: runIdRef.current,
+            events: next,
+            running: event.type !== "done" && event.type !== "error",
+          })
+        );
+      } catch {
+        /* quota exceeded — ignore */
+      }
+      return next;
+    });
+
+    switch (event.type) {
+      case "portfolio_update":
+        setPortfolio(event.portfolio);
+        break;
+      case "trade":
+        setTrades((prev) => [...prev, event.trade]);
+        break;
+      case "done":
+        setPortfolio(event.final_portfolio);
+        setReward(event.reward);
+        setIsDone(true);
+        setIsRunning(false);
+        saveToLeaderboard({
+          id: `run-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
+          strategy_id: selectedStrategyRef.current?.id ?? null,
+          strategy_name: selectedStrategyRef.current?.name ?? "Default (No Strategy)",
+          reward: event.reward,
+          total_pnl: event.final_portfolio.total_pnl,
+          total_value: event.final_portfolio.total_value,
+          starting_cash: event.final_portfolio.starting_cash,
+          trades_count: event.final_portfolio.trades?.length ?? tradesRef.current.length,
+          trades: event.final_portfolio.trades?.length
+            ? event.final_portfolio.trades
+            : [...tradesRef.current],
+          positions: event.final_portfolio.positions,
+          timestamp: Date.now(),
+        });
+        break;
+      case "error":
+        setIsRunning(false);
+        break;
+    }
+  }, []);
+
+  // ── SSE stream consumer (shared by start + reconnect) ─────────────
+
+  const consumeStream = useCallback(
+    async (response: Response) => {
+      const reader = response.body?.getReader();
+      if (!reader) return;
+
+      const decoder = new TextDecoder();
+      let buffer = "";
+
+      try {
+        while (true) {
+          const { done, value } = await reader.read();
+          if (done) break;
+
+          buffer += decoder.decode(value, { stream: true });
+          const lines = buffer.split("\n");
+          buffer = lines.pop() || "";
+
+          for (const line of lines) {
+            if (!line.startsWith("data: ")) continue;
+            const json = line.slice(6).trim();
+            if (!json) continue;
+
+            try {
+              const parsed = JSON.parse(json);
+              // run_id is a transport-level event, not a domain event
+              if (parsed.type === "run_id") {
+                runIdRef.current = parsed.id;
+                continue;
+              }
+              handleEvent(parsed as AgentEvent);
+            } catch {
+              /* malformed event */
+            }
+          }
+        }
+      } catch (err) {
+        if (err instanceof DOMException && err.name === "AbortError") return;
+        const message = err instanceof Error ? err.message : "Connection error";
+        setEvents((prev) => [...prev, { type: "error", message }]);
+      }
+    },
+    [handleEvent]
+  );
+
+  // ── Start a new run ────────────────────────────────────────────────
 
   const handleStart = useCallback(async () => {
-    // Reset state
+    // Cancel any existing connection
+    abortRef.current?.abort();
+
+    // Clear state
     setEvents([]);
     setPortfolio(null);
     setTrades([]);
     setIsRunning(true);
     setIsDone(false);
     setReward(null);
+    runIdRef.current = null;
+    sessionStorage.removeItem(SESSION_RUN_KEY);
 
     const controller = new AbortController();
     abortRef.current = controller;
@@ -106,7 +300,10 @@ export default function TradingArenaPage() {
       const res = await fetch("/api/agent/run", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ strategy_prompt: strategyPrompt }),
+        body: JSON.stringify({
+          strategy_prompt: strategyPrompt,
+          scenarios: scenarios,
+        }),
         signal: controller.signal,
       });
 
@@ -120,71 +317,10 @@ export default function TradingArenaPage() {
         return;
       }
 
-      const reader = res.body?.getReader();
-      if (!reader) return;
-
-      const decoder = new TextDecoder();
-      let buffer = "";
-
-      while (true) {
-        const { done, value } = await reader.read();
-        if (done) break;
-
-        buffer += decoder.decode(value, { stream: true });
-        const lines = buffer.split("\n");
-        buffer = lines.pop() || "";
-
-        for (const line of lines) {
-          if (!line.startsWith("data: ")) continue;
-          const json = line.slice(6).trim();
-          if (!json) continue;
-
-          try {
-            const event: AgentEvent = JSON.parse(json);
-            setEvents((prev) => [...prev, event]);
-
-            if (event.type === "portfolio_update") {
-              setPortfolio(event.portfolio);
-            }
-            if (event.type === "trade") {
-              setTrades((prev) => [...prev, event.trade]);
-            }
-            if (event.type === "done") {
-              setPortfolio(event.final_portfolio);
-              setReward(event.reward);
-              setIsDone(true);
-
-              // Save to leaderboard
-              const leaderboardEntry: LeaderboardEntry = {
-                id: `run-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
-                strategy_id: selectedStrategy?.id ?? null,
-                strategy_name: selectedStrategy?.name ?? "Default (No Strategy)",
-                reward: event.reward,
-                total_pnl: event.final_portfolio.total_pnl,
-                total_value: event.final_portfolio.total_value,
-                starting_cash: event.final_portfolio.starting_cash,
-                trades_count: tradesRef.current.length + (event.final_portfolio.trades?.length ? 0 : 0),
-                trades: [...tradesRef.current],
-                positions: event.final_portfolio.positions,
-                timestamp: Date.now(),
-              };
-              // Use trades from the final portfolio if available
-              if (event.final_portfolio.trades?.length) {
-                leaderboardEntry.trades = event.final_portfolio.trades;
-                leaderboardEntry.trades_count = event.final_portfolio.trades.length;
-              } else {
-                leaderboardEntry.trades_count = tradesRef.current.length;
-              }
-              saveToLeaderboard(leaderboardEntry);
-            }
-          } catch {
-            // skip malformed events
-          }
-        }
-      }
+      await consumeStream(res);
     } catch (err: unknown) {
       if (err instanceof DOMException && err.name === "AbortError") {
-        // User stopped
+        // User stopped or navigated away — don't show error
       } else {
         const message = err instanceof Error ? err.message : "Connection error";
         setEvents((prev) => [...prev, { type: "error", message }]);
@@ -192,11 +328,93 @@ export default function TradingArenaPage() {
     } finally {
       setIsRunning(false);
     }
-  }, [selectedStrategy]);
+  }, [selectedStrategy, consumeStream, scenarios]);
+
+  // ── Reconnect to an existing run ───────────────────────────────────
+
+  const reconnect = useCallback(
+    async (runId: string, fromIndex: number) => {
+      const controller = new AbortController();
+      abortRef.current = controller;
+
+      try {
+        const res = await fetch(
+          `/api/agent/run?id=${encodeURIComponent(runId)}&from=${fromIndex}`,
+          { signal: controller.signal }
+        );
+
+        if (!res.ok) {
+          // Run expired or server restarted — show what we have
+          setIsRunning(false);
+          return;
+        }
+
+        await consumeStream(res);
+      } catch (err: unknown) {
+        if (!(err instanceof DOMException && err.name === "AbortError")) {
+          setIsRunning(false);
+        }
+      } finally {
+        setIsRunning(false);
+      }
+    },
+    [consumeStream]
+  );
+
+  // ── Stop the current run ───────────────────────────────────────────
 
   const handleStop = useCallback(() => {
     abortRef.current?.abort();
     setIsRunning(false);
+    // Mark session as stopped so refresh doesn't try to reconnect
+    try {
+      const stored = sessionStorage.getItem(SESSION_RUN_KEY);
+      if (stored) {
+        const data = JSON.parse(stored);
+        data.running = false;
+        sessionStorage.setItem(SESSION_RUN_KEY, JSON.stringify(data));
+      }
+    } catch {
+      /* ignore */
+    }
+  }, []);
+
+  // ── Restore state from sessionStorage on mount ─────────────────────
+
+  useEffect(() => {
+    const stored = sessionStorage.getItem(SESSION_RUN_KEY);
+    if (!stored) return;
+
+    try {
+      const { runId, events: storedEvents, running } = JSON.parse(stored);
+      if (!storedEvents?.length) return;
+
+      // Restore UI state from stored events
+      setEvents(storedEvents);
+      let lastPortfolio: Portfolio | null = null;
+      const restoredTrades: Trade[] = [];
+      for (const ev of storedEvents) {
+        if (ev.type === "portfolio_update") lastPortfolio = ev.portfolio;
+        if (ev.type === "trade") restoredTrades.push(ev.trade);
+        if (ev.type === "done") {
+          lastPortfolio = ev.final_portfolio;
+          setReward(ev.reward);
+          setIsDone(true);
+        }
+      }
+      if (lastPortfolio) setPortfolio(lastPortfolio);
+      setTrades(restoredTrades);
+
+      // If the run was still active, reconnect to pick up new events
+      if (running && runId) {
+        runIdRef.current = runId;
+        setIsRunning(true);
+        reconnect(runId, storedEvents.length);
+      }
+    } catch {
+      /* corrupted data — ignore */
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   if (!scenarios) {
@@ -216,8 +434,59 @@ export default function TradingArenaPage() {
         </p>
       </div>
 
-      {/* Strategy Selector */}
-      <div className="mb-4">
+      {/* Dataset & Strategy Selectors */}
+      <div className="mb-4 flex flex-wrap items-start gap-3">
+        {/* Dataset Selector */}
+        <div className="relative inline-block">
+          <button
+            onClick={() => setShowDatasetPicker(!showDatasetPicker)}
+            disabled={isRunning}
+            className="flex items-center gap-2 px-4 py-2 rounded-lg bg-white border border-gray-200 text-sm hover:border-gray-300 transition-colors disabled:opacity-50"
+          >
+            <Database size={14} className="text-gray-400" />
+            <span className="text-gray-700">{dataset.label}</span>
+            <ChevronDown size={14} className="text-gray-400" />
+          </button>
+
+          {showDatasetPicker && (
+            <div className="absolute top-full left-0 mt-1 w-80 bg-white rounded-xl border border-gray-200 shadow-lg z-50 overflow-hidden">
+              {DATASETS.map((ds) => (
+                <button
+                  key={ds.id}
+                  onClick={() => {
+                    setDatasetId(ds.id);
+                    localStorage.setItem(DATASET_KEY, ds.id);
+                    setShowDatasetPicker(false);
+                    // Reset sampled scenarios so next load triggers re-sample
+                    setSampledScenarios(null);
+                  }}
+                  className={`w-full text-left px-4 py-3 hover:bg-gray-50 transition-colors border-b border-gray-50 ${
+                    datasetId === ds.id ? "bg-emerald-50" : ""
+                  }`}
+                >
+                  <div className="text-sm font-medium text-gray-900">
+                    {ds.label}
+                  </div>
+                  <div className="text-xs text-gray-500">{ds.description}</div>
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
+
+        {/* Resample button for datasets with sampleSize */}
+        {dataset.sampleSize && rawScenarios && !isRunning && (
+          <button
+            onClick={() => {
+              setSampledScenarios(sampleScenarios(rawScenarios, dataset.sampleSize!));
+            }}
+            className="px-3 py-2 rounded-lg border border-gray-200 bg-white text-xs text-gray-500 hover:border-gray-300 hover:text-gray-700 transition-colors"
+          >
+            Reshuffle
+          </button>
+        )}
+
+        {/* Strategy Selector */}
         <div className="relative inline-block">
           <button
             onClick={() => setShowStrategyPicker(!showStrategyPicker)}
@@ -277,16 +546,17 @@ export default function TradingArenaPage() {
           )}
         </div>
 
-        {selectedStrategy && (
-          <div className="mt-2 bg-gray-50 rounded-lg px-3 py-2 inline-block">
-            <pre className="text-xs text-gray-500 whitespace-pre-wrap font-mono max-w-xl">
-              {selectedStrategy.prompt.length > 200
-                ? selectedStrategy.prompt.slice(0, 200) + "..."
-                : selectedStrategy.prompt}
-            </pre>
-          </div>
-        )}
       </div>
+
+      {selectedStrategy && (
+        <div className="mb-4 bg-gray-50 rounded-lg px-3 py-2 inline-block">
+          <pre className="text-xs text-gray-500 whitespace-pre-wrap font-mono max-w-xl">
+            {selectedStrategy.prompt.length > 200
+              ? selectedStrategy.prompt.slice(0, 200) + "..."
+              : selectedStrategy.prompt}
+          </pre>
+        </div>
+      )}
 
       {/* Arena Header */}
       <ArenaHeader
@@ -299,27 +569,32 @@ export default function TradingArenaPage() {
       />
 
       {/* Main content: Agent Feed + Sidebar */}
-      <div className="mt-4 grid grid-cols-1 lg:grid-cols-5 gap-4">
-        {/* Agent feed - 3/5 */}
-        <div className="lg:col-span-3 bg-white rounded-2xl border border-gray-100 p-4 min-h-[500px] max-h-[700px] overflow-auto">
-          <h3 className="text-sm font-semibold text-gray-900 mb-3 sticky top-0 bg-white pb-2 border-b border-gray-50">
+      <div className="mt-4 grid grid-cols-1 lg:grid-cols-3 gap-4">
+        {/* Agent feed - 2/3 */}
+        <div className="lg:col-span-2 bg-white rounded-2xl border border-gray-100 p-4 max-h-[600px] overflow-auto">
+          <h3 className="text-sm font-semibold text-gray-900 mb-3 sticky top-0 bg-white pb-2 border-b border-gray-50 z-10">
             Agent Reasoning
           </h3>
-          <AgentFeed events={events} isRunning={isRunning} />
+          <AgentFeed events={events} isRunning={isRunning} scenarios={scenarios} />
         </div>
 
-        {/* Sidebar - 2/5 */}
-        <div className="lg:col-span-2 space-y-4">
-          <CatalystTimeline
-            scenarios={scenarios}
-            trades={trades}
-            analyzedTickers={analyzedTickers}
-            isRunning={isRunning}
-            isDone={isDone}
-          />
+        {/* Sidebar - 1/3 */}
+        <div className="lg:col-span-1 max-h-[600px] overflow-auto space-y-4">
           <PortfolioPanel portfolio={portfolio} />
-          <TradeLog trades={trades} />
+          <TradeLog trades={portfolio?.trades?.length ? portfolio.trades : trades} />
         </div>
+      </div>
+
+      {/* Calendar view */}
+      <div className="mt-4">
+        <CatalystCalendar
+          scenarios={scenarios}
+          trades={portfolio?.trades?.length ? portfolio.trades : trades}
+          positions={portfolio?.positions ?? []}
+          analyzedTickers={analyzedTickers}
+          isRunning={isRunning}
+          isDone={isDone}
+        />
       </div>
     </div>
   );

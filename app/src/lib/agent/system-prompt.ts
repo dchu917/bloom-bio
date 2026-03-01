@@ -2,10 +2,18 @@ import { CatalystScenario } from "./types";
 
 export function buildSystemPrompt(scenarios: CatalystScenario[], customStrategy?: string): string {
   const scenarioList = scenarios
-    .map(
-      (s) =>
-        `- **${s.ticker}** (${s.company}): ${s.phase} ${s.trial_name} — ${s.drug_name} (${s.mechanism}) in ${s.line} ${s.disease}. ORR=${s.reported_orr}%${s.reported_median_pfs ? `, mPFS=${s.reported_median_pfs}mo` : ""}${s.reported_median_os ? `, mOS=${s.reported_median_os}mo` : ""}. Price: $${s.pre_price}. MCap: $${s.market_cap_mm}M.`
-    )
+    .map((s) => {
+      const parts = [`- **${s.ticker}** (${s.company}): ${s.phase}`];
+      if (s.trial_name) parts.push(s.trial_name);
+      parts.push(`— ${s.drug_name}`);
+      if (s.mechanism) parts.push(`(${s.mechanism})`);
+      parts.push(`in ${s.line} ${s.disease}.`);
+      if (s.reported_orr) parts.push(`ORR=${s.reported_orr}%`);
+      if (s.reported_median_pfs) parts.push(`mPFS=${s.reported_median_pfs}mo`);
+      if (s.reported_median_os) parts.push(`mOS=${s.reported_median_os}mo`);
+      parts.push(`Price: $${s.pre_price}. MCap: $${s.market_cap_mm}M.`);
+      return parts.join(" ");
+    })
     .join("\n");
 
   const pressReleases = scenarios

@@ -1,7 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { ChevronDown, ChevronRight, Database, Search, TrendingUp, Wallet, Info, BookOpen, ExternalLink } from "lucide-react";
+import { ChevronDown, ChevronRight, Database, Search, TrendingUp, Wallet, Info, BookOpen, ExternalLink, Globe } from "lucide-react";
+import { BrowseModal } from "@/components/deploy/BrowseModal";
 
 const TOOL_CONFIG: Record<string, { label: string; color: string; bg: string; icon: React.ElementType }> = {
   compare_to_soc: { label: "SOC Comparison", color: "text-gray-700", bg: "bg-gray-50", icon: Database },
@@ -61,9 +62,10 @@ interface PubMedArticle {
   abstract: string;
   key_findings: string[];
   relevance: string;
+  pubmed_url?: string;
 }
 
-function PubMedArticleCard({ article }: { article: PubMedArticle }) {
+function PubMedArticleCard({ article, onBrowse }: { article: PubMedArticle; onBrowse?: (url: string) => void }) {
   const [showFull, setShowFull] = useState(false);
 
   return (
@@ -123,12 +125,26 @@ function PubMedArticleCard({ article }: { article: PubMedArticle }) {
             <p className="text-xs text-gray-500 leading-relaxed">{article.abstract}</p>
           </div>
 
-          {/* DOI link */}
-          <div className="flex items-center gap-1.5 pt-1">
-            <ExternalLink size={10} className="text-blue-400" />
-            <span className="text-xs text-blue-500 font-mono">
-              PMID: {article.pmid} &middot; {article.doi}
-            </span>
+          {/* DOI link + browse button */}
+          <div className="flex items-center gap-2 pt-1">
+            <div className="flex items-center gap-1.5 flex-1 min-w-0">
+              <ExternalLink size={10} className="text-blue-400 shrink-0" />
+              <span className="text-xs text-blue-500 font-mono truncate">
+                PMID: {article.pmid} &middot; {article.doi}
+              </span>
+            </div>
+            {article.pubmed_url && onBrowse && (
+              <button
+                onClick={(e) => {
+                  e.stopPropagation();
+                  onBrowse(article.pubmed_url!);
+                }}
+                className="flex items-center gap-1 text-xs px-2 py-1 rounded-md bg-blue-50 text-blue-600 hover:bg-blue-100 transition-colors shrink-0"
+              >
+                <Globe size={10} />
+                View in browser
+              </button>
+            )}
           </div>
         </div>
       )}
@@ -136,7 +152,7 @@ function PubMedArticleCard({ article }: { article: PubMedArticle }) {
   );
 }
 
-function PubMedResultsView({ result }: { result: Record<string, unknown> }) {
+function PubMedResultsView({ result, onBrowse }: { result: Record<string, unknown>; onBrowse?: (url: string) => void }) {
   const results = (result.results as PubMedArticle[]) || [];
   const query = result.query as string;
 
@@ -148,7 +164,7 @@ function PubMedResultsView({ result }: { result: Record<string, unknown> }) {
         <span className="text-xs text-gray-400 ml-auto">{results.length} results</span>
       </div>
       {results.map((article) => (
-        <PubMedArticleCard key={article.pmid} article={article} />
+        <PubMedArticleCard key={article.pmid} article={article} onBrowse={onBrowse} />
       ))}
     </div>
   );
@@ -166,6 +182,7 @@ export function ToolCallCard({
   isPending: boolean;
 }) {
   const [expanded, setExpanded] = useState(false);
+  const [browseUrl, setBrowseUrl] = useState<string | null>(null);
   const config = TOOL_CONFIG[tool] ?? { label: tool, color: "text-gray-700", bg: "bg-gray-50", icon: Info };
   const Icon = config.icon;
 
@@ -205,7 +222,7 @@ export function ToolCallCard({
       )}
 
       {/* PubMed results (always visible when available) */}
-      {showPubmed && <PubMedResultsView result={result} />}
+      {showPubmed && <PubMedResultsView result={result} onBrowse={setBrowseUrl} />}
 
       {/* Trade result summary */}
       {tool === "execute_trade" && result && !("error" in result) && (() => {
@@ -232,6 +249,22 @@ export function ToolCallCard({
         );
       })()}
 
+      {/* Press release button for stock info */}
+      {tool === "get_stock_info" && result && (result.press_release_url as string) && (
+        <div className="px-3 py-2 bg-white border-t border-gray-50">
+          <button
+            onClick={(e) => {
+              e.stopPropagation();
+              setBrowseUrl(result.press_release_url as string);
+            }}
+            className="flex items-center gap-1.5 text-xs px-2.5 py-1.5 rounded-md bg-cyan-50 text-cyan-600 hover:bg-cyan-100 transition-colors"
+          >
+            <Globe size={10} />
+            View press release
+          </button>
+        </div>
+      )}
+
       {/* Expanded raw JSON (for non-pubmed tools, or as fallback) */}
       {expanded && !showPubmed && (
         <div className="px-3 py-2 bg-gray-50 border-t border-gray-100 max-h-64 overflow-auto">
@@ -257,6 +290,11 @@ export function ToolCallCard({
             {JSON.stringify(result, null, 2)}
           </pre>
         </div>
+      )}
+
+      {/* Browse modal */}
+      {browseUrl && (
+        <BrowseModal url={browseUrl} onClose={() => setBrowseUrl(null)} />
       )}
     </div>
   );

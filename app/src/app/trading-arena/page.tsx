@@ -65,7 +65,7 @@ export default function TradingArenaPage() {
     [strategies, selectedStrategyId]
   );
 
-  // Track which tickers the agent has looked at via tool calls
+  // Track which tickers the agent has looked at via tool calls or trades
   const analyzedTickers = useMemo(() => {
     const tickers = new Set<string>();
     for (const ev of events) {
@@ -80,9 +80,14 @@ export default function TradingArenaPage() {
           }
         }
       }
+      if (ev.type === "trade") tickers.add(ev.trade.ticker);
+    }
+    // Also include tickers from portfolio trades (backup)
+    if (portfolio?.trades) {
+      for (const t of portfolio.trades) tickers.add(t.ticker);
     }
     return tickers;
-  }, [events, scenarios]);
+  }, [events, scenarios, portfolio]);
 
   // Stable refs for use inside callbacks (avoid stale closures)
   const runIdRef = useRef<string | null>(null);
@@ -443,7 +448,7 @@ export default function TradingArenaPage() {
         {/* Sidebar - 1/3 */}
         <div className="lg:col-span-1 max-h-[600px] overflow-auto space-y-4">
           <PortfolioPanel portfolio={portfolio} />
-          <TradeLog trades={trades} />
+          <TradeLog trades={portfolio?.trades?.length ? portfolio.trades : trades} />
         </div>
       </div>
 
@@ -451,7 +456,7 @@ export default function TradingArenaPage() {
       <div className="mt-4">
         <CatalystCalendar
           scenarios={scenarios}
-          trades={trades}
+          trades={portfolio?.trades?.length ? portfolio.trades : trades}
           positions={portfolio?.positions ?? []}
           analyzedTickers={analyzedTickers}
           isRunning={isRunning}

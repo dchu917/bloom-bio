@@ -291,13 +291,13 @@ export default function TradingArenaPage() {
       let delay = 0;
       switch (event.type) {
         case "thinking":
-          delay = 80;   // short pause before first reasoning token
+          delay = 200;  // visible pause for reasoning tokens
           break;
         case "message":
-          delay = 200;  // pause between message blocks
+          delay = 300;  // pause between message blocks
           break;
         case "message_delta":
-          delay = 15;   // very fast drip for smooth streaming
+          delay = 40;   // smooth streaming drip
           break;
         case "tool_call":
           delay = 200;  // brief pause before tool call shows

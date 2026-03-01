@@ -10,6 +10,7 @@ import {
   TrendingDown,
   ExternalLink,
   FlaskConical,
+  FileText,
 } from "lucide-react";
 
 interface CatalystScenario {
@@ -267,6 +268,16 @@ function ScenarioCard({ scenario }: { scenario: CatalystScenario }) {
                 {scenario.bta_nct_id}
               </a>
             )}
+            <a
+              href={`https://patents.google.com/?q=${encodeURIComponent(scenario.drug_name)}&assignee=${encodeURIComponent(scenario.company)}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-1 text-blue-500 hover:text-blue-700"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <FileText size={10} />
+              Patents
+            </a>
           </div>
         </div>
       )}

@@ -236,6 +236,55 @@ export default function TradingArenaPage() {
     }, 2000);
   }, [events, isRunning]);
 
+  // ── Pacing: drip events one at a time so it feels like thinking ────
+
+  const eventQueueRef = useRef<AgentEvent[]>([]);
+  const drainingRef = useRef(false);
+
+  const drainQueue = useCallback(async (signal: AbortSignal) => {
+    if (drainingRef.current) return;
+    drainingRef.current = true;
+
+    while (eventQueueRef.current.length > 0 && !signal.aborted) {
+      const event = eventQueueRef.current.shift()!;
+      handleEvent(event);
+
+      // Pacing delay based on event type
+      let delay = 0;
+      switch (event.type) {
+        case "thinking":
+          delay = 400;  // pause before reasoning appears
+          break;
+        case "message":
+          delay = 300;  // pause between message blocks
+          break;
+        case "message_delta":
+          delay = 30;   // fast drip for streaming text
+          break;
+        case "tool_call":
+          delay = 200;  // brief pause before tool call shows
+          break;
+        case "tool_result":
+          delay = 150;  // result appears shortly after
+          break;
+        case "trade":
+          delay = 500;  // dramatic pause before trade decision
+          break;
+        case "status":
+          delay = 100;
+          break;
+        default:
+          delay = 50;
+      }
+
+      if (delay > 0 && eventQueueRef.current.length > 0) {
+        await new Promise((r) => setTimeout(r, delay));
+      }
+    }
+
+    drainingRef.current = false;
+  }, [handleEvent]);
+
   // ── Polling loop (shared by start + reconnect) ─────────────────────
 
   const pollRun = useCallback(
@@ -251,33 +300,35 @@ export default function TradingArenaPage() {
             { signal: controller.signal }
           );
           if (!res.ok) {
-            // Run expired or server restarted
             setIsRunning(false);
             return;
           }
           const { events: newEvents, done, total } = await res.json();
 
           if (newEvents.length > 0) {
-            for (const event of newEvents) {
-              handleEvent(event as AgentEvent);
-            }
+            eventQueueRef.current.push(...newEvents);
             cursor = total;
+            // Start draining without blocking the poll loop
+            drainQueue(controller.signal);
           }
 
           if (done) {
+            // Wait for queue to finish draining before marking done
+            while (eventQueueRef.current.length > 0 && !controller.signal.aborted) {
+              await new Promise((r) => setTimeout(r, 100));
+            }
             setIsRunning(false);
             return;
           }
           await new Promise((r) => setTimeout(r, 300));
         } catch (err) {
           if (err instanceof DOMException && err.name === "AbortError") return;
-          // Retry after backoff
           await new Promise((r) => setTimeout(r, 2000));
         }
       }
       setIsRunning(false);
     },
-    [handleEvent]
+    [handleEvent, drainQueue]
   );
 
   // ── Start a new run ────────────────────────────────────────────────

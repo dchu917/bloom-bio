@@ -127,3 +127,18 @@
   font-family: "Viroqua", Georgia, serif;
   line-height: 1.05;
 }
+
+@keyframes feed-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-feed-in {
+  animation: feed-in 0.3s ease-out both;
+}

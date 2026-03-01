@@ -60,12 +60,12 @@ function buildFeedItems(events: AgentEvent[]): FeedItem[] {
         items.push({ kind: "message", content: ev.content });
         break;
       case "message_delta": {
-        // Merge consecutive deltas into a single growing message
+        // Merge deltas into the last thinking or message block
         const last = items[items.length - 1];
-        if (last && last.kind === "message") {
+        if (last && (last.kind === "message" || last.kind === "thinking")) {
           last.content += ev.content;
         } else {
-          items.push({ kind: "message", content: ev.content });
+          items.push({ kind: "thinking", content: ev.content });
         }
         break;
       }
@@ -520,9 +520,9 @@ export function AgentFeed({
     [items, scenarios]
   );
 
-  // Check if the last event is a message_delta (agent is actively streaming text)
+  // Check if the agent is actively streaming text (thinking or message_delta)
   const lastEvent = events[events.length - 1];
-  const isStreamingText = isRunning && lastEvent?.type === "message_delta";
+  const isStreamingText = isRunning && (lastEvent?.type === "message_delta" || lastEvent?.type === "thinking");
 
   // Auto-scroll only within the nearest scrollable ancestor, not the whole page
   useEffect(() => {

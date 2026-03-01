@@ -105,28 +105,18 @@ async function* consumeStream(
 
     const delta = choice.delta;
 
-    // Accumulate text content and yield at sentence boundaries
+    // Stream text content immediately — yield every chunk for smooth output
     if (delta.content) {
       content += delta.content;
 
-      const newContent = content.slice(lastYieldedLength);
-      if (
-        newContent.includes(". ") ||
-        newContent.includes(".\n") ||
-        newContent.includes("! ") ||
-        newContent.includes("? ") ||
-        newContent.includes(":\n") ||
-        newContent.length > 30
-      ) {
-        yield {
-          contentDelta: newContent,
-          content,
-          toolCalls: [],
-          finishReason,
-          done: false,
-        };
-        lastYieldedLength = content.length;
-      }
+      yield {
+        contentDelta: delta.content,
+        content,
+        toolCalls: [],
+        finishReason,
+        done: false,
+      };
+      lastYieldedLength = content.length;
     }
 
     // Accumulate tool call deltas
@@ -300,8 +290,6 @@ export async function* runAgent(
 
     // Inner agentic loop: max 5 turns per catalyst
     for (let turn = 0; turn < 5; turn++) {
-      yield { type: "status", message: `${scenario.ticker}: calling model...`, turn };
-
       let response: Response;
       try {
         response = await callAzure(url, apiKey, messages);
@@ -323,14 +311,21 @@ export async function* runAgent(
         return;
       }
 
-      // Consume streaming response
+      // Consume streaming response — stream reasoning as thinking deltas
       let assistantContent: string | null = null;
       let toolCalls: ToolCall[] = [];
       let finishReason = "stop";
+      let isFirstDelta = true;
 
       for await (const result of consumeStream(response)) {
         if (result.contentDelta) {
-          yield { type: "message_delta", content: result.contentDelta };
+          if (isFirstDelta) {
+            // Start a new thinking block
+            yield { type: "thinking", content: result.contentDelta };
+            isFirstDelta = false;
+          } else {
+            yield { type: "message_delta", content: result.contentDelta };
+          }
         }
         if (result.done) {
           assistantContent = result.content;

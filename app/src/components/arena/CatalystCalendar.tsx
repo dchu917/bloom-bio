@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useState, useEffect } from "react";
 import { CatalystScenario, Trade, Position } from "@/lib/agent/types";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 
@@ -263,6 +263,7 @@ export function CatalystCalendar({
   analyzedTickers,
   isRunning,
   isDone,
+  currentAgentDate,
 }: {
   scenarios: CatalystScenario[];
   trades: Trade[];
@@ -270,6 +271,7 @@ export function CatalystCalendar({
   analyzedTickers: Set<string>;
   isRunning: boolean;
   isDone: boolean;
+  currentAgentDate?: string | null;
 }) {
   const monthRange = useMemo(() => getMonthRange(scenarios), [scenarios]);
 
@@ -279,15 +281,42 @@ export function CatalystCalendar({
 
   const [selectedDay, setSelectedDay] = useState<number | null>(null);
 
+  // Auto-navigate to the month containing the agent's current date
+  useEffect(() => {
+    if (!currentAgentDate) return;
+
+    const d = new Date(currentAgentDate + "T00:00:00");
+    const targetMonth = d.getMonth();
+    const targetYear = d.getFullYear();
+
+    const targetIndex = monthRange.findIndex(
+      (m) => m.year === targetYear && m.month === targetMonth
+    );
+    if (targetIndex >= 0 && targetIndex !== monthIndex) {
+      setMonthIndex(targetIndex);
+    }
+  }, [currentAgentDate, monthRange, monthIndex]);
+
   const days = useMemo(
     () => buildCalendarForMonth(year, month, scenarios, trades, positions, analyzedTickers, isDone),
     [year, month, scenarios, trades, positions, analyzedTickers, isDone]
   );
 
-  const currentDay = useMemo(
-    () => getCurrentDay(scenarios, trades, analyzedTickers, isRunning, isDone, year, month),
-    [scenarios, trades, analyzedTickers, isRunning, isDone, year, month]
-  );
+  const currentDay = useMemo(() => {
+    // Use the agent's current date if available (updates day-by-day during mark-to-market)
+    if (currentAgentDate && (isRunning || isDone)) {
+      const d = new Date(currentAgentDate + "T00:00:00");
+      if (d.getMonth() === month && d.getFullYear() === year) {
+        return d.getDate();
+      }
+      // If the agent date is past this month, highlight the last day
+      const agentTime = d.getTime();
+      const monthEnd = new Date(year, month + 1, 0).getTime();
+      if (agentTime > monthEnd) return null; // past this month entirely
+      return null;
+    }
+    return getCurrentDay(scenarios, trades, analyzedTickers, isRunning, isDone, year, month);
+  }, [currentAgentDate, scenarios, trades, analyzedTickers, isRunning, isDone, year, month]);
 
   const monthLabel = new Date(year, month, 1).toLocaleDateString("en-US", {
     month: "long",

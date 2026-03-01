@@ -1,7 +1,7 @@
 "use client";
 
 import { CatalystScenario } from "@/lib/agent/types";
-import { Play, Square, FlaskConical } from "lucide-react";
+import { Play, Square, RotateCcw, FlaskConical } from "lucide-react";
 
 export function ArenaHeader({
   scenarios,
@@ -28,7 +28,7 @@ export function ArenaHeader({
           </span>
         </div>
 
-        {/* Action button */}
+        {/* Action buttons */}
         {isRunning ? (
           <button
             onClick={onStop}
@@ -38,13 +38,15 @@ export function ArenaHeader({
             Stop
           </button>
         ) : (
-          <button
-            onClick={onStart}
-            className="flex items-center gap-2 px-4 py-1.5 bg-emerald-600 text-white rounded-lg text-sm font-medium hover:bg-emerald-700 transition-colors"
-          >
-            <Play size={14} />
-            Start Agent
-          </button>
+          <div className="flex items-center gap-2">
+            <button
+              onClick={onStart}
+              className="flex items-center gap-2 px-4 py-1.5 bg-emerald-600 text-white rounded-lg text-sm font-medium hover:bg-emerald-700 transition-colors"
+            >
+              {isDone ? <RotateCcw size={14} /> : <Play size={14} />}
+              {isDone ? "Restart" : "Start Agent"}
+            </button>
+          </div>
         )}
 
         {/* Status */}

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useCallback, useMemo } from "react";
+import { useState, useEffect, useCallback, useMemo, useRef } from "react";
 import { CatalystScenario, CustomDataset } from "@/lib/agent/types";
 import {
   Plus,
@@ -12,7 +12,62 @@ import {
   Copy,
   Search,
   Check,
+  ChevronDown,
 } from "lucide-react";
+
+// ── Custom Dropdown ─────────────────────────────────────────────────
+
+function Dropdown({
+  value,
+  options,
+  onChange,
+}: {
+  value: string;
+  options: { value: string; label: string }[];
+  onChange: (value: string) => void;
+}) {
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+  const selected = options.find((o) => o.value === value);
+
+  useEffect(() => {
+    if (!open) return;
+    const handler = (e: MouseEvent) => {
+      if (ref.current && !ref.current.contains(e.target as Node)) setOpen(false);
+    };
+    document.addEventListener("mousedown", handler);
+    return () => document.removeEventListener("mousedown", handler);
+  }, [open]);
+
+  return (
+    <div ref={ref} className="relative">
+      <button
+        onClick={() => setOpen(!open)}
+        className="flex items-center gap-2 px-3 py-2 rounded-lg border border-gray-200 bg-white text-sm hover:border-gray-300 transition-colors"
+      >
+        <span className="text-gray-700">{selected?.label ?? value}</span>
+        <ChevronDown size={12} className={`text-gray-400 transition-transform ${open ? "rotate-180" : ""}`} />
+      </button>
+      {open && (
+        <div className="absolute top-full left-0 mt-1 min-w-full w-max bg-white rounded-xl border border-gray-200 shadow-lg z-50 overflow-hidden">
+          {options.map((opt) => (
+            <button
+              key={opt.value}
+              onClick={() => { onChange(opt.value); setOpen(false); }}
+              className={`w-full text-left px-3 py-2 text-sm transition-colors ${
+                value === opt.value
+                  ? "bg-emerald-50 text-emerald-700 font-medium"
+                  : "text-gray-700 hover:bg-gray-50"
+              }`}
+            >
+              {opt.label}
+            </button>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
 
 const STORAGE_KEY = "bloom-bio-datasets";
 
@@ -48,6 +103,7 @@ function ScenarioPicker({
   const [search, setSearch] = useState("");
   const [phaseFilter, setPhaseFilter] = useState<string>("all");
   const [difficultyFilter, setDifficultyFilter] = useState<string>("all");
+  const [mcapFilter, setMcapFilter] = useState<string>("all");
 
   const phases = useMemo(
     () => Array.from(new Set(allScenarios.map((s) => s.phase))).sort(),
@@ -66,9 +122,16 @@ function ScenarioPicker({
         return false;
       if (phaseFilter !== "all" && s.phase !== phaseFilter) return false;
       if (difficultyFilter !== "all" && s.difficulty !== difficultyFilter) return false;
+      if (mcapFilter !== "all") {
+        const mcap = s.market_cap_mm;
+        if (mcapFilter === "micro" && mcap >= 300) return false;
+        if (mcapFilter === "small" && (mcap < 300 || mcap >= 2000)) return false;
+        if (mcapFilter === "mid" && (mcap < 2000 || mcap >= 10000)) return false;
+        if (mcapFilter === "large" && mcap < 10000) return false;
+      }
       return true;
     });
-  }, [allScenarios, search, phaseFilter, difficultyFilter]);
+  }, [allScenarios, search, phaseFilter, difficultyFilter, mcapFilter]);
 
   return (
     <div>
@@ -84,26 +147,35 @@ function ScenarioPicker({
             className="w-full pl-9 pr-3 py-2 rounded-lg border border-gray-200 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500"
           />
         </div>
-        <select
+        <Dropdown
           value={phaseFilter}
-          onChange={(e) => setPhaseFilter(e.target.value)}
-          className="px-3 py-2 rounded-lg border border-gray-200 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500/20"
-        >
-          <option value="all">All Phases</option>
-          {phases.map((p) => (
-            <option key={p} value={p}>{p}</option>
-          ))}
-        </select>
-        <select
+          onChange={setPhaseFilter}
+          options={[
+            { value: "all", label: "All Phases" },
+            ...phases.map((p) => ({ value: p, label: p })),
+          ]}
+        />
+        <Dropdown
           value={difficultyFilter}
-          onChange={(e) => setDifficultyFilter(e.target.value)}
-          className="px-3 py-2 rounded-lg border border-gray-200 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500/20"
-        >
-          <option value="all">All Difficulties</option>
-          <option value="easy">Easy</option>
-          <option value="medium">Medium</option>
-          <option value="hard">Hard</option>
-        </select>
+          onChange={setDifficultyFilter}
+          options={[
+            { value: "all", label: "All Difficulties" },
+            { value: "easy", label: "Easy" },
+            { value: "medium", label: "Medium" },
+            { value: "hard", label: "Hard" },
+          ]}
+        />
+        <Dropdown
+          value={mcapFilter}
+          onChange={setMcapFilter}
+          options={[
+            { value: "all", label: "All Market Caps" },
+            { value: "micro", label: "Micro (<$300M)" },
+            { value: "small", label: "Small ($300M–$2B)" },
+            { value: "mid", label: "Mid ($2B–$10B)" },
+            { value: "large", label: "Large (>$10B)" },
+          ]}
+        />
       </div>
 
       {/* Selection summary */}
@@ -140,6 +212,7 @@ function ScenarioPicker({
               <th className="px-3 py-2">Disease</th>
               <th className="px-3 py-2">Phase</th>
               <th className="px-3 py-2">Date</th>
+              <th className="px-3 py-2">MCap</th>
               <th className="px-3 py-2">Difficulty</th>
             </tr>
           </thead>
@@ -170,6 +243,11 @@ function ScenarioPicker({
                   <td className="px-3 py-2 text-gray-600">{s.disease}</td>
                   <td className="px-3 py-2 text-gray-600">{s.phase}</td>
                   <td className="px-3 py-2 text-gray-500 font-mono text-xs">{s.catalyst_date}</td>
+                  <td className="px-3 py-2 text-gray-500 text-xs">
+                    {s.market_cap_mm >= 1000
+                      ? `$${(s.market_cap_mm / 1000).toFixed(1)}B`
+                      : `$${s.market_cap_mm.toFixed(0)}M`}
+                  </td>
                   <td className="px-3 py-2">
                     <span
                       className={`inline-block px-1.5 py-0.5 rounded text-[10px] font-medium ${
@@ -188,7 +266,7 @@ function ScenarioPicker({
             })}
             {filtered.length === 0 && (
               <tr>
-                <td colSpan={7} className="px-3 py-8 text-center text-gray-400 text-xs">
+                <td colSpan={8} className="px-3 py-8 text-center text-gray-400 text-xs">
                   No scenarios match your filters.
                 </td>
               </tr>

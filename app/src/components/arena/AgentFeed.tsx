@@ -524,7 +524,7 @@ export function AgentFeed({
   const lastEvent = events[events.length - 1];
   const isStreamingText = isRunning && (lastEvent?.type === "message_delta" || lastEvent?.type === "thinking");
 
-  // Auto-scroll only within the nearest scrollable ancestor, not the whole page
+  // Auto-scroll only when user is near the bottom (not if they scrolled up to read)
   useEffect(() => {
     const el = bottomRef.current;
     if (!el) return;
@@ -535,7 +535,10 @@ export function AgentFeed({
         (style.overflowY === "auto" || style.overflowY === "scroll") &&
         parent.scrollHeight > parent.clientHeight
       ) {
-        parent.scrollTop = parent.scrollHeight;
+        const distanceFromBottom = parent.scrollHeight - parent.scrollTop - parent.clientHeight;
+        if (distanceFromBottom < 150) {
+          parent.scrollTop = parent.scrollHeight;
+        }
         return;
       }
       parent = parent.parentElement;

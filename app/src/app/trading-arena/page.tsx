@@ -155,6 +155,7 @@ export default function TradingArenaPage() {
   const [isRunning, setIsRunning] = useState(false);
   const [isDone, setIsDone] = useState(false);
   const [reward, setReward] = useState<number | null>(null);
+  const [currentAgentDate, setCurrentAgentDate] = useState<string | null>(null);
   const abortRef = useRef<AbortController | null>(null);
 
   // Strategy selection
@@ -208,6 +209,15 @@ export default function TradingArenaPage() {
     setEvents((prev) => [...prev, event]);
 
     switch (event.type) {
+      case "scenario_loaded":
+        setCurrentAgentDate(event.scenario.catalyst_date);
+        break;
+      case "status": {
+        // Mark-to-market status messages start with a date like "2023-01-15: ..."
+        const dateMatch = event.message.match(/^(\d{4}-\d{2}-\d{2}):/);
+        if (dateMatch) setCurrentAgentDate(dateMatch[1]);
+        break;
+      }
       case "portfolio_update":
         setPortfolio(event.portfolio);
         break;
@@ -281,13 +291,13 @@ export default function TradingArenaPage() {
       let delay = 0;
       switch (event.type) {
         case "thinking":
-          delay = 80;   // short pause before first reasoning token
+          delay = 200;  // visible pause for reasoning tokens
           break;
         case "message":
-          delay = 200;  // pause between message blocks
+          delay = 300;  // pause between message blocks
           break;
         case "message_delta":
-          delay = 15;   // very fast drip for smooth streaming
+          delay = 40;   // smooth streaming drip
           break;
         case "tool_call":
           delay = 200;  // brief pause before tool call shows
@@ -372,6 +382,7 @@ export default function TradingArenaPage() {
     setIsRunning(true);
     setIsDone(false);
     setReward(null);
+    setCurrentAgentDate(null);
     runIdRef.current = null;
     sessionStorage.removeItem(SESSION_RUN_KEY);
 
@@ -691,6 +702,7 @@ export default function TradingArenaPage() {
           analyzedTickers={analyzedTickers}
           isRunning={isRunning}
           isDone={isDone}
+          currentAgentDate={currentAgentDate}
         />
       </div>
     </div>

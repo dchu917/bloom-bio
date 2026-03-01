@@ -4,8 +4,10 @@ import { buildCatalystPrompt } from "./system-prompt";
 import {
   createPortfolio,
   settlePortfolio,
+  markToMarket,
   calculateReward,
 } from "../trading/portfolio";
+import { getClosingPrice, getUnionTradingDays } from "../trading/prices";
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
@@ -241,7 +243,36 @@ export async function* runAgent(
   );
 
   // ── Outer loop: one catalyst at a time ──────────────────────────────
+  let previousDate: string | null = null;
+
   for (const scenario of sorted) {
+    // ── Day-by-day mark-to-market between catalysts ────────────────
+    if (previousDate && portfolio.positions.length > 0 && scenario.catalyst_date !== previousDate) {
+      const tickers = portfolio.positions.map((p) => p.ticker);
+      const tradingDays = getUnionTradingDays(tickers, previousDate, scenario.catalyst_date);
+
+      for (const day of tradingDays) {
+        const priceMap: Record<string, number> = {};
+        let hasAny = false;
+        for (const ticker of tickers) {
+          const price = getClosingPrice(ticker, day);
+          if (price != null) {
+            priceMap[ticker] = price;
+            hasAny = true;
+          }
+        }
+        if (!hasAny) continue;
+
+        portfolio = markToMarket(portfolio, priceMap);
+        const pctChange = ((portfolio.total_value - portfolio.starting_cash) / portfolio.starting_cash) * 100;
+        const sign = pctChange >= 0 ? "+" : "";
+        yield { type: "status", message: `${day}: portfolio ${sign}${pctChange.toFixed(2)}%` };
+        yield { type: "portfolio_update", portfolio };
+        await sleep(50);
+      }
+    }
+    previousDate = scenario.catalyst_date;
+
     // Scoped context: only this catalyst's scenario is visible to tools
     const ctx: ToolContext = {
       portfolio,

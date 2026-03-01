@@ -192,6 +192,47 @@ export function settlePortfolio(
   };
 }
 
+/**
+ * Mark-to-market: update stock positions with current prices.
+ * Options stay at cost basis (no IV/Greeks data to price mid-flight).
+ * Returns a new Portfolio with updated values.
+ */
+export function markToMarket(
+  portfolio: Portfolio,
+  priceMap: Record<string, number>
+): Portfolio {
+  const updatedPositions: Position[] = portfolio.positions.map((pos) => {
+    const price = priceMap[pos.ticker];
+    if (price == null) return pos;
+
+    const isOption = pos.direction === "call" || pos.direction === "put";
+    if (isOption) return pos; // leave options at cost basis
+
+    const unrealizedPnl =
+      pos.direction === "long"
+        ? (price - pos.avg_price) * pos.shares
+        : (pos.avg_price - price) * pos.shares;
+
+    return { ...pos, current_price: price, pnl: unrealizedPnl };
+  });
+
+  const positionsValue = updatedPositions.reduce((s, p) => {
+    if (p.direction === "call" || p.direction === "put") {
+      return s + p.shares * p.avg_price * 100;
+    }
+    return s + p.shares * p.current_price;
+  }, 0);
+
+  const totalPnl = updatedPositions.reduce((s, p) => s + p.pnl, 0);
+
+  return {
+    ...portfolio,
+    positions: updatedPositions,
+    total_pnl: totalPnl,
+    total_value: portfolio.cash + positionsValue,
+  };
+}
+
 export function calculateReward(portfolio: Portfolio): number {
   return (
     ((portfolio.total_value - portfolio.starting_cash) / portfolio.starting_cash) * 100

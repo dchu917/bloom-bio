@@ -68,23 +68,6 @@ export function ArenaHeader({
         )}
       </div>
 
-      {/* Stock ticker list */}
-      <div className="mt-3 pt-3 border-t border-gray-50 flex flex-wrap gap-2">
-        {scenarios.map((s) => (
-          <span
-            key={s.id}
-            className={`text-xs px-2 py-1 rounded-lg border ${
-              s.difficulty === "easy"
-                ? "border-emerald-200 bg-emerald-50 text-emerald-700"
-                : s.difficulty === "medium"
-                ? "border-amber-200 bg-amber-50 text-amber-700"
-                : "border-red-200 bg-red-50 text-red-700"
-            }`}
-          >
-            {s.ticker} &middot; {s.disease} {s.line}
-          </span>
-        ))}
-      </div>
     </div>
   );
 }

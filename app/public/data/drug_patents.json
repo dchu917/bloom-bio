@@ -95,18 +95,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=carfilzomib&assignee=Amgen%20Inc."
   },
-  "NKTR_2015-03-30_Etirinotecan_pegol__NKTR_102_": {
-    "drug_name": "Etirinotecan pegol (NKTR-102)",
-    "company": "Nektar Therapeutics",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=nktr-102&assignee=Nektar%20Therapeutics"
-  },
-  "IPSEY_2015-03-31_Tasquinimod": {
-    "drug_name": "Tasquinimod",
-    "company": "Ipsen S.A.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=tasquinimod&assignee=Ipsen%20S.A."
-  },
   "EXEL_2015-06-01_Cabozantinib__COMET_2_": {
     "drug_name": "Cabozantinib (COMET-2)",
     "company": "Exelixis, Inc.",
@@ -1008,12 +996,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=125377"
     }
   },
-  "CLDX_2016-03-07_rindopepimut__Rintega_": {
-    "drug_name": "rindopepimut (Rintega)",
-    "company": "Celldex Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=rindopepimut&assignee=Celldex%20Therapeutics%2C%20Inc."
-  },
   "PFE_2016-04-13_Ibrance__palbociclib_": {
     "drug_name": "Ibrance (palbociclib)",
     "company": "Pfizer Inc.",
@@ -1279,12 +1261,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=abemaciclib&assignee=Eli%20Lilly%20and%20Company"
   },
-  "NVS_2016-06-05_Buparlisib__BKM120_": {
-    "drug_name": "Buparlisib (BKM120)",
-    "company": "Novartis AG",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=bkm120&assignee=Novartis%20AG"
-  },
   "LLY_2016-06-05_Abemaciclib__Verzenio_": {
     "drug_name": "Abemaciclib (Verzenio)",
     "company": "Eli Lilly and Company",
@@ -1374,12 +1350,6 @@
       "orphan_exclusivity_expiry": "September 26, 2026",
       "url": "https://purplebooksearch.fda.gov/results?query=761036"
     }
-  },
-  "BCLI_2016-06-13_NurOwn__MSC_NTF_cells_": {
-    "drug_name": "NurOwn (MSC-NTF cells)",
-    "company": "BrainStorm Cell Therapeutics Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=msc-ntf%20cells&assignee=BrainStorm%20Cell%20Therapeutics%20Inc."
   },
   "NVS_2016-07-14_ribociclib__Kisqali_": {
     "drug_name": "ribociclib (Kisqali)",
@@ -1866,12 +1836,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=125554"
     }
   },
-  "LLY_2016-11-25_solanezumab": {
-    "drug_name": "solanezumab",
-    "company": "Eli Lilly",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=solanezumab&assignee=Eli%20Lilly"
-  },
   "NVS_2016-12-04_Tisagenlecleucel__CTL019_": {
     "drug_name": "Tisagenlecleucel (CTL019)",
     "company": "Novartis AG",
@@ -1887,12 +1851,6 @@
       "orphan_exclusivity_expiry": "November 27, 2029",
       "url": "https://purplebooksearch.fda.gov/results?query=125646"
     }
-  },
-  "ATNM_2016-12-05_Actimab_A__I_131_labeled_anti_": {
-    "drug_name": "Actimab-A (I-131-labeled anti-CD33)",
-    "company": "Actinium Pharmaceuticals, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=i-131-labeled%20anti-cd33&assignee=Actinium%20Pharmaceuticals%2C%20Inc."
   },
   "PFE_2016-12-07_Bosutinib__Bosulif_": {
     "drug_name": "Bosutinib (Bosulif)",
@@ -3098,18 +3056,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=brigatinib&assignee=TAK"
   },
-  "KURA_2017-10-02_Tipifarnib": {
-    "drug_name": "Tipifarnib",
-    "company": "Kura Oncology, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=tipifarnib&assignee=Kura%20Oncology%2C%20Inc."
-  },
-  "KURA_2017-10-03_Tipifarnib": {
-    "drug_name": "Tipifarnib",
-    "company": "Kura Oncology, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=tipifarnib&assignee=Kura%20Oncology%2C%20Inc."
-  },
   "EXEL_2017-10-16_Cabozantinib__Cabometyx_": {
     "drug_name": "Cabozantinib (Cabometyx)",
     "company": "Exelixis, Inc.",
@@ -3273,12 +3219,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=idelalisib&assignee=GILD"
   },
-  "ABBV_2017-12-05_Rovalpituzumab_tesirine__Rova_": {
-    "drug_name": "Rovalpituzumab tesirine (Rova-T)",
-    "company": "AbbVie Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=rova-t&assignee=AbbVie%20Inc."
-  },
   "PFE_2017-12-19_Bosulif__bosutinib_": {
     "drug_name": "Bosulif (bosutinib)",
     "company": "Pfizer Inc.",
@@ -3407,12 +3347,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=125514"
     }
   },
-  "CLDX_2018-04-16_glembatumumab_vedotin": {
-    "drug_name": "glembatumumab vedotin",
-    "company": "Celldex Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=glembatumumab%20vedotin&assignee=Celldex%20Therapeutics%2C%20Inc."
-  },
   "RARE_2018-04-18_Crysvita": {
     "drug_name": "Crysvita (burosumab-twza)",
     "company": "Ultragenyx Pharmaceutical Inc. and Kyowa Kirin",
@@ -3486,12 +3420,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=125514"
     }
   },
-  "CRSP_2018-05-30_CTX001": {
-    "drug_name": "CTX001",
-    "company": "CRISPR Therapeutics and Vertex Pharmaceuticals Incorporated",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=ctx001&assignee=CRISPR%20Therapeutics%20and%20Vertex%20Pharmaceuticals%20Incorporated"
-  },
   "ZYME_2018-06-03_Zanidatamab__ZW25_": {
     "drug_name": "Zanidatamab (ZW25)",
     "company": "Zymeworks Inc.",
@@ -3564,12 +3492,6 @@
       "orphan_exclusivity_expiry": "February 16, 2031",
       "url": "https://purplebooksearch.fda.gov/results?query=125773"
     }
-  },
-  "REGN_2018-06-18_Eylea__aflibercept____PANORAMA": {
-    "drug_name": "Eylea (aflibercept) \u2013 PANORAMA",
-    "company": "Regeneron Pharmaceuticals",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=eylea%20%28aflibercept%29%20%E2%80%93%20panorama&assignee=Regeneron%20Pharmaceuticals"
   },
   "NVS_2018-06-21_RYDAPT_(MIDOSTAURIN)": {
     "drug_name": "RYDAPT (MIDOSTAURIN)",
@@ -3721,12 +3643,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=ivosidenib&assignee=Agios%20Pharmaceuticals%2C%20Inc."
-  },
-  "SNDX_2018-07-23_Entinostat___exemestane": {
-    "drug_name": "Entinostat + exemestane",
-    "company": "Syndax Pharmaceuticals, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=entinostat%20%2B%20exemestane&assignee=Syndax%20Pharmaceuticals%2C%20Inc."
   },
   "ACAD_2018-08-08_Trofinetide__NNZ_2566_": {
     "drug_name": "Trofinetide (NNZ-2566)",
@@ -5470,12 +5386,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=125427"
     }
   },
-  "NVCR_2019-05-23_Optune_Lua__Tumor_Treating_Fie": {
-    "drug_name": "Optune Lua (Tumor Treating Fields; NovoTTF-100L)",
-    "company": "Novocure Limited",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=tumor%20treating%20fields%3B%20novottf-100l&assignee=Novocure%20Limited"
-  },
   "NVS_2019-05-24_Piqray__alpelisib____fulvestra": {
     "drug_name": "Piqray (alpelisib) + fulvestrant",
     "company": "Novartis AG",
@@ -5540,12 +5450,6 @@
       "orphan_exclusivity_expiry": "January 25, 2031",
       "url": "https://purplebooksearch.fda.gov/results?query=125514"
     }
-  },
-  "HCM_2019-06-03_Savolitinib": {
-    "drug_name": "Savolitinib",
-    "company": "HUTCHMED (China) Limited",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=savolitinib&assignee=HUTCHMED%20%28China%29%20Limited"
   },
   "RHHBY_2019-06-10_Polatuzumab_vedotin_piiq__Poli": {
     "drug_name": "Polatuzumab vedotin-piiq (Polivy)",
@@ -5920,12 +5824,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=selinexor&assignee=Karyopharm%20Therapeutics%20Inc."
   },
-  "INMB_2019-07-22_XPro1595__pegipanermin_": {
-    "drug_name": "XPro1595 (pegipanermin)",
-    "company": "INmune Bio, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=pegipanermin&assignee=INmune%20Bio%2C%20Inc."
-  },
   "BMY_2019-08-16_Fedratinib__Inrebic_": {
     "drug_name": "Fedratinib (Inrebic)",
     "company": "Bristol-Myers Squibb Company",
@@ -5962,12 +5860,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=inrebic&assignee=Bristol-Myers%20Squibb%20Company"
-  },
-  "EW_2019-08-16_Sapien_3_TAVR_system__low_risk": {
-    "drug_name": "Sapien 3 TAVR system (low-risk patients)",
-    "company": "Edwards Lifesciences Corporation",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=low-risk%20patients&assignee=Edwards%20Lifesciences%20Corporation"
   },
   "MRK_2019-09-08_Keytruda__pembrolizumab____che": {
     "drug_name": "Keytruda (pembrolizumab) + chemotherapy",
@@ -6451,30 +6343,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=givosiran&assignee=Alnylam%20Pharmaceuticals%2C%20Inc."
   },
-  "INMB_2019-12-05_XPro1595__pegipanermin_": {
-    "drug_name": "XPro1595 (pegipanermin)",
-    "company": "INmune Bio, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=pegipanermin&assignee=INmune%20Bio%2C%20Inc."
-  },
-  "FATE_2019-12-07_FT516__iPSC_derived_NK_cells_": {
-    "drug_name": "FT516 (iPSC-derived NK cells)",
-    "company": "Fate Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=ipsc-derived%20nk%20cells&assignee=Fate%20Therapeutics%2C%20Inc."
-  },
-  "MGNX_2019-12-08_Flotetuzumab__CD123_x_CD3_DART": {
-    "drug_name": "Flotetuzumab (CD123 x CD3 DART)",
-    "company": "MacroGenics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=cd123%20x%20cd3%20dart&assignee=MacroGenics%2C%20Inc."
-  },
-  "IPHA_2019-12-08_Lacutamab__IPH4102_": {
-    "drug_name": "Lacutamab (IPH4102)",
-    "company": "Innate Pharma S.A.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=iph4102&assignee=Innate%20Pharma%20S.A."
-  },
   "GMAB_2019-12-08_Epcoritamab__CD20xCD3_bispecif": {
     "drug_name": "Epcoritamab (CD20xCD3 bispecific)",
     "company": "Genmab A/S",
@@ -6490,12 +6358,6 @@
       "orphan_exclusivity_expiry": "June 26, 2031",
       "url": "https://purplebooksearch.fda.gov/results?query=761324"
     }
-  },
-  "AUTL_2019-12-09_AUTO1__CD19_CAR_T_": {
-    "drug_name": "AUTO1 (CD19 CAR-T)",
-    "company": "Autolus Therapeutics plc",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=cd19%20car-t&assignee=Autolus%20Therapeutics%20plc"
   },
   "AMRN_2019-12-13_Vascepa__icosapent_ethyl_": {
     "drug_name": "Vascepa (icosapent ethyl)",
@@ -7209,12 +7071,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=125720"
     }
   },
-  "RGNX_2020-02-24_RGX_121__AAV9_gene_therapy_": {
-    "drug_name": "RGX-121 (AAV9 gene therapy)",
-    "company": "REGENXBIO Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=aav9%20gene%20therapy&assignee=REGENXBIO%20Inc."
-  },
   "AUPH_2020-02-25_voclosporin": {
     "drug_name": "voclosporin",
     "company": "Aurinia Pharmaceuticals Inc.",
@@ -7301,12 +7157,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=nerlynx%20%28neratinib%29%20%2B%20capecitabine&assignee=Puma%20Biotechnology%2C%20Inc."
   },
-  "SNDX_2020-03-02_Entinostat___exemestane": {
-    "drug_name": "Entinostat + exemestane",
-    "company": "Syndax Pharmaceuticals, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=entinostat%20%2B%20exemestane&assignee=Syndax%20Pharmaceuticals%2C%20Inc."
-  },
   "NVS_2020-03-04_RYDAPT_(MIDOSTAURIN)": {
     "drug_name": "RYDAPT (MIDOSTAURIN)",
     "company": "NVS",
@@ -7341,12 +7191,6 @@
       "orphan_exclusivity_expiry": "December 04, 2031",
       "url": "https://purplebooksearch.fda.gov/results?query=761069"
     }
-  },
-  "VSTM_2020-04-06_VS_6766__RAF_MEK_inhibitor_": {
-    "drug_name": "VS-6766 (RAF/MEK inhibitor)",
-    "company": "Verastem, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=raf/mek%20inhibitor&assignee=Verastem%2C%20Inc."
   },
   "PFE_2020-04-08_BRAFTOVI__encorafenib____Erbit": {
     "drug_name": "BRAFTOVI (encorafenib) + Erbitux (cetuximab)",
@@ -8030,12 +7874,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=vemurafenib&assignee=RHHBY"
   },
-  "IMUX_2020-05-21_Vidofludimus_calcium__IMU_838_": {
-    "drug_name": "Vidofludimus calcium (IMU\u2011838; DHODH inhibitor)",
-    "company": "Immunic, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=imu%E2%80%91838%3B%20dhodh%20inhibitor&assignee=Immunic%2C%20Inc."
-  },
   "TAK_2020-05-22_ALUNBRIG_(BRIGATINIB)": {
     "drug_name": "ALUNBRIG (BRIGATINIB)",
     "company": "TAK",
@@ -8066,18 +7904,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=brigatinib&assignee=TAK"
-  },
-  "NXTC_2020-05-28_NC318__anti_Siglec_15_": {
-    "drug_name": "NC318 (anti\u2013Siglec-15)",
-    "company": "NextCure, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=anti%E2%80%93siglec-15&assignee=NextCure%2C%20Inc."
-  },
-  "AGEN_2020-05-29_Balstilimab__anti_PD_1____zali": {
-    "drug_name": "Balstilimab (anti\u2013PD-1) \u00b1 zalifrelimab (anti\u2013CTLA-4)",
-    "company": "Agenus Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=anti%E2%80%93pd-1%29%20%C2%B1%20zalifrelimab%20%28anti%E2%80%93ctla-4&assignee=Agenus%20Inc."
   },
   "IOVA_2020-05-29_lifileucel__LN_144_LN_145_": {
     "drug_name": "lifileucel (LN-144/LN-145)",
@@ -8185,12 +8011,6 @@
       "orphan_exclusivity_expiry": "January 25, 2031",
       "url": "https://purplebooksearch.fda.gov/results?query=125514"
     }
-  },
-  "NVO_2020-06-13_Insulin_icodec__once_weekly_in": {
-    "drug_name": "Insulin icodec (once\u2011weekly insulin)",
-    "company": "Novo Nordisk A/S",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=once%E2%80%91weekly%20insulin&assignee=Novo%20Nordisk%20A/S"
   },
   "MRK_2020-06-29_Keytruda__pembrolizumab_": {
     "drug_name": "Keytruda (pembrolizumab)",
@@ -8391,18 +8211,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=761034"
     }
   },
-  "ANAB_2020-08-11_etokimab": {
-    "drug_name": "etokimab",
-    "company": "AnaptysBio",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=etokimab&assignee=AnaptysBio"
-  },
-  "GILD_2020-08-18_Filgotinib_CRL": {
-    "drug_name": "filgotinib",
-    "company": "Gilead Sciences",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=filgotinib&assignee=Gilead%20Sciences"
-  },
   "BMRN_2020-08-18_Valoctocogene": {
     "drug_name": "valoctocogene roxaparvovec (valrox)",
     "company": "BioMarin Pharmaceutical",
@@ -8418,12 +8226,6 @@
       "orphan_exclusivity_expiry": "June 29, 2030",
       "url": "https://purplebooksearch.fda.gov/results?query=125720"
     }
-  },
-  "INMB_2020-08-26_XPro1595__pegipanermin_": {
-    "drug_name": "XPro1595 (pegipanermin)",
-    "company": "INmune Bio, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=pegipanermin&assignee=INmune%20Bio%2C%20Inc."
   },
   "RIGL_2020-09-04_GAVRETO_(PRALSETINIB)": {
     "drug_name": "GAVRETO (PRALSETINIB)",
@@ -8684,24 +8486,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=125554"
     }
   },
-  "CALA_2020-10-05_telaglenastat__CB_839_": {
-    "drug_name": "telaglenastat (CB-839)",
-    "company": "Calithera Biosciences, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=telaglenastat&assignee=Calithera%20Biosciences%2C%20Inc."
-  },
-  "REGN_2020-10-19_Fasinumab": {
-    "drug_name": "fasinumab",
-    "company": "Regeneron Pharmaceuticals",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=fasinumab&assignee=Regeneron%20Pharmaceuticals"
-  },
-  "CVAC_2020-11-02_CVnCoV": {
-    "drug_name": "CVnCoV",
-    "company": "CVAC",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=cvncov&assignee=CVAC"
-  },
   "IOVA_2020-11-09_Lifileucel__autologous_TIL_the": {
     "drug_name": "Lifileucel (autologous TIL therapy)",
     "company": "Iovance Biotherapeutics, Inc.",
@@ -8778,12 +8562,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=imcivree&assignee=RYTM"
   },
-  "ITRM_2020-11-30_oral_sulopenem_etzadroxil_prob": {
-    "drug_name": "oral sulopenem etzadroxil/probenecid",
-    "company": "Iterum Therapeutics plc",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=oral%20sulopenem%20etzadroxil/probenecid&assignee=Iterum%20Therapeutics%20plc"
-  },
   "APRE_2020-12-03_Eprenetapopt__APR_246____azaci": {
     "drug_name": "Eprenetapopt (APR-246) + azacitidine",
     "company": "Aprea Therapeutics, Inc.",
@@ -8808,12 +8586,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=eprenetapopt%20%28apr-246%29%20%2B%20azacitidine&assignee=Aprea%20Therapeutics%2C%20Inc."
-  },
-  "FATE_2020-12-05_FT596__iPSC_derived_CAR_NK_cel": {
-    "drug_name": "FT596 (iPSC-derived CAR NK cell)",
-    "company": "Fate Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=ipsc-derived%20car%20nk%20cell&assignee=Fate%20Therapeutics%2C%20Inc."
   },
   "IRWD_2020-12-14_Tenapanor": {
     "drug_name": "Tenapanor",
@@ -8958,12 +8730,6 @@
       "orphan_exclusivity_expiry": "",
       "url": "https://purplebooksearch.fda.gov/results?query=761248"
     }
-  },
-  "RCUS_2021-01-23_Etrumadenant__AB928____zimbere": {
-    "drug_name": "Etrumadenant (AB928) + zimberelimab \u00b1 chemotherapy",
-    "company": "Arcus Biosciences, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=etrumadenant%20%28ab928%29%20%2B%20zimberelimab%20%C2%B1%20chemotherapy&assignee=Arcus%20Biosciences%2C%20Inc."
   },
   "AMGN_2021-01-28_sotorasib__AMG_510__later_Luma": {
     "drug_name": "sotorasib (AMG 510; later Lumakras)",
@@ -9599,12 +9365,6 @@
       "orphan_exclusivity_expiry": "April 23, 2028",
       "url": "https://purplebooksearch.fda.gov/results?query=761196"
     }
-  },
-  "NCNA_2021-04-26_Acelarin__NUC_1031_": {
-    "drug_name": "Acelarin (NUC-1031)",
-    "company": "NuCana plc",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=nuc-1031&assignee=NuCana%20plc"
   },
   "LLY_2021-04-26_Tirzepatide__SURPASS_2_": {
     "drug_name": "Tirzepatide (SURPASS\u20112)",
@@ -10284,12 +10044,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=761105"
     }
   },
-  "VIR_2021-05-26_Sotrovimab": {
-    "drug_name": "Sotrovimab (VIR-7831)",
-    "company": "GlaxoSmithKline and Vir Biotechnology",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=vir-7831&assignee=GlaxoSmithKline%20and%20Vir%20Biotechnology"
-  },
   "LNTH_2021-05-27_Piflufolastat_F_18__Pylarify_": {
     "drug_name": "Piflufolastat F 18 (Pylarify)",
     "company": "Lantheus Holdings, Inc.",
@@ -10577,12 +10331,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=125746"
     }
   },
-  "PTGX_2021-06-23_rusfertide__PTG_300_": {
-    "drug_name": "rusfertide (PTG-300)",
-    "company": "Protagonist Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=rusfertide&assignee=Protagonist%20Therapeutics%2C%20Inc."
-  },
   "VCEL_2021-06-29_NexoBrid": {
     "drug_name": "NexoBrid",
     "company": "Vericel Corporation",
@@ -10598,12 +10346,6 @@
       "orphan_exclusivity_expiry": "August 15, 2031",
       "url": "https://purplebooksearch.fda.gov/results?query=761192"
     }
-  },
-  "INMB_2021-07-22_XPro1595__pegipanermin_": {
-    "drug_name": "XPro1595 (pegipanermin)",
-    "company": "INmune Bio, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=pegipanermin&assignee=INmune%20Bio%2C%20Inc."
   },
   "INCY_2021-07-23_retifanlimab_dlwr__later_Zynyz": {
     "drug_name": "retifanlimab-dlwr (later Zynyz)",
@@ -10812,12 +10554,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=empagliflozin&assignee=Eli%20Lilly%20and%20Company"
   },
-  "BYSI_2021-08-23_Plinabulin": {
-    "drug_name": "Plinabulin",
-    "company": "BeyondSpring Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=plinabulin&assignee=BeyondSpring%20Inc."
-  },
   "AGIO_2021-08-25_Tibsovo__ivosidenib_": {
     "drug_name": "Tibsovo (ivosidenib)",
     "company": "Agios Pharmaceuticals, Inc.",
@@ -10900,12 +10636,6 @@
       "orphan_exclusivity_expiry": "",
       "url": "https://purplebooksearch.fda.gov/results?query=761177"
     }
-  },
-  "CRBP_2021-08-30_Lenabasum_fail": {
-    "drug_name": "Lenabasum fail",
-    "company": "CRBP",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=lenabasum%20fail&assignee=CRBP"
   },
   "TAK_2021-09-15_mobocertinib__Exkivity_": {
     "drug_name": "mobocertinib (Exkivity)",
@@ -11209,12 +10939,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=maralixibat&assignee=Mirum%20Pharmaceuticals%2C%20Inc."
   },
-  "INMB_2021-09-30_XPro1595__pegipanermin_": {
-    "drug_name": "XPro1595 (pegipanermin)",
-    "company": "INmune Bio, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=pegipanermin&assignee=INmune%20Bio%2C%20Inc."
-  },
   "GILD_2021-10-01_Tecartus__brexucabtagene_autol": {
     "drug_name": "Tecartus (brexucabtagene autoleucel)",
     "company": "Gilead Sciences, Inc.",
@@ -11360,12 +11084,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=abemaciclib&assignee=Eli%20Lilly%20and%20Company"
   },
-  "CALA_2021-10-21_telaglenastat__CB_839_": {
-    "drug_name": "telaglenastat (CB-839)",
-    "company": "Calithera Biosciences, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=telaglenastat&assignee=Calithera%20Biosciences%2C%20Inc."
-  },
   "BHC_2021-10-22_XIPERE__triamcinolone_acetonid": {
     "drug_name": "XIPERE (triamcinolone acetonide injectable suspension)",
     "company": "Bausch Health Companies Inc.",
@@ -11436,12 +11154,6 @@
       "orphan_exclusivity_expiry": "May 19, 2030",
       "url": "https://purplebooksearch.fda.gov/results?query=125774"
     }
-  },
-  "OCGN_2021-10-27_COVAXIN": {
-    "drug_name": "COVAXIN (BBV152)",
-    "company": "Ocugen, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=bbv152&assignee=Ocugen%2C%20Inc."
   },
   "NVS_2021-10-29_asciminib__Scemblix_": {
     "drug_name": "asciminib (Scemblix)",
@@ -11609,12 +11321,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=vosoritide&assignee=BioMarin%20Pharmaceutical%20Inc."
-  },
-  "OMER_2021-12-06_Omeros_fail": {
-    "drug_name": "Omeros fail",
-    "company": "OMER",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=omeros%20fail&assignee=OMER"
   },
   "ACAD_2021-12-06_Trofinetide": {
     "drug_name": "Trofinetide",
@@ -12193,12 +11899,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=upadacitinib&assignee=AbbVie"
-  },
-  "PTCT_2021-12-16_PTC518__HTT_splicing_modulator": {
-    "drug_name": "PTC518 (HTT splicing modulator)",
-    "company": "PTC Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=htt%20splicing%20modulator&assignee=PTC%20Therapeutics%2C%20Inc."
   },
   "LEO_2021-12-27_Tralokinumab": {
     "drug_name": "Tralokinumab",
@@ -12828,12 +12528,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=125746"
     }
   },
-  "XENE_2022-03-28_XEN496": {
-    "drug_name": "XEN496",
-    "company": "XENE",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=xen496&assignee=XENE"
-  },
   "ARDX_2022-04-04_IBSRELA": {
     "drug_name": "IBSRELA (tenapanor)",
     "company": "Ardelyx, Inc.",
@@ -12889,12 +12583,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=tenapanor&assignee=Ardelyx%2C%20Inc."
   },
-  "VIR_2022-04-06_sotrovimab": {
-    "drug_name": "sotrovimab",
-    "company": "Vir Biotechnology; GlaxoSmithKline (GSK)",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=sotrovimab&assignee=Vir%20Biotechnology%3B%20GlaxoSmithKline%20%28GSK%29"
-  },
   "NKTR_2022-04-11_Bempegaldesleukin__NKTR_214___": {
     "drug_name": "Bempegaldesleukin (NKTR-214) + nivolumab",
     "company": "Nektar Therapeutics",
@@ -12926,18 +12614,6 @@
       "orphan_exclusivity_expiry": "April 13, 2031",
       "url": "https://purplebooksearch.fda.gov/results?query=125554"
     }
-  },
-  "AXSM_2022-04-25_AXS_07": {
-    "drug_name": "AXS-07",
-    "company": "Axsome Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=axs-07&assignee=Axsome%20Therapeutics%2C%20Inc."
-  },
-  "SNY_2022-04-28_Amcenestrant__oral_SERD_": {
-    "drug_name": "Amcenestrant (oral SERD)",
-    "company": "Sanofi",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=oral%20serd&assignee=Sanofi"
   },
   "LLY_2022-04-28_Tirzepatide__SURMOUNT_1_": {
     "drug_name": "Tirzepatide (SURMOUNT-1)",
@@ -12994,24 +12670,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=surmount-1&assignee=Eli%20Lilly%20and%20Company"
   },
-  "XOMA_2022-05-02_XOMA-358": {
-    "drug_name": "XOMA-358",
-    "company": "XOMA",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=xoma-358&assignee=XOMA"
-  },
-  "HCM_2022-05-02_surufatinib": {
-    "drug_name": "surufatinib",
-    "company": "HUTCHMED (China) Limited",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=surufatinib&assignee=HUTCHMED%20%28China%29%20Limited"
-  },
-  "SAVA_2022-05-05_simufilam": {
-    "drug_name": "simufilam",
-    "company": "Cassava Sciences, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=simufilam&assignee=Cassava%20Sciences%2C%20Inc."
-  },
   "GILD_2022-05-13_sacituzumab_govitecan_hziy__Tr": {
     "drug_name": "sacituzumab govitecan-hziy (Trodelvy)",
     "company": "Gilead Sciences, Inc.",
@@ -13027,12 +12685,6 @@
       "orphan_exclusivity_expiry": "",
       "url": "https://purplebooksearch.fda.gov/results?query=761115"
     }
-  },
-  "AXSM_2022-05-16_AXS-07": {
-    "drug_name": "AXS-07",
-    "company": "Axsome Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=axs-07&assignee=Axsome%20Therapeutics%2C%20Inc."
   },
   "REGN_2022-05-20_Dupixent_EoE": {
     "drug_name": "Dupixent EoE",
@@ -13123,12 +12775,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=761115"
     }
   },
-  "RCUS_2022-06-05_Domvanalimab___zimberelimab___": {
-    "drug_name": "Domvanalimab + zimberelimab (\u00b1 etrumadenant)",
-    "company": "Arcus Biosciences, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=%C2%B1%20etrumadenant&assignee=Arcus%20Biosciences%2C%20Inc."
-  },
   "GSK_2022-06-05_Jemperli__dostarlimab_": {
     "drug_name": "Jemperli (dostarlimab)",
     "company": "GlaxoSmithKline plc",
@@ -13144,12 +12790,6 @@
       "orphan_exclusivity_expiry": "",
       "url": "https://purplebooksearch.fda.gov/results?query=761174"
     }
-  },
-  "IOVA_2022-06-05_LN_145__autologous_TIL_therapy": {
-    "drug_name": "LN-145 (autologous TIL therapy)",
-    "company": "Iovance Biotherapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=autologous%20til%20therapy&assignee=Iovance%20Biotherapeutics%2C%20Inc."
   },
   "PBYI_2022-06-05_Nerlynx__neratinib____fulvestr": {
     "drug_name": "Nerlynx (neratinib) + fulvestrant \u00b1 trastuzumab",
@@ -13296,18 +12936,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=761416"
     }
   },
-  "RCUS_2022-06-06_Domvanalimab__anti_TIGIT____Zi": {
-    "drug_name": "Domvanalimab (anti-TIGIT) + Zimberelimab (anti\u2013PD-1)",
-    "company": "Arcus Biosciences",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=anti-tigit%29%20%2B%20zimberelimab%20%28anti%E2%80%93pd-1&assignee=Arcus%20Biosciences"
-  },
-  "CRBU_2022-06-10_CB_010__Allogeneic_anti_CD19_C": {
-    "drug_name": "CB-010 (Allogeneic anti-CD19 CAR-T)",
-    "company": "Caribou Biosciences, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=allogeneic%20anti-cd19%20car-t&assignee=Caribou%20Biosciences%2C%20Inc."
-  },
   "ALNY_2022-06-13_Amvuttra": {
     "drug_name": "AMVUTTRA (vutrisiran)",
     "company": "Alnylam Pharmaceuticals, Inc.",
@@ -13393,12 +13021,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=vutrisiran&assignee=Alnylam%20Pharmaceuticals%2C%20Inc."
   },
-  "QURE_2022-06-14_AMT_130": {
-    "drug_name": "AMT-130",
-    "company": "uniQure N.V.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=amt-130&assignee=uniQure%20N.V."
-  },
   "RYTM_2022-06-16_IMCIVREE__setmelanotide_": {
     "drug_name": "IMCIVREE (setmelanotide)",
     "company": "Rhythm Pharmaceuticals, Inc.",
@@ -13439,24 +13061,6 @@
       "orphan_exclusivity_expiry": "December 09, 2029",
       "url": "https://purplebooksearch.fda.gov/results?query=761034"
     }
-  },
-  "SPRO_2022-06-27_Tebipenem_HBr__oral_tebipenem_": {
-    "drug_name": "Tebipenem HBr (oral tebipenem)",
-    "company": "Spero Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=oral%20tebipenem&assignee=Spero%20Therapeutics%2C%20Inc."
-  },
-  "PLRX_2022-06-27_Bexotegrast__PLN_74809_": {
-    "drug_name": "Bexotegrast (PLN-74809)",
-    "company": "Pliant Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=pln-74809&assignee=Pliant%20Therapeutics%2C%20Inc."
-  },
-  "NVAX_2022-07-13_NVX_CoV2373__protein_based_COV": {
-    "drug_name": "NVX\u2011CoV2373 (protein-based COVID-19 vaccine)",
-    "company": "Novavax, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=protein-based%20covid-19%20vaccine&assignee=Novavax%2C%20Inc."
   },
   "INCY_2022-07-18_Opzelura": {
     "drug_name": "Opzelura (ruxolitinib) cream",
@@ -13578,12 +13182,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=opzelura%20%28ruxolitinib%29%20cream&assignee=Incyte"
-  },
-  "EDIT_2022-07-27_EDIT-301": {
-    "drug_name": "EDIT-301",
-    "company": "Editas Medicine",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=edit-301&assignee=Editas%20Medicine"
   },
   "NVS_2022-08-10_Tabrecta__capmatinib_": {
     "drug_name": "Tabrecta (capmatinib)",
@@ -14476,12 +14074,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=dextromethorphan%20hbr%20and%20bupropion%20hcl&assignee=Axsome%20Therapeutics"
   },
-  "ADVM_2022-08-22_ADVM-022": {
-    "drug_name": "ADVM-022",
-    "company": "Adverum Biotechnologies",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=advm-022&assignee=Adverum%20Biotechnologies"
-  },
   "AXSM_2022-08-22_Auvelity__dextromethorphan_bup": {
     "drug_name": "Auvelity (dextromethorphan-bupropion)",
     "company": "Axsome Therapeutics, Inc.",
@@ -15269,30 +14861,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=dextromethorphan-bupropion&assignee=Axsome%20Therapeutics%2C%20Inc."
   },
-  "KURA_2022-08-29_Tipifarnib_CRL": {
-    "drug_name": "Tipifarnib CRL",
-    "company": "Kura Oncology, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=tipifarnib%20crl&assignee=Kura%20Oncology%2C%20Inc."
-  },
-  "SAVA_2022-08-29_Simufilam": {
-    "drug_name": "Simufilam",
-    "company": "Cassava Sciences, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=simufilam&assignee=Cassava%20Sciences%2C%20Inc."
-  },
-  "VAXX_2022-08-31_UB_312__alpha_synuclein_vaccin": {
-    "drug_name": "UB-312 (alpha-synuclein vaccine)",
-    "company": "Vaxxinity, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=alpha-synuclein%20vaccine&assignee=Vaxxinity%2C%20Inc."
-  },
-  "INMB_2022-09-01_XPro1595__pegipanermin_": {
-    "drug_name": "XPro1595 (pegipanermin)",
-    "company": "INmune Bio, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=pegipanermin&assignee=INmune%20Bio%2C%20Inc."
-  },
   "SRPT_2022-09-06_SRP-5051": {
     "drug_name": "SRP-5051 (vesleteplirsen)",
     "company": "Sarepta Therapeutics, Inc.",
@@ -15329,12 +14897,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=vesleteplirsen&assignee=Sarepta%20Therapeutics%2C%20Inc."
-  },
-  "INMB_2022-09-07_XPro1595__XPro_": {
-    "drug_name": "XPro1595 (XPro)",
-    "company": "INmune Bio, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=xpro&assignee=INmune%20Bio%2C%20Inc."
   },
   "EXEL_2022-09-09_cabozantinib___nivolumab___ipi": {
     "drug_name": "cabozantinib + nivolumab + ipilimumab",
@@ -15418,18 +14980,6 @@
       "orphan_exclusivity_expiry": "April 13, 2031",
       "url": "https://purplebooksearch.fda.gov/results?query=125554"
     }
-  },
-  "CTMX_2022-09-12_CX-2029": {
-    "drug_name": "praluzatamab ravtansine",
-    "company": "CytomX Therapeutics",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=praluzatamab%20ravtansine&assignee=CytomX%20Therapeutics"
-  },
-  "MGNX_2022-09-12_MGC018__B7_H3_ADC_": {
-    "drug_name": "MGC018 (B7-H3 ADC)",
-    "company": "MacroGenics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=b7-h3%20adc&assignee=MacroGenics%2C%20Inc."
   },
   "HCM_2022-09-12_Fruquintinib": {
     "drug_name": "Fruquintinib",
@@ -15611,12 +15161,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=pralsetinib&assignee=RIGL"
   },
-  "DNLI_2022-10-03_BIIB122": {
-    "drug_name": "BIIB122 (DNL151)",
-    "company": "Biogen; Denali Therapeutics",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=dnl151&assignee=Biogen%3B%20Denali%20Therapeutics"
-  },
   "AMGN_2022-10-08_sotorasib__Lumakras_": {
     "drug_name": "sotorasib (Lumakras)",
     "company": "Amgen Inc.",
@@ -15659,30 +15203,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=sotorasib&assignee=Amgen%20Inc."
-  },
-  "RLMD_2022-10-13_REL_1017__esmethadone_": {
-    "drug_name": "REL-1017 (esmethadone)",
-    "company": "Relmada Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=esmethadone&assignee=Relmada%20Therapeutics%2C%20Inc."
-  },
-  "NERV_2022-10-17_Roluperidone__MIN_101_": {
-    "drug_name": "Roluperidone (MIN-101)",
-    "company": "Minerva Neurosciences, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=min-101&assignee=Minerva%20Neurosciences%2C%20Inc."
-  },
-  "RGNX_2022-10-19_RGX_121__AAV9_gene_therapy_": {
-    "drug_name": "RGX-121 (AAV9 gene therapy)",
-    "company": "REGENXBIO Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=aav9%20gene%20therapy&assignee=REGENXBIO%20Inc."
-  },
-  "RCUS_2022-10-24_Domvanalimab": {
-    "drug_name": "domvanalimab",
-    "company": "Arcus Biosciences and Gilead Sciences",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=domvanalimab&assignee=Arcus%20Biosciences%20and%20Gilead%20Sciences"
   },
   "JNJ_2022-10-25_Tecvayli__teclistamab_cqyv_": {
     "drug_name": "Tecvayli (teclistamab-cqyv)",
@@ -15894,18 +15414,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=empa%E2%80%91kidney&assignee=Eli%20Lilly%20and%20Company"
   },
-  "CYBN_2022-11-08_CYB003__deuterated_psilocybin_": {
-    "drug_name": "CYB003 (deuterated psilocybin)",
-    "company": "Cybin Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=deuterated%20psilocybin&assignee=Cybin%20Inc."
-  },
-  "AURA_2022-11-10_Belzupacap_sarotalocan__AU_011": {
-    "drug_name": "Belzupacap sarotalocan (AU-011)",
-    "company": "Aura Biosciences, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=au-011&assignee=Aura%20Biosciences%2C%20Inc."
-  },
   "IOVA_2022-11-10_Lifileucel__LN_145__TIL_therap": {
     "drug_name": "Lifileucel (LN-145; TIL therapy)",
     "company": "Iovance Biotherapeutics, Inc.",
@@ -16084,24 +15592,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=larotrectinib%20sulfate&assignee=BAYRY"
   },
-  "ROKT_2022-11-28_Rocket_gene": {
-    "drug_name": "Rocket gene",
-    "company": "ROKT",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=rocket%20gene&assignee=ROKT"
-  },
-  "CGTX_2022-12-01_CT1812": {
-    "drug_name": "CT1812",
-    "company": "Cognition Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=ct1812&assignee=Cognition%20Therapeutics%2C%20Inc."
-  },
-  "FULC_2022-12-05_Losmapimod_FSHD": {
-    "drug_name": "Losmapimod",
-    "company": "Fulcrum Therapeutics",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=losmapimod&assignee=Fulcrum%20Therapeutics"
-  },
   "LEGN_2022-12-06_Carvykti__ciltacabtagene_autol": {
     "drug_name": "Carvykti (ciltacabtagene autoleucel)",
     "company": "Legend Biotech Corporation",
@@ -16117,24 +15607,6 @@
       "orphan_exclusivity_expiry": "April 05, 2031",
       "url": "https://purplebooksearch.fda.gov/results?query=125746"
     }
-  },
-  "AUTL_2022-12-10_Obe_cel__AUTO1_": {
-    "drug_name": "Obe-cel (AUTO1)",
-    "company": "Autolus Therapeutics plc",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=auto1&assignee=Autolus%20Therapeutics%20plc"
-  },
-  "CRSP_2022-12-10_CTX110__allogeneic_anti_CD19_C": {
-    "drug_name": "CTX110 (allogeneic anti-CD19 CAR-T)",
-    "company": "CRISPR Therapeutics AG",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=allogeneic%20anti-cd19%20car-t&assignee=CRISPR%20Therapeutics%20AG"
-  },
-  "CLLS_2022-12-12_UCART22__allogeneic_CAR_T_": {
-    "drug_name": "UCART22 (allogeneic CAR-T)",
-    "company": "Cellectis S.A.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=allogeneic%20car-t&assignee=Cellectis%20S.A."
   },
   "SNDX_2022-12-19_Tamibarotene": {
     "drug_name": "Tamibarotene in combination with azacitidine (Vidaza) and venetoclax (Venclexta)",
@@ -16221,12 +15693,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=vidaza%29%20and%20venetoclax%20%28venclexta&assignee=Syros%20Pharmaceuticals"
   },
-  "CLNN_2022-12-20_CNM_Au8__nanocrystalline_gold_": {
-    "drug_name": "CNM-Au8 (nanocrystalline gold)",
-    "company": "Clene Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=nanocrystalline%20gold&assignee=Clene%20Inc."
-  },
   "GILD_2022-12-22_Lenacapavir": {
     "drug_name": "Lenacapavir",
     "company": "GILD",
@@ -16301,12 +15767,6 @@
       "orphan_exclusivity_expiry": "",
       "url": "https://purplebooksearch.fda.gov/results?query=761238"
     }
-  },
-  "NVCR_2023-01-05_Tumor_Treating_Fields__TTField": {
-    "drug_name": "Tumor Treating Fields (TTFields) + standard of care",
-    "company": "NovoCure Limited",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=tumor%20treating%20fields%20%28ttfields%29%20%2B%20standard%20of%20care&assignee=NovoCure%20Limited"
   },
   "AZN_2023-01-09_Airsupra__albuterol_budesonide": {
     "drug_name": "Airsupra (albuterol/budesonide; PT027)",
@@ -16562,18 +16022,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=761115"
     }
   },
-  "AKRO_2023-02-06_Efruxifermin_FH": {
-    "drug_name": "Efruxifermin FH",
-    "company": "AKRO",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=efruxifermin%20fh&assignee=AKRO"
-  },
-  "PHVS_2023-02-13_PHVS-416": {
-    "drug_name": "PHVS-416",
-    "company": "Pharvaris Netherlands B.V.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=phvs-416&assignee=Pharvaris%20Netherlands%20B.V."
-  },
   "APLS_2023-02-17_Syfovre": {
     "drug_name": "SYFOVRE (pegcetacoplan injection)",
     "company": "Apellis Pharmaceuticals, Inc.",
@@ -16690,12 +16138,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=sparsentan%20kidney&assignee=TVTX"
   },
-  "NVCR_2023-02-23_Tumor_Treating_Fields__TTField": {
-    "drug_name": "Tumor Treating Fields (TTFields) + standard therapies",
-    "company": "NovoCure Limited",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=tumor%20treating%20fields%20%28ttfields%29%20%2B%20standard%20therapies&assignee=NovoCure%20Limited"
-  },
   "VIRX_2023-02-28_Nanatinostat___valganciclovir": {
     "drug_name": "Nanatinostat + valganciclovir",
     "company": "Viracta Therapeutics, Inc.",
@@ -16783,30 +16225,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=trofinetide&assignee=Acadia%20Pharmaceuticals%20Inc."
   },
-  "CABA_2023-03-13_Cabaletta": {
-    "drug_name": "rese-cel (investigational CAR T therapy)",
-    "company": "Cabaletta Bio",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=rese-cel&assignee=Cabaletta%20Bio"
-  },
-  "CABA_2023-03-13_Cabaletta_hold": {
-    "drug_name": "rese-cel (investigational CAR T therapy)",
-    "company": "Cabaletta Bio",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=rese-cel&assignee=Cabaletta%20Bio"
-  },
-  "ATNM_2023-03-13_Iomab_B": {
-    "drug_name": "Iomab-B",
-    "company": "Actinium Pharmaceuticals, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=iomab-b&assignee=Actinium%20Pharmaceuticals%2C%20Inc."
-  },
-  "ATNM_2023-03-15_Iomab_B__I_131_apamistamab_": {
-    "drug_name": "Iomab-B (I-131 apamistamab)",
-    "company": "Actinium Pharmaceuticals, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=i-131%20apamistamab&assignee=Actinium%20Pharmaceuticals%2C%20Inc."
-  },
   "TAK_2023-03-24_mobocertinib__Exkivity_": {
     "drug_name": "mobocertinib (Exkivity)",
     "company": "Takeda Pharmaceutical Company Limited",
@@ -16825,12 +16243,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=mobocertinib&assignee=Takeda%20Pharmaceutical%20Company%20Limited"
-  },
-  "ABOS_2023-03-29_ACU193__anti_A__oligomer_mAb_": {
-    "drug_name": "ACU193 (anti-A\u03b2 oligomer mAb)",
-    "company": "Acumen Pharmaceuticals, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=anti-a%CE%B2%20oligomer%20mab&assignee=Acumen%20Pharmaceuticals%2C%20Inc."
   },
   "PFE_2023-04-03_BRAFTOVI__encorafenib____Erbit": {
     "drug_name": "BRAFTOVI (encorafenib) + Erbitux (cetuximab)",
@@ -16942,18 +16354,6 @@
       "orphan_exclusivity_expiry": "April 19, 2030",
       "url": "https://purplebooksearch.fda.gov/results?query=761121"
     }
-  },
-  "PRAX_2023-04-24_PRAX-114": {
-    "drug_name": "PRAX-114",
-    "company": "Praxis Precision Medicines",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=prax-114&assignee=Praxis%20Precision%20Medicines"
-  },
-  "ENLV_2023-04-24_Enlivex_cell": {
-    "drug_name": "Enlivex cell",
-    "company": "ENLV",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=enlivex%20cell&assignee=ENLV"
   },
   "MCRB_2023-04-26_Vowst": {
     "drug_name": "VOWST (fecal microbiota spores, live-brpk)",
@@ -17461,12 +16861,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=761248"
     }
   },
-  "IBRX_2023-05-09_n_803__Anktiva__for_NMIBC": {
-    "drug_name": "n-803 (Anktiva) for NMIBC",
-    "company": "ImmunityBio, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=n-803%20%28anktiva%29%20for%20nmibc&assignee=ImmunityBio%2C%20Inc."
-  },
   "PLX_2023-05-09_Elfabrio__pegunigalsidase_alfa": {
     "drug_name": "Elfabrio (pegunigalsidase alfa-iwxj)",
     "company": "Protalix BioTherapeutics, Inc.",
@@ -17482,18 +16876,6 @@
       "orphan_exclusivity_expiry": "",
       "url": "https://purplebooksearch.fda.gov/results?query=761161"
     }
-  },
-  "VKTX_2023-05-10_VK2809": {
-    "drug_name": "VK2809",
-    "company": "Viking Therapeutics",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=vk2809&assignee=Viking%20Therapeutics"
-  },
-  "NXTC_2023-05-11_NC318__anti_Siglec_15_": {
-    "drug_name": "NC318 (anti\u2013Siglec-15)",
-    "company": "NextCure, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=anti%E2%80%93siglec-15&assignee=NextCure%2C%20Inc."
   },
   "IBRX_2023-05-11_Anktiva__N_803____BCG": {
     "drug_name": "Anktiva (N-803) + BCG",
@@ -17716,12 +17098,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=ribociclib&assignee=Novartis%20AG"
   },
-  "BOLT_2023-05-25_BDC-1001": {
-    "drug_name": "BDC-1001",
-    "company": "Bolt Biotherapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=bdc-1001&assignee=Bolt%20Biotherapeutics%2C%20Inc."
-  },
   "PFE_2023-05-25_Paxlovid": {
     "drug_name": "Paxlovid (nirmatrelvir tablets and ritonavir tablets)",
     "company": "Pfizer",
@@ -17759,12 +17135,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=revumenib&assignee=Syndax%20Pharmaceuticals%2C%20Inc."
-  },
-  "BDTX_2023-05-25_BDTX_1535": {
-    "drug_name": "BDTX-1535",
-    "company": "Black Diamond Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=bdtx-1535&assignee=Black%20Diamond%20Therapeutics%2C%20Inc."
   },
   "BMY_2023-05-25_Reblozyl__luspatercept_": {
     "drug_name": "Reblozyl (luspatercept)",
@@ -17883,18 +17253,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=125554"
     }
   },
-  "INAB_2023-06-02_INB_200__autologous_gamma_delt": {
-    "drug_name": "INB-200 (autologous gamma-delta T cells)",
-    "company": "IN8bio, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=autologous%20gamma-delta%20t%20cells&assignee=IN8bio%2C%20Inc."
-  },
-  "BCAB_2023-06-02_BA3011__CAB_AXL_ADC_": {
-    "drug_name": "BA3011 (CAB-AXL ADC)",
-    "company": "BioAtla, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=cab-axl%20adc&assignee=BioAtla%2C%20Inc."
-  },
   "AMGN_2023-06-03_Tarlatamab__AMG_757__DLL3_x_CD": {
     "drug_name": "Tarlatamab (AMG 757; DLL3 x CD3 BiTE)",
     "company": "Amgen Inc.",
@@ -17993,18 +17351,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=darovasertib%20%28ide196%29%20%2B%20crizotinib&assignee=IDEAYA%20Biosciences%2C%20Inc."
   },
-  "STRO_2023-06-05_STRO_002__luveltamab_tazevibul": {
-    "drug_name": "STRO-002 (luveltamab tazevibulin)",
-    "company": "Sutro Biopharma, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=luveltamab%20tazevibulin&assignee=Sutro%20Biopharma%2C%20Inc."
-  },
-  "PMVP_2023-06-05_PC14586__rezatapopt_": {
-    "drug_name": "PC14586 (rezatapopt)",
-    "company": "PMV Pharmaceuticals, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=rezatapopt&assignee=PMV%20Pharmaceuticals%2C%20Inc."
-  },
   "JNJ_2023-06-05_Carvykti__ciltacabtagene_autol": {
     "drug_name": "Carvykti (ciltacabtagene autoleucel)",
     "company": "Legend Biotech Corporation",
@@ -18084,18 +17430,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=125781"
     }
   },
-  "ACIU_2023-06-27_ACI-24.060": {
-    "drug_name": "ACI-24.060 (anti-amyloid beta active immunotherapy vaccine candidate)",
-    "company": "AC Immune SA",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=anti-amyloid%20beta%20active%20immunotherapy%20vaccine%20candidate&assignee=AC%20Immune%20SA"
-  },
-  "BTAI_2023-06-29_BXCL501__dexmedetomidine_subli": {
-    "drug_name": "BXCL501 (dexmedetomidine sublingual film)",
-    "company": "BioXcel Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=dexmedetomidine%20sublingual%20film&assignee=BioXcel%20Therapeutics%2C%20Inc."
-  },
   "BMRN_2023-06-29_Roctavian__valoctocogene_roxap": {
     "drug_name": "Roctavian (valoctocogene roxaparvovec)",
     "company": "BioMarin Pharmaceutical Inc.",
@@ -18142,12 +17476,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=pralsetinib&assignee=RIGL"
-  },
-  "ALZN_2023-07-10_ALZ-801": {
-    "drug_name": "ALZ-801",
-    "company": "Alzheon Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=alz-801&assignee=Alzheon%20Inc."
   },
   "AGIO_2023-07-10_Pyrukynd_GI": {
     "drug_name": "Pyrukynd GI",
@@ -18446,12 +17774,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=niraparib%20%2B%20abiraterone%20acetate&assignee=Johnson%20%26%20Johnson"
   },
-  "ACRS_2023-08-07_ATI-450": {
-    "drug_name": "zunsemetinib (ATI-450)",
-    "company": "Aclaris Therapeutics",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=zunsemetinib&assignee=Aclaris%20Therapeutics"
-  },
   "RIGL_2023-08-09_GAVRETO_(PRALSETINIB)": {
     "drug_name": "GAVRETO (PRALSETINIB)",
     "company": "RIGL",
@@ -18482,12 +17804,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=pralsetinib&assignee=RIGL"
-  },
-  "GRTX_2023-08-09_Avasopasem_manganese__GC4419_": {
-    "drug_name": "Avasopasem manganese (GC4419)",
-    "company": "Galera Therapeutics",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=gc4419&assignee=Galera%20Therapeutics"
   },
   "DCTH_2023-08-14_melphalan_for_Hepzato_Kit__hep": {
     "drug_name": "melphalan for Hepzato Kit (hepatic delivery system)",
@@ -18841,24 +18157,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=nubeqa%20%28darolutamide%29%20%2B%20adt&assignee=Bayer%20AG"
   },
-  "NUVL_2023-09-10_NVL_655": {
-    "drug_name": "NVL-655",
-    "company": "Nuvalent, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=nvl-655&assignee=Nuvalent%2C%20Inc."
-  },
-  "MIRM_2023-09-11_Volixibat": {
-    "drug_name": "Volixibat",
-    "company": "Mirum Pharmaceuticals, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=volixibat&assignee=Mirum%20Pharmaceuticals%2C%20Inc."
-  },
-  "MAPS_2023-09-14_MDMA_therapy": {
-    "drug_name": "MDMA therapy",
-    "company": "MAPS",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=mdma%20therapy&assignee=MAPS"
-  },
   "IPHA_2023-09-22_Monalizumab__IPH2201____cetuxi": {
     "drug_name": "Monalizumab (IPH2201) + cetuximab",
     "company": "Innate Pharma S.A.",
@@ -19001,12 +18299,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=125326"
     }
   },
-  "SAVA_2023-10-12_Simufilam": {
-    "drug_name": "Simufilam",
-    "company": "Cassava Sciences, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=simufilam&assignee=Cassava%20Sciences%2C%20Inc."
-  },
   "NVCR_2023-10-16_Tumor_Treating_Fields__TTField": {
     "drug_name": "Tumor Treating Fields (TTFields) + gemcitabine/nab-paclitaxel",
     "company": "NovoCure Limited",
@@ -19127,12 +18419,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=vosoritide&assignee=BioMarin%20Pharmaceutical%20Inc."
   },
-  "PMVP_2023-10-21_PC14586__rezatapopt__p53_Y220C": {
-    "drug_name": "PC14586 (rezatapopt; p53 Y220C reactivator)",
-    "company": "PMV Pharmaceuticals, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=rezatapopt%3B%20p53%20y220c%20reactivator&assignee=PMV%20Pharmaceuticals%2C%20Inc."
-  },
   "MRNA_2023-10-21_mRNA_4157__V940__individualize": {
     "drug_name": "mRNA\u20114157 (V940) individualized neoantigen vaccine + pembrolizumab",
     "company": "Moderna, Inc.",
@@ -19148,12 +18434,6 @@
       "orphan_exclusivity_expiry": "January 25, 2031",
       "url": "https://purplebooksearch.fda.gov/results?query=125514"
     }
-  },
-  "ARVN_2023-10-22_bavdegalutamide": {
-    "drug_name": "bavdegalutamide (ARV-110) and ARV-766",
-    "company": "Arvinas, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=bavdegalutamide%20%28arv-110%29%20and%20arv-766&assignee=Arvinas%2C%20Inc."
   },
   "RHHBY_2023-10-22_Inavolisib__GDC_0077____palboc": {
     "drug_name": "Inavolisib (GDC-0077) + palbociclib + fulvestrant",
@@ -19240,12 +18520,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=inavolisib%20%28gdc-0077%29%20%2B%20palbociclib%20%2B%20fulvestrant&assignee=Roche%20Holding%20AG"
   },
-  "TNXP_2023-10-23_TNX_102_SL__cyclobenzaprine_su": {
-    "drug_name": "TNX-102 SL (cyclobenzaprine sublingual)",
-    "company": "Tonix Pharmaceuticals Holding Corp.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=cyclobenzaprine%20sublingual&assignee=Tonix%20Pharmaceuticals%20Holding%20Corp."
-  },
   "LLY_2023-10-25_donanemab__Kisunla_": {
     "drug_name": "donanemab (Kisunla)",
     "company": "Eli Lilly and Company",
@@ -19277,18 +18551,6 @@
       "orphan_exclusivity_expiry": "October 27, 2030",
       "url": "https://purplebooksearch.fda.gov/results?query=761240"
     }
-  },
-  "NERV_2023-10-31_Roluperidone__MIN_101_": {
-    "drug_name": "Roluperidone (MIN-101)",
-    "company": "Minerva Neurosciences, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=min-101&assignee=Minerva%20Neurosciences%2C%20Inc."
-  },
-  "APGE_2023-11-02_lisaftoclax": {
-    "drug_name": "lisaftoclax (APG-2575)",
-    "company": "Ascentage Pharma",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=lisaftoclax&assignee=Ascentage%20Pharma"
   },
   "BAYRY_2023-11-03_VITRAKVI_(LAROTRECTINIB_SULFAT": {
     "drug_name": "VITRAKVI (LAROTRECTINIB SULFATE)",
@@ -19578,12 +18840,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=fruquintinib&assignee=HUTCHMED%20%28China%29%20Limited"
   },
-  "SLS_2023-11-08_Galinpepimut_S__GPS_": {
-    "drug_name": "Galinpepimut-S (GPS)",
-    "company": "SELLAS Life Sciences",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=gps&assignee=SELLAS%20Life%20Sciences"
-  },
   "TAK_2023-11-08_Fruzaqla__fruquintinib_": {
     "drug_name": "Fruzaqla (fruquintinib)",
     "company": "Takeda Pharmaceutical Company Limited",
@@ -19614,12 +18870,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=fruquintinib&assignee=Takeda%20Pharmaceutical%20Company%20Limited"
-  },
-  "SANA_2023-11-09_SC291": {
-    "drug_name": "SC291",
-    "company": "Sana Biotechnology, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=sc291&assignee=Sana%20Biotechnology%2C%20Inc."
   },
   "PCRX_2023-11-10_EXPAREL": {
     "drug_name": "EXPAREL (bupivacaine liposome injectable suspension)",
@@ -19765,24 +19015,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=bupivacaine%20liposome%20injectable%20suspension&assignee=Pacira%20BioSciences%2C%20Inc."
-  },
-  "ARWR_2023-11-20_ARO-HBV": {
-    "drug_name": "ARO-HBV",
-    "company": "ARWR",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=aro-hbv&assignee=ARWR"
-  },
-  "DYN_2023-11-28_DYNE_251": {
-    "drug_name": "DYNE-251",
-    "company": "Dyne Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=dyne-251&assignee=Dyne%20Therapeutics%2C%20Inc."
-  },
-  "AVXL_2023-12-02_Blarcamesine__ANAVEX2_73_": {
-    "drug_name": "Blarcamesine (ANAVEX2-73)",
-    "company": "Anavex Life Sciences Corp.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=anavex2-73&assignee=Anavex%20Life%20Sciences%20Corp."
   },
   "ONCY_2023-12-06_Pelareorep___paclitaxel___avel": {
     "drug_name": "Pelareorep + paclitaxel \u00b1 avelumab",
@@ -19954,12 +19186,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=ribociclib%20%28kisqali%29%20%2B%20endocrine%20therapy&assignee=Novartis%20AG"
   },
-  "REGN_2023-12-09_Odronextamab__CD20_x_CD3_bispe": {
-    "drug_name": "Odronextamab (CD20 x CD3 bispecific)",
-    "company": "Regeneron Pharmaceuticals, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=cd20%20x%20cd3%20bispecific&assignee=Regeneron%20Pharmaceuticals%2C%20Inc."
-  },
   "KURA_2023-12-09_Ziftomenib__KO_539__menin_inhi": {
     "drug_name": "Ziftomenib (KO-539; menin inhibitor)",
     "company": "Kura Oncology, Inc.",
@@ -20034,12 +19260,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=menin%20inhibitor&assignee=Syndax%20Pharmaceuticals%2C%20Inc."
   },
-  "ACLX_2023-12-10_CART_ddBCMA__BCMA_directed_CAR": {
-    "drug_name": "CART-ddBCMA (BCMA-directed CAR-T)",
-    "company": "Arcellx, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=bcma-directed%20car-t&assignee=Arcellx%2C%20Inc."
-  },
   "MRNA_2023-12-14_mRNA-4157": {
     "drug_name": "intismeran autogene (mRNA-4157) + Keytruda (pembrolizumab)",
     "company": "Merck and Moderna",
@@ -20098,18 +19318,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=resmetirom%20nash&assignee=MDGL"
-  },
-  "NRSN_2023-12-18_PrimeC": {
-    "drug_name": "PrimeC",
-    "company": "NeuroSense Therapeutics Ltd.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=primec&assignee=NeuroSense%20Therapeutics%20Ltd."
-  },
-  "RGNX_2023-12-20_RGX_121__AAV9_gene_therapy_": {
-    "drug_name": "RGX-121 (AAV9 gene therapy)",
-    "company": "REGENXBIO Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=aav9%20gene%20therapy&assignee=REGENXBIO%20Inc."
   },
   "IONS_2023-12-21_Wainua": {
     "drug_name": "WAINUA (eplontersen)",
@@ -20183,30 +19391,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=103792"
     }
   },
-  "SLS_2024-01-02_Galinpepimut_S__GPS_": {
-    "drug_name": "Galinpepimut-S (GPS)",
-    "company": "SELLAS Life Sciences",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=gps&assignee=SELLAS%20Life%20Sciences"
-  },
-  "AVXL_2024-01-03_ANAVEX2-73": {
-    "drug_name": "ANAVEX2-73 (blarcamesine)",
-    "company": "Anavex Life Sciences Corp.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=blarcamesine&assignee=Anavex%20Life%20Sciences%20Corp."
-  },
-  "MRNA_2024-01-08_mRNA-1345_RSV": {
-    "drug_name": "mRNA-1345 RSV",
-    "company": "MRNA",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=mrna-1345%20rsv&assignee=MRNA"
-  },
-  "NGEN_2024-01-08_NGM621_fail": {
-    "drug_name": "NGM621 fail",
-    "company": "NGEN",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=ngm621%20fail&assignee=NGEN"
-  },
   "CRSP_2024-01-16_CASGEVY": {
     "drug_name": "CASGEVY (exagamglogene autotemcel [exa-cel])",
     "company": "Vertex Pharmaceuticals Incorporated; CRISPR Therapeutics",
@@ -20277,12 +19461,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=erdafitinib&assignee=PBYI"
-  },
-  "SRRK_2024-01-22_SLS-002": {
-    "drug_name": "SLS-002 (intranasal racemic ketamine)",
-    "company": "Seelos Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=intranasal%20racemic%20ketamine&assignee=Seelos%20Therapeutics%2C%20Inc."
   },
   "PCRX_2024-01-22_Exparel_GI": {
     "drug_name": "Exparel GI",
@@ -20417,18 +19595,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=exparel%20gi&assignee=PCRX"
   },
-  "VRTX_2024-01-30_VX-548": {
-    "drug_name": "VX-548 (selective NaV1.8 inhibitor)",
-    "company": "Vertex Pharmaceuticals Incorporated",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=selective%20nav1.8%20inhibitor&assignee=Vertex%20Pharmaceuticals%20Incorporated"
-  },
-  "VRTX_2024-01-30_VX-548_chronic_pain": {
-    "drug_name": "VX-548",
-    "company": "Vertex Pharmaceuticals Incorporated",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=vx-548&assignee=Vertex%20Pharmaceuticals%20Incorporated"
-  },
   "AZN_2024-01-31_TAGRISSO_(OSIMERTINIB_MESYLATE": {
     "drug_name": "TAGRISSO (OSIMERTINIB MESYLATE)",
     "company": "AZN",
@@ -20465,24 +19631,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=osimertinib%20mesylate&assignee=AZN"
-  },
-  "BEAM_2024-02-05_BEAM-201": {
-    "drug_name": "BEAM-201",
-    "company": "Beam Therapeutics",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=beam-201&assignee=Beam%20Therapeutics"
-  },
-  "ALEC_2024-02-05_Odronextamab": {
-    "drug_name": "Odronextamab (Ordspono)",
-    "company": "Regeneron",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=ordspono&assignee=Regeneron"
-  },
-  "SGMO_2024-02-07_Isaralgagene_civaparvovec__ST_": {
-    "drug_name": "Isaralgagene civaparvovec (ST-920)",
-    "company": "Sangamo Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=st-920&assignee=Sangamo%20Therapeutics%2C%20Inc."
   },
   "IOVA_2024-02-16_Amtagvi": {
     "drug_name": "Amtagvi (lifileucel)",
@@ -20537,24 +19685,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=osimertinib%20mesylate&assignee=AZN"
   },
-  "ORIC_2024-03-04_ORIC-533": {
-    "drug_name": "ORIC-533",
-    "company": "ORIC Pharmaceuticals",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=oric-533&assignee=ORIC%20Pharmaceuticals"
-  },
-  "MRNA_2024-03-04_mRNA-1647_CMV": {
-    "drug_name": "mRNA-1647 CMV",
-    "company": "MRNA",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=mrna-1647%20cmv&assignee=MRNA"
-  },
-  "BIIB_2024-03-06_BIIB105__antisense_oligonucleo": {
-    "drug_name": "BIIB105 (antisense oligonucleotide targeting ATXN2)",
-    "company": "Biogen Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=antisense%20oligonucleotide%20targeting%20atxn2&assignee=Biogen%20Inc."
-  },
   "ABBV_2024-03-15_Skyrizi_UC": {
     "drug_name": "Skyrizi (risankizumab)",
     "company": "AbbVie",
@@ -20570,18 +19700,6 @@
       "orphan_exclusivity_expiry": "",
       "url": "https://purplebooksearch.fda.gov/results?query=761105"
     }
-  },
-  "NTLA_2024-03-18_NTLA-2001": {
-    "drug_name": "NTLA-2001",
-    "company": "Intellia Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=ntla-2001&assignee=Intellia%20Therapeutics%2C%20Inc."
-  },
-  "AGEN_2024-03-25_Balstilimab": {
-    "drug_name": "Botensilimab plus balstilimab",
-    "company": "Agenus",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=botensilimab%20plus%20balstilimab&assignee=Agenus"
   },
   "AGEN_2024-03-26_Sotatercept": {
     "drug_name": "Sotatercept",
@@ -20674,12 +19792,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=foslevodopa/foscarbidopa&assignee=AbbVie%20Inc."
   },
-  "BCYC_2024-04-08_BT5528__EphA2_targeted_bicycle": {
-    "drug_name": "BT5528 (EphA2-targeted bicycle toxin conjugate)",
-    "company": "Bicycle Therapeutics plc",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=epha2-targeted%20bicycle%20toxin%20conjugate&assignee=Bicycle%20Therapeutics%20plc"
-  },
   "TVTX_2024-04-15_Sparsentan_exp": {
     "drug_name": "Sparsentan exp",
     "company": "TVTX",
@@ -20751,18 +19863,6 @@
       "orphan_exclusivity_expiry": "",
       "url": "https://purplebooksearch.fda.gov/results?query=761210"
     }
-  },
-  "GOSS_2024-04-22_DKN-01": {
-    "drug_name": "DKN-01",
-    "company": "Leap Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=dkn-01&assignee=Leap%20Therapeutics%2C%20Inc."
-  },
-  "IBRX_2024-04-22_n_803__Anktiva__in_combination": {
-    "drug_name": "n-803 (Anktiva) in combination with BCG",
-    "company": "ImmunityBio, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=n-803%20%28anktiva%29%20in%20combination%20with%20bcg&assignee=ImmunityBio%2C%20Inc."
   },
   "DAWN_2024-04-23_Ojemda": {
     "drug_name": "OJEMDA (tovorafenib)",
@@ -20896,12 +19996,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=761315"
     }
   },
-  "NERV_2024-05-02_Roluperidone__MIN_101_": {
-    "drug_name": "Roluperidone (MIN-101)",
-    "company": "Minerva Neurosciences, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=min-101&assignee=Minerva%20Neurosciences%2C%20Inc."
-  },
   "NVO_2024-05-08_Concizumab": {
     "drug_name": "Concizumab",
     "company": "Novo Nordisk A/S",
@@ -20918,18 +20012,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=761315"
     }
   },
-  "PRAX_2024-05-13_PRAX-562": {
-    "drug_name": "PRAX-562",
-    "company": "PRAX",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=prax-562&assignee=PRAX"
-  },
-  "COYA_2024-05-15_COYA_302__low_dose_IL_2___CTLA": {
-    "drug_name": "COYA 302 (low-dose IL-2 + CTLA4-Ig)",
-    "company": "Coya Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=low-dose%20il-2%20%2B%20ctla4-ig&assignee=Coya%20Therapeutics%2C%20Inc."
-  },
   "AMGN_2024-05-16_Imdelltra__tarlatamab_dlle_": {
     "drug_name": "Imdelltra (tarlatamab-dlle)",
     "company": "Amgen Inc.",
@@ -20945,18 +20027,6 @@
       "orphan_exclusivity_expiry": "May 16, 2031",
       "url": "https://purplebooksearch.fda.gov/results?query=761344"
     }
-  },
-  "IMVT_2024-05-20_Batoclimab_MG": {
-    "drug_name": "Batoclimab MG",
-    "company": "IMVT",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=batoclimab%20mg&assignee=IMVT"
-  },
-  "BCYC_2024-05-24_BT8009__Nectin_4_targeted_bicy": {
-    "drug_name": "BT8009 (Nectin-4-targeted bicycle toxin conjugate)",
-    "company": "Bicycle Therapeutics plc",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=nectin-4-targeted%20bicycle%20toxin%20conjugate&assignee=Bicycle%20Therapeutics%20plc"
   },
   "PFE_2024-05-29_Tisotumab_vedotin_tftv__Tivdak": {
     "drug_name": "Tisotumab vedotin-tftv (Tivdak)",
@@ -21065,18 +20135,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=brensocatib&assignee=Insmed%20Incorporated"
   },
-  "CGON_2024-05-30_Cretostimogene_grenadenorepvec": {
-    "drug_name": "Cretostimogene grenadenorepvec (CG0070)",
-    "company": "CG Oncology, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=cg0070&assignee=CG%20Oncology%2C%20Inc."
-  },
-  "STRO_2024-06-01_Luveltamab_tazevibulin__STRO_0": {
-    "drug_name": "Luveltamab tazevibulin (STRO-002; FR\u03b1 ADC)",
-    "company": "Sutro Biopharma",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=stro-002%3B%20fr%CE%B1%20adc&assignee=Sutro%20Biopharma"
-  },
   "AZN_2024-06-02_osimertinib__Tagrisso_": {
     "drug_name": "osimertinib (Tagrisso)",
     "company": "AstraZeneca PLC",
@@ -21113,18 +20171,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=osimertinib&assignee=AstraZeneca%20PLC"
-  },
-  "CELC_2024-06-02_Gedatolisib__PI3K_mTOR_inhibit": {
-    "drug_name": "Gedatolisib (PI3K/mTOR inhibitor) combinations",
-    "company": "Celcuity Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=gedatolisib%20%28pi3k/mtor%20inhibitor%29%20combinations&assignee=Celcuity%20Inc."
-  },
-  "RCUS_2024-06-02_Domvanalimab___zimberelimab___": {
-    "drug_name": "Domvanalimab + zimberelimab \u00b1 etrumadenant",
-    "company": "Arcus Biosciences",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=domvanalimab%20%2B%20zimberelimab%20%C2%B1%20etrumadenant&assignee=Arcus%20Biosciences"
   },
   "PFE_2024-06-02_BRAFTOVI__encorafenib____cetux": {
     "drug_name": "BRAFTOVI (encorafenib) + cetuximab \u00b1 chemotherapy",
@@ -21221,18 +20267,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=125084"
     }
   },
-  "AKRO_2024-06-03_Efruxifermin_SYMMETRY": {
-    "drug_name": "efruxifermin (EFX)",
-    "company": "Akero Therapeutics",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=efruxifermin&assignee=Akero%20Therapeutics"
-  },
-  "JANX_2024-06-03_JANX007": {
-    "drug_name": "JANX007",
-    "company": "JANX",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=janx007&assignee=JANX"
-  },
   "REPL_2024-06-03_RP1__vusolimogene_oderparepvec": {
     "drug_name": "RP1 (vusolimogene oderparepvec) + nivolumab",
     "company": "Replimune Group, Inc.",
@@ -21248,12 +20282,6 @@
       "orphan_exclusivity_expiry": "April 13, 2031",
       "url": "https://purplebooksearch.fda.gov/results?query=125554"
     }
-  },
-  "ANNX_2024-06-04_ANX005": {
-    "drug_name": "ANX005",
-    "company": "Annexon, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=anx005&assignee=Annexon%2C%20Inc."
   },
   "GERN_2024-06-06_Imetelstat__Rytelo_": {
     "drug_name": "Imetelstat (Rytelo)",
@@ -21448,12 +20476,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=761248"
     }
   },
-  "BIIB_2024-06-14_BIIB105__ION541_": {
-    "drug_name": "BIIB105 (ION541)",
-    "company": "Biogen Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=ion541&assignee=Biogen%20Inc."
-  },
   "ALVO_2024-06-17_Nemolizumab": {
     "drug_name": "Nemolizumab",
     "company": "ALVO",
@@ -21469,12 +20491,6 @@
       "orphan_exclusivity_expiry": "",
       "url": "https://purplebooksearch.fda.gov/results?query=761390"
     }
-  },
-  "CLNN_2024-06-17_CNM_Au8__nanocrystalline_gold_": {
-    "drug_name": "CNM-Au8 (nanocrystalline gold)",
-    "company": "Clene Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=nanocrystalline%20gold&assignee=Clene%20Inc."
   },
   "IDYA_2024-06-20_Darovasertib___crizotinib": {
     "drug_name": "Darovasertib \u00b1 crizotinib",
@@ -21552,12 +20568,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=761069"
     }
   },
-  "RCUS_2024-07-15_domvanalimab___zimberelimab___": {
-    "drug_name": "domvanalimab + zimberelimab + chemotherapy",
-    "company": "Arcus Biosciences, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=domvanalimab%20%2B%20zimberelimab%20%2B%20chemotherapy&assignee=Arcus%20Biosciences%2C%20Inc."
-  },
   "AZN_2024-07-26_savolitinib__Orpathys____osime": {
     "drug_name": "savolitinib (Orpathys) + osimertinib (Tagrisso)",
     "company": "AstraZeneca plc",
@@ -21594,12 +20604,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=savolitinib&assignee=AstraZeneca%20plc"
-  },
-  "BIIB_2024-07-29_BIIB105__ION541__antisense_oli": {
-    "drug_name": "BIIB105 (ION541; antisense oligonucleotide targeting ATXN2)",
-    "company": "Biogen Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=ion541%3B%20antisense%20oligonucleotide%20targeting%20atxn2&assignee=Biogen%20Inc."
   },
   "NVCR_2024-08-07_Tumor_Treating_Fields__TTField": {
     "drug_name": "Tumor Treating Fields (TTFields) + bevacizumab",
@@ -21750,18 +20754,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=125085"
     }
   },
-  "GRTX_2024-08-09_avasopasem_manganese__GC4419_": {
-    "drug_name": "avasopasem manganese (GC4419)",
-    "company": "Galera Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=avasopasem%20manganese&assignee=Galera%20Therapeutics%2C%20Inc."
-  },
-  "LLY_2024-09-03_177Lu_PNT2002__PSMA_targeted_r": {
-    "drug_name": "177Lu-PNT2002 (PSMA-targeted radioligand)",
-    "company": "Eli Lilly and Company",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=psma-targeted%20radioligand&assignee=Eli%20Lilly%20and%20Company"
-  },
   "TVTX_2024-09-05_FILSPARI": {
     "drug_name": "FILSPARI (sparsentan)",
     "company": "Travere Therapeutics, Inc.",
@@ -21774,18 +20766,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=sparsentan&assignee=Travere%20Therapeutics%2C%20Inc."
-  },
-  "RLAY_2024-09-09_RLY-2608": {
-    "drug_name": "RLY-2608",
-    "company": "Relay Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=rly-2608&assignee=Relay%20Therapeutics%2C%20Inc."
-  },
-  "FULC_2024-09-12_losmapimod": {
-    "drug_name": "losmapimod",
-    "company": "Fulcrum Therapeutics",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=losmapimod&assignee=Fulcrum%20Therapeutics"
   },
   "REGN_2024-09-14_cemiplimab_rwlc__Libtayo_": {
     "drug_name": "cemiplimab-rwlc (Libtayo)",
@@ -21855,12 +20835,6 @@
       "orphan_exclusivity_expiry": "April 13, 2031",
       "url": "https://purplebooksearch.fda.gov/results?query=125554"
     }
-  },
-  "AMGN_2024-09-16_bemarituzumab___chemotherapy": {
-    "drug_name": "bemarituzumab + chemotherapy",
-    "company": "Amgen Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=bemarituzumab%20%2B%20chemotherapy&assignee=Amgen%20Inc."
   },
   "AZN_2024-09-25_TAGRISSO_(OSIMERTINIB_MESYLATE": {
     "drug_name": "TAGRISSO (OSIMERTINIB MESYLATE)",
@@ -22003,12 +20977,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=inavolisib&assignee=RHHBY"
   },
-  "INBX_2024-10-15_INBRX_109__etrumadenant_relate": {
-    "drug_name": "INBRX-109 (etrumadenant-related?; tetravalent DR5 agonist antibody)",
-    "company": "Inhibrx, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=etrumadenant-related%3F%3B%20tetravalent%20dr5%20agonist%20antibody&assignee=Inhibrx%2C%20Inc."
-  },
   "PFE_2024-10-20_BRAFTOVI__encorafenib____cetux": {
     "drug_name": "BRAFTOVI (encorafenib) + cetuximab",
     "company": "Pfizer Inc.",
@@ -22103,42 +21071,6 @@
       "orphan_exclusivity_expiry": "March 01, 2013",
       "url": "https://purplebooksearch.fda.gov/results?query=125084"
     }
-  },
-  "ARVN_2024-11-06_vepdegestrant__ARV_471_": {
-    "drug_name": "vepdegestrant (ARV-471)",
-    "company": "Arvinas, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=vepdegestrant&assignee=Arvinas%2C%20Inc."
-  },
-  "RAPT_2024-11-11_zelnecirnon": {
-    "drug_name": "zelnecirnon (RPT193)",
-    "company": "RAPT Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=zelnecirnon&assignee=RAPT%20Therapeutics%2C%20Inc."
-  },
-  "AUTL_2024-11-15_Obe_cel__Obryta_": {
-    "drug_name": "Obe-cel (Obryta)",
-    "company": "Autolus Therapeutics plc",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=obryta&assignee=Autolus%20Therapeutics%20plc"
-  },
-  "TNYA_2024-11-17_TN_201__AAV9_gene_therapy_for_": {
-    "drug_name": "TN-201 (AAV9 gene therapy for MYBPC3)",
-    "company": "Tenaya Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=aav9%20gene%20therapy%20for%20mybpc3&assignee=Tenaya%20Therapeutics%2C%20Inc."
-  },
-  "SAVA_2024-11-25_simufilam": {
-    "drug_name": "simufilam",
-    "company": "Cassava Sciences, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=simufilam&assignee=Cassava%20Sciences%2C%20Inc."
-  },
-  "REGN_2024-11-26_odronextamab__CD20xCD3_bispeci": {
-    "drug_name": "odronextamab (CD20xCD3 bispecific antibody)",
-    "company": "Regeneron Pharmaceuticals, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=odronextamab&assignee=Regeneron%20Pharmaceuticals%2C%20Inc."
   },
   "NVS_2024-12-08_Asciminib__Scemblix_": {
     "drug_name": "Asciminib (Scemblix)",
@@ -22371,18 +21303,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=inavolisib%20%28gdc-0077%29%20%2B%20palbociclib%20%2B%20fulvestrant&assignee=Roche%20Holding%20AG"
   },
-  "REGN_2024-12-13_Odronextamab_dmtd": {
-    "drug_name": "Odronextamab-dmtd",
-    "company": "Regeneron Pharmaceuticals, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=odronextamab-dmtd&assignee=Regeneron%20Pharmaceuticals%2C%20Inc."
-  },
-  "TENX_2024-12-17_TNX-102_SL": {
-    "drug_name": "TNX-102 SL (cyclobenzaprine HCl sublingual tablets)",
-    "company": "Tonix Pharmaceuticals Holding Corp.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=cyclobenzaprine%20hcl%20sublingual%20tablets&assignee=Tonix%20Pharmaceuticals%20Holding%20Corp."
-  },
   "ARQT_2024-12-19_Roflumilast_cream_0_15___ZORYV": {
     "drug_name": "Roflumilast cream 0.15% (ZORYVE)",
     "company": "Arcutis Biotherapeutics, Inc.",
@@ -22509,30 +21429,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=zoryve&assignee=Arcutis%20Biotherapeutics%2C%20Inc."
-  },
-  "SGMO_2024-12-30_giroctocogene_fitelp": {
-    "drug_name": "giroctocogene fitelparvovec",
-    "company": "Sangamo Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=giroctocogene%20fitelparvovec&assignee=Sangamo%20Therapeutics%2C%20Inc."
-  },
-  "IMVT_2025-03-19_batoclimab;_IMVT-140": {
-    "drug_name": "batoclimab; IMVT-1402",
-    "company": "Immunovant, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=batoclimab%3B%20imvt-1402&assignee=Immunovant%2C%20Inc."
-  },
-  "SDGR_2025-03-26_WVE-N531": {
-    "drug_name": "WVE-N531",
-    "company": "Wave Life Sciences Ltd.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=wve-n531&assignee=Wave%20Life%20Sciences%20Ltd."
-  },
-  "ALDX_2025-04-03_reproxalap": {
-    "drug_name": "reproxalap",
-    "company": "Aldeyra Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=reproxalap&assignee=Aldeyra%20Therapeutics%2C%20Inc."
   },
   "BAYRY_2025-04-09_VITRAKVI_(LAROTRECTINIB_SULFAT": {
     "drug_name": "VITRAKVI (LAROTRECTINIB SULFATE)",
@@ -22661,12 +21557,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=larotrectinib%20sulfate&assignee=BAYRY"
   },
-  "SGMT_2025-06-04_denifanstat": {
-    "drug_name": "denifanstat (ASC40)",
-    "company": "Sagimet Biosciences Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=denifanstat&assignee=Sagimet%20Biosciences%20Inc."
-  },
   "CRVS_2025-06-13_petosemtamab;_pembro": {
     "drug_name": "petosemtamab; pembrolizumab",
     "company": "Merus N.V.",
@@ -22683,18 +21573,6 @@
       "url": "https://purplebooksearch.fda.gov/results?query=125514"
     }
   },
-  "PRTA_2025-06-15_prasinezumab": {
-    "drug_name": "prasinezumab",
-    "company": "Roche",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=prasinezumab&assignee=Roche"
-  },
-  "TALK_2025-06-23_COMP360": {
-    "drug_name": "COMP360 (psilocybin)",
-    "company": "Compass Pathways",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=psilocybin&assignee=Compass%20Pathways"
-  },
   "ASND_2025-07-28_SKYTROFA": {
     "drug_name": "SKYTROFA (lonapegsomatropin-tcgd)",
     "company": "Ascendis Pharma A/S",
@@ -22710,12 +21588,6 @@
       "orphan_exclusivity_expiry": "",
       "url": "https://purplebooksearch.fda.gov/results?query=761177"
     }
-  },
-  "RCKT_2025-08-20_RP-A501": {
-    "drug_name": "RP-A501",
-    "company": "Rocket Pharmaceuticals, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=rp-a501&assignee=Rocket%20Pharmaceuticals%2C%20Inc."
   },
   "DAWN_2025-08-27_OJEMDA_(TOVORAFENIB)": {
     "drug_name": "OJEMDA (TOVORAFENIB)",
@@ -22735,12 +21607,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=tovorafenib&assignee=DAWN"
-  },
-  "NTLA_2025-09-18_Lonvoguran_Ziclumera": {
-    "drug_name": "Lonvoguran Ziclumeran (lonvo-z)",
-    "company": "Intellia Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=lonvo-z&assignee=Intellia%20Therapeutics%2C%20Inc."
   },
   "RHHBY_2025-09-25_ITOVEBI_(INAVOLISIB)": {
     "drug_name": "ITOVEBI (INAVOLISIB)",
@@ -22790,12 +21656,6 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=inavolisib&assignee=RHHBY"
-  },
-  "KALA_2025-09-29_KPI-012": {
-    "drug_name": "KPI-012",
-    "company": "KALA BIO, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=kpi-012&assignee=KALA%20BIO%2C%20Inc."
   },
   "ARQT_2025-10-06_ZORYVE": {
     "drug_name": "ZORYVE (roflumilast) cream 0.05%",
@@ -22924,12 +21784,6 @@
     ],
     "google_patents_url": "https://patents.google.com/?q=zoryve%20%28roflumilast%29%20cream%200.05%25&assignee=Arcutis%20Biotherapeutics%2C%20Inc."
   },
-  "PRAX_2025-10-16_Ulixacaltamide": {
-    "drug_name": "Ulixacaltamide (ulixacaltamide HCl)",
-    "company": "Praxis Precision Medicines, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=ulixacaltamide%20hcl&assignee=Praxis%20Precision%20Medicines%2C%20Inc."
-  },
   "HUMA_2025-11-10_ATEV": {
     "drug_name": "ATEV (acellular tissue engineered vessel)",
     "company": "Humacyte, Inc.",
@@ -22945,18 +21799,6 @@
       "orphan_exclusivity_expiry": "",
       "url": "https://purplebooksearch.fda.gov/results?query=125812"
     }
-  },
-  "COGT_2025-11-10_bezuclastinib": {
-    "drug_name": "bezuclastinib",
-    "company": "Cogent Biosciences, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=bezuclastinib&assignee=Cogent%20Biosciences%2C%20Inc."
-  },
-  "VKTX_2025-11-19_VK2735": {
-    "drug_name": "VK2735",
-    "company": "Viking Therapeutics, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=vk2735&assignee=Viking%20Therapeutics%2C%20Inc."
   },
   "AGIO_2025-11-19_Pyrukynd": {
     "drug_name": "Pyrukynd (mitapivat)",
@@ -23037,11 +21879,5 @@
       }
     ],
     "google_patents_url": "https://patents.google.com/?q=aficamten&assignee=Cytokinetics%2C%20Incorporated"
-  },
-  "RVPH_2025-12-23_brilaroxazine": {
-    "drug_name": "brilaroxazine (RP5063)",
-    "company": "Reviva Pharmaceuticals Holdings, Inc.",
-    "orange_book_patents": [],
-    "google_patents_url": "https://patents.google.com/?q=brilaroxazine&assignee=Reviva%20Pharmaceuticals%20Holdings%2C%20Inc."
   }
 }

@@ -11,7 +11,9 @@ import {
   ExternalLink,
   FlaskConical,
   FileText,
+  Play,
 } from "lucide-react";
+import { SandboxBrowserModal } from "@/components/sandbox/SandboxBrowserModal";
 
 interface PatentInfo {
   patent_no: string;
@@ -110,7 +112,7 @@ function formatDate(iso: string): string {
   });
 }
 
-function ScenarioCard({ scenario, patents }: { scenario: CatalystScenario; patents?: DrugPatentEntry }) {
+function ScenarioCard({ scenario, patents, onBrowseAgent }: { scenario: CatalystScenario; patents?: DrugPatentEntry; onBrowseAgent?: (scenario: CatalystScenario) => void }) {
   const [expanded, setExpanded] = useState(false);
   const isBta = !!scenario.bta_type;
   const pctChange = scenario.bta_percent_change ?? 0;
@@ -321,6 +323,18 @@ function ScenarioCard({ scenario, patents }: { scenario: CatalystScenario; paten
                 Search Patents
               </a>
             )}
+            {onBrowseAgent && (
+              <button
+                onClick={(e) => {
+                  e.stopPropagation();
+                  onBrowseAgent(scenario);
+                }}
+                className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-50 text-emerald-700 hover:bg-emerald-100 transition-colors text-xs font-medium"
+              >
+                <Play size={12} />
+                Browse with Agent
+              </button>
+            )}
           </div>
 
           {/* Orange Book Patents */}
@@ -406,6 +420,11 @@ export default function ClinicalTrialsPage() {
     "/data/drug_patents.json",
     fetcher
   );
+  const { data: pubmedByNct } = useSWR<Record<string, { pmids: string[] }>>(
+    "/data/pubmed_by_nct.json",
+    fetcher
+  );
+  const [sandboxScenario, setSandboxScenario] = useState<CatalystScenario | null>(null);
   const [search, setSearch] = useState("");
   const [difficultyFilter, setDifficultyFilter] = useState<string>("all");
   const [diseaseFilter, setDiseaseFilter] = useState<string>("all");
@@ -634,7 +653,7 @@ export default function ClinicalTrialsPage() {
       {/* Scenario list */}
       <div className="space-y-3">
         {filtered.map((scenario) => (
-          <ScenarioCard key={scenario.id} scenario={scenario} patents={patentIndex?.[scenario.id]} />
+          <ScenarioCard key={scenario.id} scenario={scenario} patents={patentIndex?.[scenario.id]} onBrowseAgent={setSandboxScenario} />
         ))}
         {filtered.length === 0 && scenarios && (
           <div className="bg-white rounded-2xl border border-gray-100 p-8 text-center">
@@ -652,6 +671,37 @@ export default function ClinicalTrialsPage() {
           </div>
         )}
       </div>
+
+      {/* Sandbox Browser Modal */}
+      {sandboxScenario && (
+        <SandboxBrowserModal
+          scenarioId={sandboxScenario.id}
+          ticker={sandboxScenario.ticker}
+          company={sandboxScenario.company}
+          urls={collectUrls(sandboxScenario, pubmedByNct)}
+          onClose={() => setSandboxScenario(null)}
+        />
+      )}
     </div>
   );
+}
+
+function collectUrls(
+  scenario: CatalystScenario,
+  pubmedByNct?: Record<string, { pmids: string[] }>
+): string[] {
+  const urls: string[] = [];
+  if (scenario.bta_nct_id) {
+    urls.push(`https://clinicaltrials.gov/study/${scenario.bta_nct_id}`);
+  }
+  if (scenario.press_release_url) {
+    urls.push(scenario.press_release_url);
+  }
+  if (scenario.bta_nct_id && pubmedByNct?.[scenario.bta_nct_id]) {
+    const pmids = pubmedByNct[scenario.bta_nct_id].pmids.slice(0, 5);
+    for (const pmid of pmids) {
+      urls.push(`https://pubmed.ncbi.nlm.nih.gov/${pmid}/`);
+    }
+  }
+  return urls;
 }

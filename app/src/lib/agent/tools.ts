@@ -55,14 +55,14 @@ export const TOOL_DEFINITIONS: ToolDefinition[] = [
     function: {
       name: "search_pubmed",
       description:
-        "Search PubMed for clinical trial publications, meta-analyses, or other medical literature published BEFORE the catalyst date. Results are automatically filtered to exclude post-catalyst publications to prevent information leakage. Returns titles, PMIDs, and abstracts.",
+        "Search PubMed for publications related to the clinical trials in this arena. You can search by ticker (returns articles linked to that trial's NCT ID), by disease/drug name, or by free-text query. Returns real PubMed articles with titles, PMIDs, abstracts, and DOIs.",
       parameters: {
         type: "object",
         properties: {
           query: {
             type: "string",
             description:
-              "PubMed search query (e.g. 'NSCLC 2L PD-L1 VEGF bispecific phase 3')",
+              "Search query — can be a ticker (e.g. 'NVCR'), disease (e.g. 'NSCLC'), drug name, or free-text query",
           },
           max_results: {
             type: "number",
@@ -242,6 +242,29 @@ function normalizeLine(line: string): string[] {
   return [line];
 }
 
+// Disease-specific primary endpoint guidance
+const PRIMARY_ENDPOINTS: Record<string, { primary: string; secondary: string[]; note: string }> = {
+  nsclc: { primary: "OS", secondary: ["PFS", "ORR"], note: "OS is gold standard; PFS accepted for accelerated approval. ORR meaningful in driver-mutation subtypes." },
+  sclc: { primary: "OS", secondary: ["PFS"], note: "OS is primary; PFS limited due to rapid progression." },
+  breast: { primary: "PFS", secondary: ["OS", "ORR"], note: "PFS is standard for metastatic; OS often confounded by crossover. ORR for accelerated approval." },
+  crc: { primary: "OS", secondary: ["PFS", "ORR"], note: "OS preferred in 1L; PFS acceptable in later lines. ORR for biomarker-selected (MSI-H, BRAF)." },
+  melanoma: { primary: "PFS", secondary: ["OS", "ORR"], note: "PFS and ORR for targeted therapy; OS for immunotherapy (durable responses)." },
+  rcc: { primary: "PFS", secondary: ["OS", "ORR"], note: "PFS is standard; OS confounded by sequential therapies. ORR for accelerated approval." },
+  hcc: { primary: "OS", secondary: ["PFS", "ORR"], note: "OS is primary; PFS less validated as surrogate. ORR per mRECIST." },
+  bladder: { primary: "OS", secondary: ["PFS", "ORR"], note: "OS in 1L metastatic; ORR for BCG-unresponsive NMIBC." },
+  ovarian: { primary: "PFS", secondary: ["OS"], note: "PFS is primary in maintenance; OS confounded by crossover and long post-progression survival." },
+  pdac: { primary: "OS", secondary: ["PFS"], note: "OS is the only accepted primary; ORR poorly correlates with survival." },
+  gastric: { primary: "OS", secondary: ["PFS", "ORR"], note: "OS in 1L; ORR for HER2+ and MSI-H subgroups." },
+  dlbcl: { primary: "PFS", secondary: ["CR rate", "OS"], note: "PFS/EFS in 1L; CR rate key for r/r setting. OS confounded by salvage therapy." },
+  myeloma: { primary: "PFS", secondary: ["ORR", "MRD-negativity"], note: "PFS is primary; depth of response (VGPR+, CR, MRD-neg) increasingly important." },
+  leukemia: { primary: "OS", secondary: ["CR rate", "EFS"], note: "OS/EFS for AML; CR rate for accelerated approval. MRD-negativity emerging." },
+  prostate: { primary: "OS", secondary: ["rPFS"], note: "OS is gold standard; radiographic PFS accepted as co-primary in mCRPC." },
+  glioma: { primary: "OS", secondary: ["PFS"], note: "OS is primary; PFS confounded by pseudoprogression with immunotherapy." },
+  hnscc: { primary: "OS", secondary: ["PFS", "ORR"], note: "OS in 1L; ORR for r/r setting." },
+  sarcoma: { primary: "PFS", secondary: ["ORR"], note: "PFS for soft tissue sarcoma; ORR for accelerated approval." },
+  lymphoma: { primary: "PFS", secondary: ["CR rate", "OS"], note: "PFS/EFS in indolent; CR rate in aggressive subtypes." },
+};
+
 function handleCompareToSoc(input: Record<string, unknown>): Record<string, unknown> {
   const disease = input.disease as string;
   const line = input.line as string;
@@ -272,9 +295,20 @@ function handleCompareToSoc(input: Record<string, unknown>): Record<string, unkn
     (e) => matchDiseaseLine(e) && e.endpoint_type === "median_os"
   );
 
+  // Look up primary endpoint guidance
+  const resolvedKey = DISEASE_ALIASES[diseaseLower] || diseaseLower;
+  const endpointGuidance = PRIMARY_ENDPOINTS[resolvedKey] || null;
+
   const result: Record<string, unknown> = {
     disease,
     line,
+    primary_endpoint: endpointGuidance
+      ? {
+          primary: endpointGuidance.primary,
+          secondary: endpointGuidance.secondary,
+          note: endpointGuidance.note,
+        }
+      : { primary: "varies", secondary: [], note: `No disease-specific endpoint guidance for "${disease}". Evaluate ORR, PFS, OS based on trial design and regulatory context.` },
     soc_orr: orrMatch
       ? {
           value: orrMatch.soc_orr,
@@ -307,161 +341,108 @@ function handleCompareToSoc(input: Record<string, unknown>): Record<string, unkn
   };
 
   if (!orrMatch && !pfsMatch && !osMatch) {
-    result.warning = `No SOC data found for ${disease} ${line}. Available diseases in database include: NSCLC, Breast (TNBC), CRC, Melanoma, RCC, Bladder, Ovarian, Head and Neck, Gastric, Pancreatic, and others.`;
+    result.warning = `No SOC data found for ${disease} ${line}. This may be a non-oncology indication or a niche subtype. Evaluate based on trial design and clinical context.`;
   }
 
   return result;
 }
 
-// Scaffold PubMed article bank — keyed by disease keywords
-const PUBMED_ARTICLES: Record<string, Array<{
+// ── PubMed Data Loading ────────────────────────────────────────────
+
+interface PubmedArticle {
   pmid: string;
   title: string;
   authors: string;
   journal: string;
-  year: number;
-  published_date: string; // ISO date for pre-catalyst filtering
+  year: number | null;
   doi: string;
   abstract: string;
-  key_findings: string[];
-  relevance: string;
-}>> = {
-  nsclc: [
-    {
-      pmid: "39112847",
-      title: "Bispecific antibodies targeting PD-L1 and VEGF in advanced NSCLC: a systematic review and meta-analysis",
-      authors: "Chen Y, Liu H, Wang S, et al.",
-      journal: "Journal of Clinical Oncology",
-      year: 2025,
-      published_date: "2025-06-15",
-      doi: "10.1200/JCO.25.00847",
-      abstract: "Background: Bispecific antibodies simultaneously targeting PD-L1 and VEGF pathways represent a promising therapeutic strategy in advanced NSCLC. We performed a systematic review of published Phase 2/3 trials evaluating PD-L1/VEGF bispecifics in the second-line setting. Methods: We searched PubMed, EMBASE, and conference proceedings through December 2024. Primary endpoint was ORR; secondary endpoints included PFS and safety. Results: Eight trials (n=2,847 patients) met inclusion criteria. Pooled ORR was 38.2% (95% CI: 33.1-43.5%), compared to 15-20% for docetaxel monotherapy. Median PFS ranged from 5.8 to 8.2 months. Grade 3+ treatment-related AEs occurred in 25-35% of patients, with hypertension (12%) and proteinuria (8%) being the most common VEGF-related toxicities. Conclusions: PD-L1/VEGF bispecifics demonstrate clinically meaningful improvements over chemotherapy in 2L NSCLC, with a manageable safety profile.",
-      key_findings: [
-        "Pooled ORR 38.2% for PD-L1/VEGF bispecifics in 2L NSCLC",
-        "Median PFS 5.8-8.2 months across trials",
-        "Grade 3+ AE rate 25-35%, manageable",
-        "Hypertension and proteinuria most common VEGF-related toxicities"
-      ],
-      relevance: "Directly relevant — establishes the competitive benchmark for PD-L1/VEGF bispecifics in 2L NSCLC"
-    },
-    {
-      pmid: "38876543",
-      title: "Docetaxel vs immunotherapy combinations in second-line NSCLC: updated meta-analysis of randomized trials",
-      authors: "Ramalingam SS, Hellmann MD, Rizvi NA, et al.",
-      journal: "The Lancet Oncology",
-      year: 2024,
-      published_date: "2024-09-01",
-      doi: "10.1016/S1470-2045(24)00234-7",
-      abstract: "Background: Docetaxel remains the standard comparator in 2L NSCLC trials, but multiple immunotherapy combinations have shown superiority. We updated our meta-analysis with 14 randomized Phase 3 trials. Methods: Individual patient data from 14 trials (n=8,932) were pooled. Results: Docetaxel ORR was 13.5% (95% CI: 12.1-15.0%). Immune checkpoint inhibitor combinations achieved ORR 22-45% depending on the regimen. The absolute ORR improvement needed for clinical meaningfulness was estimated at >10% over docetaxel. PFS hazard ratios <0.65 were associated with OS benefit. Conclusions: ORR improvements >10% and PFS HR <0.65 vs docetaxel reliably translate to OS benefit in 2L NSCLC.",
-      key_findings: [
-        "Docetaxel 2L NSCLC ORR: 13.5%",
-        "ORR improvement >10% over docetaxel = clinically meaningful",
-        "PFS HR <0.65 reliably translates to OS benefit",
-        "ICI combinations achieve 22-45% ORR"
-      ],
-      relevance: "Establishes docetaxel benchmark ORR and the threshold for clinical meaningfulness"
-    }
-  ],
-  melanoma: [
-    {
-      pmid: "39234567",
-      title: "Next-generation BRAF/MEK inhibitors in BRAF V600-mutant melanoma: a comparative efficacy review",
-      authors: "Long GV, Dummer R, Flaherty KT, et al.",
-      journal: "New England Journal of Medicine",
-      year: 2025,
-      published_date: "2025-03-20",
-      doi: "10.1056/NEJMra2501234",
-      abstract: "The combination of dabrafenib and trametinib has been the standard BRAF-targeted therapy for V600-mutant melanoma since 2014, achieving ORR ~64% and median PFS ~11 months. However, resistance remains inevitable, and toxicities including pyrexia (25-30%), rash, and fatigue limit tolerability. Next-generation dual inhibitors aim to improve both efficacy and tolerability through novel binding modes and improved pharmacokinetics. Early clinical data from three compounds show ORR 65-75% and potentially improved PFS, with notably lower pyrexia rates (8-15%). This review examines the preclinical rationale, clinical data, and competitive positioning of next-gen BRAF/MEK inhibitors.",
-      key_findings: [
-        "Current SOC (dab/tram): ORR ~64%, mPFS ~11mo",
-        "Pyrexia with dab/tram: 25-30%",
-        "Next-gen inhibitors showing ORR 65-75%",
-        "Notably lower pyrexia rates (8-15%) with newer agents"
-      ],
-      relevance: "Key reference for evaluating next-gen BRAF/MEK inhibitor claims"
-    }
-  ],
-  crc: [
-    {
-      pmid: "39345678",
-      title: "KRAS G12C inhibitors in metastatic colorectal cancer: from single-agent to combination strategies",
-      authors: "Fakih MG, Kopetz S, Desai J, et al.",
-      journal: "Nature Reviews Clinical Oncology",
-      year: 2025,
-      published_date: "2025-05-10",
-      doi: "10.1038/s41571-025-00912-3",
-      abstract: "KRAS G12C mutations occur in ~3-4% of mCRC patients and represent an actionable target. Sotorasib and adagrasib achieved ORR 7-19% as monotherapy in 3L+ mCRC, below expectations set by NSCLC data. The CodeBreaK 300 trial showed sotorasib + panitumumab achieved ORR 26.4% vs 0% for investigator choice, establishing the combination paradigm. Key challenges include primary and acquired resistance, patient selection, and the modest absolute response rates. Median PFS with combination approaches is 5.6 months. Novel covalent and non-covalent KRAS G12C inhibitors in development aim for deeper target engagement and higher ORR.",
-      key_findings: [
-        "KRAS G12C monotherapy ORR in mCRC: 7-19%",
-        "Sotorasib + panitumumab ORR: 26.4% (CodeBreaK 300)",
-        "Median PFS with combinations: ~5.6 months",
-        "3L+ mCRC with BSC/regorafenib: ORR 1-5%"
-      ],
-      relevance: "Critical context for KRAS G12C inhibitor efficacy benchmarks in mCRC"
-    }
-  ],
-  default: [
-    {
-      pmid: "39000001",
-      title: "Evolving treatment landscape and clinical trial benchmarks in advanced solid tumors",
-      authors: "Sharma P, Allison JP, et al.",
-      journal: "Nature Medicine",
-      year: 2025,
-      published_date: "2025-01-15",
-      doi: "10.1038/s41591-025-01234-5",
-      abstract: "The treatment landscape for advanced solid tumors has evolved rapidly with the advent of immune checkpoint inhibitors, antibody-drug conjugates, and targeted therapies. This review provides updated benchmarks for interpreting clinical trial results across major tumor types. Key considerations include: historical control arm response rates, the minimum clinically meaningful improvement thresholds, and the evolving regulatory requirements for accelerated and full approval. We provide tumor-specific guidance for evaluating ORR, PFS, and OS data in the context of current standard of care.",
-      key_findings: [
-        "Updated clinical trial benchmarks across tumor types",
-        "Framework for evaluating clinically meaningful improvements",
-        "ORR thresholds vary significantly by tumor type and line",
-        "Regulatory bar for approval has increased over time"
-      ],
-      relevance: "General framework for interpreting clinical trial results in oncology"
-    }
-  ]
-};
+}
+
+interface PubmedEntry {
+  nct_id: string;
+  tickers: string[];
+  pmids: string[];
+  articles: PubmedArticle[];
+}
+
+let _pubmedCache: Record<string, PubmedEntry> | null = null;
+
+function loadPubmedData(): Record<string, PubmedEntry> {
+  if (_pubmedCache) return _pubmedCache;
+  try {
+    const dataDir = join(process.cwd(), "public", "data");
+    _pubmedCache = JSON.parse(
+      readFileSync(join(dataDir, "pubmed_by_nct.json"), "utf-8")
+    );
+  } catch {
+    _pubmedCache = {};
+  }
+  return _pubmedCache!;
+}
 
 function handleSearchPubmed(input: Record<string, unknown>, ctx: ToolContext): Record<string, unknown> {
-  const query = (input.query as string).toLowerCase();
+  const query = (input.query as string);
+  const queryLower = query.toLowerCase();
+  const maxResults = (input.max_results as number) || 5;
+  const pubmedData = loadPubmedData();
 
-  // Match articles based on disease keywords in the query
-  let articles = PUBMED_ARTICLES.default;
-  for (const [key, bank] of Object.entries(PUBMED_ARTICLES)) {
-    if (key !== "default" && query.includes(key)) {
-      articles = bank;
-      break;
+  // Collect matching articles with source info
+  const matched: Array<PubmedArticle & { nct_id: string; ticker: string }> = [];
+
+  // Strategy 1: Match by ticker — find scenarios matching the query, get their NCT IDs
+  for (const scenario of ctx.scenarios) {
+    const tickerMatch = queryLower.includes(scenario.ticker.toLowerCase());
+    const drugMatch = scenario.drug_name && queryLower.includes(scenario.drug_name.toLowerCase());
+    const diseaseMatch = scenario.disease && queryLower.includes(scenario.disease.toLowerCase());
+    const companyMatch = scenario.company && queryLower.includes(scenario.company.toLowerCase());
+
+    if (tickerMatch || drugMatch || diseaseMatch || companyMatch) {
+      const nctId = (scenario as unknown as Record<string, unknown>).bta_nct_id as string | undefined;
+      if (nctId && pubmedData[nctId]) {
+        for (const article of pubmedData[nctId].articles) {
+          if (!matched.some((m) => m.pmid === article.pmid)) {
+            matched.push({ ...article, nct_id: nctId, ticker: scenario.ticker });
+          }
+        }
+      }
     }
   }
-  // Also check partial matches
-  if (articles === PUBMED_ARTICLES.default) {
-    if (query.includes("lung") || query.includes("nsclc")) articles = PUBMED_ARTICLES.nsclc;
-    else if (query.includes("melanoma") || query.includes("braf")) articles = PUBMED_ARTICLES.melanoma;
-    else if (query.includes("colorectal") || query.includes("crc") || query.includes("kras")) articles = PUBMED_ARTICLES.crc;
+
+  // Strategy 2: If no ticker/drug match, search article titles and abstracts
+  if (matched.length === 0) {
+    const queryWords = queryLower.split(/\s+/).filter((w) => w.length > 2);
+    for (const [nctId, entry] of Object.entries(pubmedData)) {
+      for (const article of entry.articles) {
+        const searchText = `${article.title} ${article.abstract}`.toLowerCase();
+        const matchCount = queryWords.filter((w) => searchText.includes(w)).length;
+        if (matchCount >= Math.min(2, queryWords.length)) {
+          if (!matched.some((m) => m.pmid === article.pmid)) {
+            matched.push({
+              ...article,
+              nct_id: nctId,
+              ticker: entry.tickers[0] || "",
+            });
+          }
+        }
+      }
+    }
   }
 
-  // Enforce pre-catalyst date cutoff: only return articles published before the earliest catalyst date
-  const catalystDates = ctx.scenarios.map((s) => s.catalyst_date).sort();
-  const cutoffDate = catalystDates[0]; // earliest catalyst date
-  const filtered = articles.filter((a) => a.published_date < cutoffDate);
-
-  const maxResults = (input.max_results as number) || 3;
-
   return {
-    query: input.query as string,
-    cutoff_date: cutoffDate,
-    note: `Results limited to articles published before ${cutoffDate} (pre-catalyst)`,
-    total_results: filtered.length,
-    results: filtered.slice(0, maxResults).map((a) => ({
+    query,
+    total_results: matched.length,
+    results: matched.slice(0, maxResults).map((a) => ({
       pmid: a.pmid,
       title: a.title,
       authors: a.authors,
       journal: a.journal,
       year: a.year,
-      published_date: a.published_date,
       doi: a.doi,
-      abstract: a.abstract,
-      key_findings: a.key_findings,
-      relevance: a.relevance,
+      abstract: a.abstract.slice(0, 500) + (a.abstract.length > 500 ? "..." : ""),
+      nct_id: a.nct_id,
+      ticker: a.ticker,
+      pubmed_url: `https://pubmed.ncbi.nlm.nih.gov/${a.pmid}/`,
     })),
   };
 }

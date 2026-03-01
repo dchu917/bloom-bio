@@ -139,6 +139,24 @@ export const TOOL_DEFINITIONS: ToolDefinition[] = [
       },
     },
   },
+  {
+    type: "function",
+    function: {
+      name: "get_patents",
+      description:
+        "Look up patent filings for a drug by ticker symbol. Use this to read the molecular structure, mechanism of action claims, and composition-of-matter details from the patent to validate whether the drug's proposed mechanism is scientifically plausible. Returns FDA Orange Book patents (small molecules) and/or Purple Book BLA data (biologics) with patent numbers, types, expiry dates, and direct links to full patent text.",
+      parameters: {
+        type: "object",
+        properties: {
+          ticker: {
+            type: "string",
+            description: "Stock ticker symbol (e.g. 'MRK', 'PFE', 'RHHBY')",
+          },
+        },
+        required: ["ticker"],
+      },
+    },
+  },
 ];
 
 // ── SOC Data Loading ───────────────────────────────────────────────
@@ -199,6 +217,8 @@ export function handleToolCall(
       return handleGetPortfolio(ctx);
     case "get_stock_info":
       return handleGetStockInfo(input, ctx);
+    case "get_patents":
+      return handleGetPatents(input, ctx);
     default:
       return { error: `Unknown tool: ${toolName}` };
   }
@@ -552,5 +572,113 @@ function handleGetStockInfo(
     disease: scenario.disease,
     line: scenario.line,
     mechanism: scenario.mechanism,
+    ...(scenario.press_release_url ? { press_release_url: scenario.press_release_url } : {}),
   };
+}
+
+// ── Patent Data Loading ──────────────────────────────────────────
+
+interface PatentEntry {
+  drug_name: string;
+  company: string;
+  orange_book_patents: Array<{
+    patent_no: string;
+    url: string;
+    expiry: string;
+    type: string;
+  }>;
+  google_patents_url: string;
+  purple_book?: {
+    bla_number: string;
+    proprietary_name: string;
+    proper_name: string;
+    applicant: string;
+    approval_date: string;
+    exclusivity_expiry: string;
+    orphan_exclusivity_expiry: string;
+    url: string;
+  };
+}
+
+let _patentCache: Record<string, PatentEntry> | null = null;
+
+function loadPatentData(): Record<string, PatentEntry> {
+  if (_patentCache) return _patentCache;
+  try {
+    const dataDir = join(process.cwd(), "public", "data");
+    _patentCache = JSON.parse(
+      readFileSync(join(dataDir, "drug_patents.json"), "utf-8")
+    );
+  } catch {
+    _patentCache = {};
+  }
+  return _patentCache!;
+}
+
+function handleGetPatents(
+  input: Record<string, unknown>,
+  ctx: ToolContext
+): Record<string, unknown> {
+  const ticker = (input.ticker as string).toUpperCase();
+  const patentData = loadPatentData();
+
+  // Find scenarios matching this ticker
+  const matchingScenarios = ctx.scenarios.filter((s) => s.ticker === ticker);
+  if (matchingScenarios.length === 0) {
+    return {
+      error: `Unknown ticker: ${ticker}`,
+      available_tickers: ctx.scenarios.map((s) => s.ticker).join(", "),
+    };
+  }
+
+  // Look up patent data for this scenario
+  const scenario = matchingScenarios[0];
+  const entry = patentData[scenario.id];
+
+  if (!entry) {
+    return {
+      ticker,
+      drug_name: scenario.drug_name,
+      company: scenario.company,
+      patents: [],
+      note: "No patent data available for this drug. It may be an investigational compound without granted patents.",
+    };
+  }
+
+  const result: Record<string, unknown> = {
+    ticker,
+    drug_name: entry.drug_name,
+    company: entry.company,
+  };
+
+  if (entry.orange_book_patents.length > 0) {
+    result.orange_book_patents = entry.orange_book_patents.map((p) => ({
+      patent_number: `US${p.patent_no}`,
+      full_text_url: p.url,
+      expiry_date: p.expiry,
+      patent_type: p.type,
+    }));
+  }
+
+  if (entry.purple_book) {
+    result.purple_book = {
+      bla_number: entry.purple_book.bla_number,
+      proprietary_name: entry.purple_book.proprietary_name,
+      proper_name: entry.purple_book.proper_name,
+      applicant: entry.purple_book.applicant,
+      approval_date: entry.purple_book.approval_date,
+      exclusivity_expiry: entry.purple_book.exclusivity_expiry || null,
+      orphan_exclusivity_expiry: entry.purple_book.orphan_exclusivity_expiry || null,
+      purple_book_url: entry.purple_book.url,
+    };
+  }
+
+  result.google_patents_search = entry.google_patents_url;
+
+  const totalPatents = entry.orange_book_patents.length;
+  if (totalPatents === 0 && !entry.purple_book) {
+    result.note = "No FDA-listed patents found. Use the Google Patents search link to investigate further.";
+  }
+
+  return result;
 }

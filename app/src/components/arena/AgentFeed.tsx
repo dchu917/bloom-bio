@@ -60,12 +60,12 @@ function buildFeedItems(events: AgentEvent[]): FeedItem[] {
         items.push({ kind: "message", content: ev.content });
         break;
       case "message_delta": {
-        // Merge consecutive deltas into a single growing message
+        // Merge deltas into the last thinking or message block
         const last = items[items.length - 1];
-        if (last && last.kind === "message") {
+        if (last && (last.kind === "message" || last.kind === "thinking")) {
           last.content += ev.content;
         } else {
-          items.push({ kind: "message", content: ev.content });
+          items.push({ kind: "thinking", content: ev.content });
         }
         break;
       }
@@ -520,9 +520,9 @@ export function AgentFeed({
     [items, scenarios]
   );
 
-  // Check if the last event is a message_delta (agent is actively streaming text)
+  // Check if the agent is actively streaming text (thinking or message_delta)
   const lastEvent = events[events.length - 1];
-  const isStreamingText = isRunning && lastEvent?.type === "message_delta";
+  const isStreamingText = isRunning && (lastEvent?.type === "message_delta" || lastEvent?.type === "thinking");
 
   // Auto-scroll only within the nearest scrollable ancestor, not the whole page
   useEffect(() => {
@@ -553,31 +553,22 @@ export function AgentFeed({
   return (
     <div className="space-y-3 pb-4">
       {groups.map((group, i) => (
-        <CatalystGroupCard
-          key={`${group.ticker ?? "overview"}-${i}`}
-          group={group}
-          defaultExpanded={!group.ticker || i === groups.length - 1}
-          isStreamingText={isStreamingText && i === groups.length - 1}
-          isLastGroup={i === groups.length - 1}
-        />
+        <div key={`${group.ticker ?? "overview"}-${i}`} className="animate-feed-in">
+          <CatalystGroupCard
+            group={group}
+            defaultExpanded={!group.ticker || i === groups.length - 1}
+            isStreamingText={isStreamingText && i === groups.length - 1}
+            isLastGroup={i === groups.length - 1}
+          />
+        </div>
       ))}
       {isRunning && !isStreamingText && lastEvent?.type !== "status" && (
-        <div className="flex items-center gap-2 text-sm text-gray-400">
-          <div className="flex gap-1">
-            <span
-              className="w-1.5 h-1.5 bg-emerald-400 rounded-full animate-bounce"
-              style={{ animationDelay: "0ms" }}
-            />
-            <span
-              className="w-1.5 h-1.5 bg-emerald-400 rounded-full animate-bounce"
-              style={{ animationDelay: "150ms" }}
-            />
-            <span
-              className="w-1.5 h-1.5 bg-emerald-400 rounded-full animate-bounce"
-              style={{ animationDelay: "300ms" }}
-            />
+        <div className="flex items-center gap-3 text-sm text-gray-400 animate-feed-in">
+          <div className="relative flex items-center justify-center w-5 h-5">
+            <span className="absolute w-5 h-5 rounded-full bg-emerald-400/20 animate-ping" />
+            <span className="w-2 h-2 rounded-full bg-emerald-400" />
           </div>
-          Agent is analyzing...
+          <span className="animate-pulse">Thinking...</span>
         </div>
       )}
       <div ref={bottomRef} />

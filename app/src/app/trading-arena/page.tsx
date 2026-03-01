@@ -2,7 +2,7 @@
 
 import { useState, useRef, useCallback, useMemo, useEffect } from "react";
 import useSWR from "swr";
-import { CatalystScenario, AgentEvent, Portfolio, Trade, Strategy, LeaderboardEntry } from "@/lib/agent/types";
+import { CatalystScenario, AgentEvent, Portfolio, Trade, Strategy, LeaderboardEntry, CustomDataset } from "@/lib/agent/types";
 import { ArenaHeader } from "@/components/arena/ArenaHeader";
 import { AgentFeed } from "@/components/arena/AgentFeed";
 import { PortfolioPanel } from "@/components/arena/PortfolioPanel";
@@ -16,6 +16,17 @@ const STRATEGIES_KEY = "bloom-bio-strategies";
 const LEADERBOARD_KEY = "bloom-bio-leaderboard";
 const SESSION_RUN_KEY = "bloom-arena-run";
 const DATASET_KEY = "bloom-arena-dataset";
+const CUSTOM_DATASETS_KEY = "bloom-bio-datasets";
+
+function loadCustomDatasets(): CustomDataset[] {
+  if (typeof window === "undefined") return [];
+  try {
+    const raw = localStorage.getItem(CUSTOM_DATASETS_KEY);
+    return raw ? JSON.parse(raw) : [];
+  } catch {
+    return [];
+  }
+}
 
 interface DatasetOption {
   id: string;
@@ -103,9 +114,19 @@ export default function TradingArenaPage() {
     return localStorage.getItem(DATASET_KEY) || "bta-2023";
   });
   const [showDatasetPicker, setShowDatasetPicker] = useState(false);
-  const dataset = DATASETS.find((d) => d.id === datasetId) ?? DATASETS[0];
+  const [customDatasets, setCustomDatasets] = useState<CustomDataset[]>([]);
 
-  const { data: rawScenarios } = useSWR<CatalystScenario[]>(dataset.url, fetcher);
+  useEffect(() => {
+    setCustomDatasets(loadCustomDatasets());
+  }, []);
+
+  const isCustomDataset = datasetId.startsWith("ds-");
+  const builtinDataset = DATASETS.find((d) => d.id === datasetId) ?? DATASETS[0];
+  const activeCustomDataset = customDatasets.find((d) => d.id === datasetId);
+
+  // For built-in datasets, fetch from their URL; for custom, fetch the full master list
+  const fetchUrl = isCustomDataset ? "/data/bta_scenarios.json" : builtinDataset.url;
+  const { data: rawScenarios } = useSWR<CatalystScenario[]>(fetchUrl, fetcher);
 
   // Sample scenarios if dataset has a sampleSize limit
   const [sampledScenarios, setSampledScenarios] = useState<CatalystScenario[] | null>(null);
@@ -114,12 +135,19 @@ export default function TradingArenaPage() {
   // Re-sample when dataset changes or raw data loads
   useEffect(() => {
     if (!rawScenarios) return;
-    if (dataset.sampleSize) {
-      setSampledScenarios(sampleScenarios(rawScenarios, dataset.sampleSize));
+    if (isCustomDataset && activeCustomDataset) {
+      // Custom dataset: filter to selected scenario IDs, no sampling
+      const idSet = new Set(activeCustomDataset.scenario_ids);
+      const filtered = rawScenarios.filter((s) => idSet.has(s.id));
+      setSampledScenarios(
+        filtered.sort((a, b) => new Date(a.catalyst_date).getTime() - new Date(b.catalyst_date).getTime())
+      );
+    } else if (builtinDataset.sampleSize) {
+      setSampledScenarios(sampleScenarios(rawScenarios, builtinDataset.sampleSize));
     } else {
       setSampledScenarios(null);
     }
-  }, [rawScenarios, dataset.sampleSize]);
+  }, [rawScenarios, builtinDataset.sampleSize, isCustomDataset, activeCustomDataset]);
 
   const [events, setEvents] = useState<AgentEvent[]>([]);
   const [portfolio, setPortfolio] = useState<Portfolio | null>(null);
@@ -236,6 +264,55 @@ export default function TradingArenaPage() {
     }, 2000);
   }, [events, isRunning]);
 
+  // ── Pacing: drip events one at a time so it feels like thinking ────
+
+  const eventQueueRef = useRef<AgentEvent[]>([]);
+  const drainingRef = useRef(false);
+
+  const drainQueue = useCallback(async (signal: AbortSignal) => {
+    if (drainingRef.current) return;
+    drainingRef.current = true;
+
+    while (eventQueueRef.current.length > 0 && !signal.aborted) {
+      const event = eventQueueRef.current.shift()!;
+      handleEvent(event);
+
+      // Pacing delay based on event type
+      let delay = 0;
+      switch (event.type) {
+        case "thinking":
+          delay = 80;   // short pause before first reasoning token
+          break;
+        case "message":
+          delay = 200;  // pause between message blocks
+          break;
+        case "message_delta":
+          delay = 15;   // very fast drip for smooth streaming
+          break;
+        case "tool_call":
+          delay = 200;  // brief pause before tool call shows
+          break;
+        case "tool_result":
+          delay = 150;  // result appears shortly after
+          break;
+        case "trade":
+          delay = 500;  // dramatic pause before trade decision
+          break;
+        case "status":
+          delay = 100;
+          break;
+        default:
+          delay = 50;
+      }
+
+      if (delay > 0 && eventQueueRef.current.length > 0) {
+        await new Promise((r) => setTimeout(r, delay));
+      }
+    }
+
+    drainingRef.current = false;
+  }, [handleEvent]);
+
   // ── Polling loop (shared by start + reconnect) ─────────────────────
 
   const pollRun = useCallback(
@@ -251,33 +328,35 @@ export default function TradingArenaPage() {
             { signal: controller.signal }
           );
           if (!res.ok) {
-            // Run expired or server restarted
             setIsRunning(false);
             return;
           }
           const { events: newEvents, done, total } = await res.json();
 
           if (newEvents.length > 0) {
-            for (const event of newEvents) {
-              handleEvent(event as AgentEvent);
-            }
+            eventQueueRef.current.push(...newEvents);
             cursor = total;
+            // Start draining without blocking the poll loop
+            drainQueue(controller.signal);
           }
 
           if (done) {
+            // Wait for queue to finish draining before marking done
+            while (eventQueueRef.current.length > 0 && !controller.signal.aborted) {
+              await new Promise((r) => setTimeout(r, 100));
+            }
             setIsRunning(false);
             return;
           }
           await new Promise((r) => setTimeout(r, 300));
         } catch (err) {
           if (err instanceof DOMException && err.name === "AbortError") return;
-          // Retry after backoff
           await new Promise((r) => setTimeout(r, 2000));
         }
       }
       setIsRunning(false);
     },
-    [handleEvent]
+    [handleEvent, drainQueue]
   );
 
   // ── Start a new run ────────────────────────────────────────────────
@@ -424,12 +503,16 @@ export default function TradingArenaPage() {
             className="flex items-center gap-2 px-4 py-2 rounded-lg bg-white border border-gray-200 text-sm hover:border-gray-300 transition-colors disabled:opacity-50"
           >
             <Database size={14} className="text-gray-400" />
-            <span className="text-gray-700">{dataset.label}</span>
+            <span className="text-gray-700">
+              {activeCustomDataset
+                ? `${activeCustomDataset.name} (${activeCustomDataset.scenario_ids.length} trials)`
+                : builtinDataset.label}
+            </span>
             <ChevronDown size={14} className="text-gray-400" />
           </button>
 
           {showDatasetPicker && (
-            <div className="absolute top-full left-0 mt-1 w-80 bg-white rounded-xl border border-gray-200 shadow-lg z-50 overflow-hidden">
+            <div className="absolute top-full left-0 mt-1 w-80 bg-white rounded-xl border border-gray-200 shadow-lg z-50 overflow-hidden max-h-[400px] overflow-y-auto">
               {DATASETS.map((ds) => (
                 <button
                   key={ds.id}
@@ -450,15 +533,45 @@ export default function TradingArenaPage() {
                   <div className="text-xs text-gray-500">{ds.description}</div>
                 </button>
               ))}
+              {customDatasets.length > 0 && (
+                <>
+                  <div className="px-4 py-2 bg-gray-50 border-t border-gray-100">
+                    <span className="text-[10px] font-semibold uppercase tracking-widest text-gray-400">
+                      Custom Datasets
+                    </span>
+                  </div>
+                  {customDatasets.map((ds) => (
+                    <button
+                      key={ds.id}
+                      onClick={() => {
+                        setDatasetId(ds.id);
+                        localStorage.setItem(DATASET_KEY, ds.id);
+                        setShowDatasetPicker(false);
+                        setSampledScenarios(null);
+                      }}
+                      className={`w-full text-left px-4 py-3 hover:bg-gray-50 transition-colors border-b border-gray-50 ${
+                        datasetId === ds.id ? "bg-emerald-50" : ""
+                      }`}
+                    >
+                      <div className="text-sm font-medium text-gray-900">
+                        {ds.name} ({ds.scenario_ids.length} trials)
+                      </div>
+                      <div className="text-xs text-gray-500">
+                        {ds.description || "Custom trial group"}
+                      </div>
+                    </button>
+                  ))}
+                </>
+              )}
             </div>
           )}
         </div>
 
         {/* Resample button for datasets with sampleSize */}
-        {dataset.sampleSize && rawScenarios && !isRunning && (
+        {!isCustomDataset && builtinDataset.sampleSize && rawScenarios && !isRunning && (
           <button
             onClick={() => {
-              setSampledScenarios(sampleScenarios(rawScenarios, dataset.sampleSize!));
+              setSampledScenarios(sampleScenarios(rawScenarios, builtinDataset.sampleSize!));
             }}
             className="px-3 py-2 rounded-lg border border-gray-200 bg-white text-xs text-gray-500 hover:border-gray-300 hover:text-gray-700 transition-colors"
           >

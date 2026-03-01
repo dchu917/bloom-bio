@@ -18,6 +18,7 @@ export interface CatalystScenario {
   market_cap_mm: number;
   catalyst_date: string; // ISO date, e.g. "2026-03-03"
   press_release_summary: string;
+  press_release_url?: string;
   difficulty: "easy" | "medium" | "hard";
 }
 
@@ -64,6 +65,17 @@ export interface Strategy {
   name: string;
   description: string;
   prompt: string; // custom instructions appended to system prompt
+  created_at: number;
+  updated_at: number;
+}
+
+// ── Custom Datasets ──────────────────────────────────────────────
+
+export interface CustomDataset {
+  id: string;
+  name: string;
+  description: string;
+  scenario_ids: string[];  // IDs from the master scenario list
   created_at: number;
   updated_at: number;
 }

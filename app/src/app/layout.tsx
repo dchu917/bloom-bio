@@ -4,24 +4,24 @@ import type React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
-  LayoutDashboard,
   ClipboardList,
   TrendingUp,
   BookOpen,
   Trophy,
   FlaskConical,
   Wrench,
+  Database,
 } from "lucide-react";
 import "./globals.css";
 
 type NavItem =
-  | { type: "link"; href: string; label: string; icon: typeof LayoutDashboard }
+  | { type: "link"; href: string; label: string; icon: typeof TrendingUp }
   | { type: "group"; label: string };
 
 const NAV_ITEMS: NavItem[] = [
-  { type: "link", href: "/", label: "Overview", icon: LayoutDashboard },
   { type: "link", href: "/trading-arena", label: "Trading Arena", icon: TrendingUp },
   { type: "link", href: "/strategies", label: "Strategies", icon: BookOpen },
+  { type: "link", href: "/datasets", label: "Datasets", icon: Database },
   { type: "link", href: "/leaderboard", label: "Leaderboard", icon: Trophy },
   { type: "group", label: "Data" },
   { type: "link", href: "/clinical-trials", label: "Clinical Trials", icon: FlaskConical },
@@ -64,10 +64,7 @@ export default function RootLayout({
                   );
                 }
                 const Icon = item.icon;
-                const isActive =
-                  item.href === "/"
-                    ? pathname === "/"
-                    : pathname.startsWith(item.href);
+                const isActive = pathname.startsWith(item.href);
                 return (
                   <Link
                     key={item.href}

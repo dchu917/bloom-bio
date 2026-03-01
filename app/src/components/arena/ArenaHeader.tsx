@@ -1,7 +1,7 @@
 "use client";
 
 import { CatalystScenario } from "@/lib/agent/types";
-import { Play, Square, FlaskConical } from "lucide-react";
+import { Play, Square, RotateCcw, FlaskConical } from "lucide-react";
 
 export function ArenaHeader({
   scenarios,
@@ -28,7 +28,7 @@ export function ArenaHeader({
           </span>
         </div>
 
-        {/* Action button */}
+        {/* Action buttons */}
         {isRunning ? (
           <button
             onClick={onStop}
@@ -38,13 +38,15 @@ export function ArenaHeader({
             Stop
           </button>
         ) : (
-          <button
-            onClick={onStart}
-            className="flex items-center gap-2 px-4 py-1.5 bg-emerald-600 text-white rounded-lg text-sm font-medium hover:bg-emerald-700 transition-colors"
-          >
-            <Play size={14} />
-            Start Agent
-          </button>
+          <div className="flex items-center gap-2">
+            <button
+              onClick={onStart}
+              className="flex items-center gap-2 px-4 py-1.5 bg-emerald-600 text-white rounded-lg text-sm font-medium hover:bg-emerald-700 transition-colors"
+            >
+              {isDone ? <RotateCcw size={14} /> : <Play size={14} />}
+              {isDone ? "Restart" : "Start Agent"}
+            </button>
+          </div>
         )}
 
         {/* Status */}
@@ -68,23 +70,6 @@ export function ArenaHeader({
         )}
       </div>
 
-      {/* Stock ticker list */}
-      <div className="mt-3 pt-3 border-t border-gray-50 flex flex-wrap gap-2">
-        {scenarios.map((s) => (
-          <span
-            key={s.id}
-            className={`text-xs px-2 py-1 rounded-lg border ${
-              s.difficulty === "easy"
-                ? "border-emerald-200 bg-emerald-50 text-emerald-700"
-                : s.difficulty === "medium"
-                ? "border-amber-200 bg-amber-50 text-amber-700"
-                : "border-red-200 bg-red-50 text-red-700"
-            }`}
-          >
-            {s.ticker} &middot; {s.disease} {s.line}
-          </span>
-        ))}
-      </div>
     </div>
   );
 }

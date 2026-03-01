@@ -20,11 +20,23 @@ interface PatentInfo {
   type: string;
 }
 
+interface PurpleBookInfo {
+  bla_number: string;
+  proprietary_name: string;
+  proper_name: string;
+  applicant: string;
+  approval_date: string;
+  exclusivity_expiry: string;
+  orphan_exclusivity_expiry: string;
+  url: string;
+}
+
 interface DrugPatentEntry {
   drug_name: string;
   company: string;
   orange_book_patents: PatentInfo[];
   google_patents_url: string;
+  purple_book?: PurpleBookInfo;
 }
 
 interface CatalystScenario {
@@ -328,6 +340,37 @@ function ScenarioCard({ scenario, patents }: { scenario: CatalystScenario; paten
                   </a>
                 ))}
               </div>
+            </div>
+          )}
+
+          {/* Purple Book (Biologics) */}
+          {patents?.purple_book && (
+            <div className="mt-3 flex flex-wrap items-center gap-2 text-xs">
+              <a
+                href={patents.purple_book.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-purple-50 hover:bg-purple-100 transition-colors"
+                onClick={(e) => e.stopPropagation()}
+              >
+                <ExternalLink size={10} className="text-purple-500" />
+                <span className="text-purple-700 font-medium">
+                  BLA {patents.purple_book.bla_number}
+                </span>
+                <span className="text-purple-400">
+                  {patents.purple_book.proprietary_name}
+                </span>
+              </a>
+              {patents.purple_book.exclusivity_expiry && (
+                <span className="text-gray-400">
+                  Exclusivity exp: {patents.purple_book.exclusivity_expiry}
+                </span>
+              )}
+              {patents.purple_book.orphan_exclusivity_expiry && (
+                <span className="text-gray-400">
+                  Orphan exp: {patents.purple_book.orphan_exclusivity_expiry}
+                </span>
+              )}
             </div>
           )}
         </div>
